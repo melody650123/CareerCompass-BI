@@ -1,0 +1,35 @@
+<?xml version='1.0' ?><DataList>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[數據分析師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[04]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[財務／金融／保險]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[040302]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[統計精算人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270130]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[空間分析與規劃
+• 對辦公空間佔用率、利用率及空間數據進行全面性分析，以提供有效的空間解決方案，進而優化空間分配並支持業務營運需求
+• 以高度的細心執行戰術性空間規劃職責，例如空間佈局規劃、大樓區域與樓層分配圖（Block and stack plans）。準備經過縝密研究的方案與建議，以符合業務需求並促進高效的空間利用
+策略規劃與團隊協作
+• 與空間規劃團隊密切合作，主動貢獻策略性規劃想法與洞察，以全方位解決特定園區／大樓的未來預測、需求、顧慮與問題
+• 與設施經理（FMs）及專案經理（PMs）緊密協作，共同執行包含部門搬遷、空間稽核（Space audits）、佔用與空位管理、以及變革管理等專案
+• 與專案及工程營造團隊進行高效協作，特別是針對大規模、分階段的跨樓層集體搬遷與辦公室重組專案（Relocations/Restacks）
+數據管理與追蹤
+• 運用相關技術與系統，對空間和佔用數據集進行持續追蹤與高效管理，確保數據的完整性與即時性
+• 定期使用綜合工作場所管理系統（IWMS）工具生成準確且全面的報告，將空間佔用與辦公空間相關的洞察有效地傳達給利益關係人。與不同的個人及組織建立強大的合作關係，以簡化數據收集與驗證的流程
+問題解決與最佳實踐
+• 提早且主動地識別並評估各項需求，有效排查與解決空間配置上的缺陷，並實施適當的改善措施。推動產業最佳實踐，以提升營運效率並優化空間利用率
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市板橋區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[2年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[80000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=674455&HIRE_ID=14778919]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[仲量聯行股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261102]]></TRANDATE（職缺更新日期）>
+</Data>
+</DataList>

@@ -1,0 +1,44 @@
+table dim職務分類
+	lineageTag: 2f3afe48-71f7-4d9e-bd58-ea961444f702
+
+	column occupation_key
+		dataType: string
+		isKey
+		lineageTag: 29c7ece2-7c15-4284-8a35-28bcf8bbdeec
+		summarizeBy: none
+		sourceColumn: occupation_key
+
+	column occupation_code
+		dataType: string
+		lineageTag: d1a92315-65a3-472d-b299-46e2961b97a1
+		summarizeBy: none
+		sourceColumn: occupation_code
+
+	column occupation_name
+		dataType: string
+		lineageTag: 0d2cbf56-64ef-49f4-ad3c-4049c5571925
+		summarizeBy: none
+		sourceColumn: occupation_name
+
+	column occupation_group
+		dataType: string
+		lineageTag: 833491ad-e3f0-4084-94a9-1b4663beec66
+		summarizeBy: none
+		sourceColumn: occupation_group
+
+	column occupation_subgroup
+		dataType: string
+		lineageTag: f337ee44-a446-44df-99aa-c2f8ce18bc2d
+		summarizeBy: none
+		sourceColumn: occupation_subgroup
+
+	column classification_status
+		dataType: string
+		lineageTag: 21cbf490-7c70-4b34-a7d4-f5e7a089a695
+		summarizeBy: none
+		sourceColumn: classification_status
+
+	partition dim職務分類 = m
+		mode: import
+		source = Table.Distinct(Table.SelectColumns(JobStage, {"occupation_key", "occupation_code", "occupation_name", "occupation_group", "occupation_subgroup", "classification_status"}), {"occupation_key"})
+

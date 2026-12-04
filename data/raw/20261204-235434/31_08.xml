@@ -1,0 +1,736 @@
+<?xml version='1.0' ?><DataList>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[資訊人員]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080190]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[其他資訊專業人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[從事各方面的資訊專業工作。
+1.與使用者、管理階層、供應商及技術人員共同評估電腦與系統之需求。
+2.確保各部門之資訊設備順暢運作，分析工作流程，排定作業順序，設立標準值並訂定截期。
+3.評估公司對於資訊科技的需求，並提出改善方案（如：軟硬體更新）。
+4.建構電腦資訊系統，確保資料之安控，並進行損害修復。
+5.指派並監督系統分析師、程式設計師與其他電腦相關作業人員的工作。 
+6.設定、檢修網路設備。
+7.規劃網路管理機制。
+8.控管、備份網路伺服器內的檔案，並設定用戶端權限，以確保檔案安全。
+9.監控系統運作，並建立危機處理的標準流程。
+10.分析、解決用戶端通訊問題。 
+11.維護電腦系統效能，保持系統正常運作並進行除錯。
+12.記錄各系統維護及異動的相關資訊。
+13.負責軟、硬體及其他系統周邊裝置的安裝及維修。
+14.回報所維護之軟、硬體問題，並將問題交由技術人員處理。
+15.幫用戶端或作業員設定好電腦工作環境（如：應用軟體）。
+16.ERP鼎新 WorkFlows作業系統導入及推動.
+17.員工電腦網路資訊教育訓練.
+18.控制程式編輯及撰寫.
+19. 負責網路架構和資訊安全的管理
+20. 監控系統運行情況，解決問題並提出改進方案
+21. 建立和維護公司內部網路和外部網路的連接
+22. 管理公司網站和內部系統
+23. 維護資料庫和儲存系統，保障系統數據安全
+24. 參與IT專案，負責相關部分的開發和實施
+25.其他主管交辦事項.
+
+本職位將扮演企業數位轉型的重要角色，負責網路架構和資訊安全的管理，具有良好的發展前景。歡迎符合要求的申請者加入我們，一同推動企業數位轉型。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市新莊區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[10年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[40000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[45000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=96897&HIRE_ID=14556893]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[錩鋼精密科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261120]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[系統維護工程師(新店)]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080309]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[網路管理工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[2]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270201]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.熟稔CISCO Router、Switch設備維修
+2.具網路設備設定、安裝、維修能力
+3.熟稔系統及網路並具執行故障排除之能力
+4.熟稔儲存設備
+5.熟稔linux /windows ]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市新店區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[3年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=152364&HIRE_ID=14850335]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[國眾電腦股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261201]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[Android 地面站軟體工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270106]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[App 開發與維護： 負責 Android 地面站應用程式的設計、開發、測試與後續維護。
+功能實現： 開發並優化任務規劃、即時圖資顯示、飛行數據儀表板、遠端遙測與控制等核心功能。
+通訊整合： 串接與整合無人機通訊協定（如 MAVLink 或其他客製化協定），處理 TCP/IP, UDP, Bluetooth 等通訊方式。
+UI/UX 優化： 與團隊協作，打造直觀、穩定且高效的使用者操作介面與流程。
+硬體協作： 與硬體及韌體工程師密切合作，進行軟硬體整合測試與問題排解。
+技術文件撰寫： 撰寫並維護開發過程中的相關技術文件。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市瑞芳區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[2年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[60000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=971137&HIRE_ID=14796341]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[豐兆航太股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261106]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[IT/MIS/Web網頁/ 程式設計資訊人員]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080205]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[通訊軟體工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[2]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270117]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.智慧建築Web網頁軟體開發/中央監控系統程式開發
+2.公司平台Web程式及Mail Server、Windows Server 2012 R2、SQL Server維護
+3.公司相關主機、硬體維護(伺服器、NAS、電腦、網路設備)
+4.Windows 7/10/11/Server等 OS 管理及安裝維護
+5.IT設備更新、維修(網路設備、伺服器、電腦等)。
+6.具備MIS網管經驗及電腦軟硬體維修能力]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市汐止區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[40000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[50000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2680487&HIRE_ID=14819737]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[佑寧科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261117]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[資安人員【資訊管理部】]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080106]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[資訊設備管制人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270110]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.ISO27001 (ISMS) 制度之推行、維護與管理
+2.資安系統架構規劃與維運、資安事件分析與追蹤
+3.協助處理資訊安全事件，追蹤漏洞缺失改善作業
+4.資安教育訓練與資安宣導
+5.社交工程釣魚演練
+6.主管交辦事項]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市新店區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[2年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=879514&HIRE_ID=14805115]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[穩得實業股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261110]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[(12/18徵才)軟/韌體工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270201]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.流量/液位量測產品韌體開發與既有程式碼重構
+2.量測訊號處理:ADC取樣、濾波、線性化、溫度補償、校正
+3.工業通訊協定實作:HART、Modbus RTU、IO-Link、4-20mA
+4.擔任關鍵應用技術第二承接人，降低單點風險
+5.單元測試與模組化架構之內部教練
+6.熟崁入式C韌體開發，做過量產產品
+7.ARM Cortex-M、裸機與RTOS架構均可上手
+8.懂類比量測訊號鏈
+9.能接手文件不完整的舊程式碼並安全改善
+10.工作時間：08:30-17:30,週休二日,中午休息1小時
+11.薪資：月薪40,000元起(依學經歷證照核薪)
+---------------------------------------------------------------------------------
+新北市聯合徵才活動-新莊區公所10樓禮堂
+活動時間：12月18日 (五)【上午10點-下午1點半】
+活動地點：新莊區公所【10樓禮堂】(新莊區中正路176號10樓)
+交通方式：可搭乘新莊捷運「新莊站1號出口」右轉步行約3分鐘
+活動資訊：請複製右側網址→【https://taiwangov.com/bllkT/TJ】
+洽詢電話：02-2206-6196
+---------------------------------------------------------------------------------]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市土城區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=409842&HIRE_ID=14850953]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[桓達科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261201]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[網路軟體工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080309]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[網路管理工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261219]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[◎#12
+1. 具備乙太網路TCP/IP技術
+2. 具備交換機與路由器傳輸協議技術(STP、RIP、OSPG、BGP、MPLS與SDN等等)
+3. 熟悉Linux環境操作與KVM虛擬化技術
+4. 具備軟體開發與自動化經驗]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市土城區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[3年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[55000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[60000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=993018&HIRE_ID=14752285]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[基富科技有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261019]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[機房駐點工程師(此為現場徵才活動職缺)]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[5]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261214]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 駐點客戶單位
+2. 資訊設備操作及維護(伺服器操作、虛擬平台操作、防火牆操作、switch等)
+3. 故障排除相關測試
+4. 使用者電腦問題解決
+5. 主管交辦事項
+
+活動時間：115年12月12日（六）10：30 ～16：00 (請於15:30前入場)
+活動地點：臺北市政府1樓中庭(臺北市信義區市府路1號，假日僅開放西大門和北大門入口) 
+洽詢電話：02-2338-0277
+
+
+*****請親洽*****
+想要知道更多活動資訊詳情請查詢 https://okwork.gov.taipei
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市新店區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[35000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2469555&HIRE_ID=14800729]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[誠士資訊股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261109]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[駐點系統維護工程師(內湖/土城/新店) ]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080309]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[網路管理工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[3]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270201]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.熟稔伺服器及儲存設備維修
+2.具備windows 及LINUX 設備設定、安裝、維修能力
+3.具備作業系統設定及故障排除之能力
+4.具備儲存設備設定及故障排除之能力 
+5.熟稔linux /windows 
+6.如具LPi-1 ,LPi-2 、RHCE者優]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市不限]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[3年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=152364&HIRE_ID=14850329]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[國眾電腦股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261201]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[【汐科遠雄U-TOWN大樓】資訊專員]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080301]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[MIS程式設計師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20351231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. ERP程式Coding、Easy flow程式Coding。 
+2. 具備程式開發經驗。
+3. MS OFFICE測試、略懂程式語言(4GL、ASP)、TIPTOP ERP。
+4.MES系統導入經驗(會撰寫程式)。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市汐止區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[3年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=152330&HIRE_ID=13565525]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[李洲科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20250805]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[(12/18徵才)資訊維護人員]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080106]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[資訊設備管制人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.維護門市點歌系統與POS系統相關軟硬體
+2.維護門市業務機與各項電腦相關軟硬體
+3.維持門市各項電腦相關備用品充足
+4.資訊設備之維修與定期保養等作業執行
+5.執行資訊處及門市主管交辦事務或專案
+6.門市資訊設備之申請、報廢、移撥、盤點等相關資產異動作業
+---------------------------------------------------------------------------------
+新北市聯合徵才活動-新莊區公所10樓禮堂
+活動時間：12月18日 (五)【上午10點-下午1點半】
+活動地點：新莊區公所【10樓禮堂】(新莊區中正路176號10樓)
+交通方式：可搭乘新莊捷運「新莊站1號出口」右轉步行約3分鐘
+活動資訊：請複製右側網址→【https://taiwangov.com/bllkT/TJ】
+洽詢電話：02-2206-6196
+---------------------------------------------------------------------------------]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市永和區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[33900]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=59297&HIRE_ID=14856069]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[錢櫃企業股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261203]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[資深網路與資安工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080104]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[網路安全工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270131]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[網路與基礎架構管理
+*負責公司網路架構、Firewall、VPN、Wi-Fi等設備管理與維運
+*管理VMware 虛擬化環境與Dell Server 基礎架構
+*管理Synology NAS、備份與儲存系統
+*規劃與維護企業網路穩定性與系統可用性
+*.協助系統升級、設備建置與架構優化
+資訊安全管理
+*執行資訊安全防護、權限控管與資安風險管理
+*協助資安事件分析、問題排除與改善措施推動
+*協助資安政策、SOP與管理制度建立
+*配合弱點掃描、備份驗證與資安稽核需求
+*提升企業整體資安成熟度與數位韌性AI化與IT優化
+*協助推動IT自動化與AI化相關專案
+*評估並導入提升IT管理效率之新技術與工具
+*協助建立更有效率的IT管理流程與知識管理機制
+跨部門與外部協作
+*與各部門溝通IT需求並提供技術支援
+*與外部SI/維護廠商協作處理相關專案與問題
+*建立與維護IT文件、SOP與管理流程
+*提供各部門技術諮詢及協助排除使用者端異常
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市汐止區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[1年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=154209&HIRE_ID=14853507]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[正淩精密工業股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261202]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[駐點工程師(新店)]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080309]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[網路管理工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270201]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[終端設備維護client端工程師，具備證照者優佳。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市不限]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[1年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[33000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[36000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=152364&HIRE_ID=14850331]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[國眾電腦股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261201]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[電機資訊資管]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080190]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[其他資訊專業人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[3]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261213]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[從事各方面的資訊、電子、電機及氣象等工作。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市貢寮區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[輪班二班制、輪班三班制]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[29500]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[40000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=877077&HIRE_ID=14736769]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[元大科技管理顧問股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261013]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[PHP後端工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.協助內部系統開發優化及維護
+2.協助新功能開發或功能模組的延伸開發
+3.具備獨立處理能力，參與基本架構討論與支援
+4.主管交辦事項
+
+【專業能力/知識】
+• 三到五年相關經驗
+• 具備 PHP 框架 Laravel 能力
+• MySQL/MariaDB操作與資料表設計概念
+• 熟悉Git 版本控制操作流程
+
+加分條件（Preferred Qualifications）
+• 使用過Docker進行開發及環境佈署
+• 使用過GCP進行佈署VM、建置資料庫、相關功能操作
+
+年資滿一年年終全薪兩個月｜未滿一年按比例計算｜每年一次員工酬勞
+(以上視營運狀況發放)]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市三重區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[3年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[55000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[60000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2506905&HIRE_ID=14341269]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[數字廣告股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260506]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[資訊工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080106]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[資訊設備管制人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270630]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.企業網路規劃及資安、辦公電腦等設備維運。
+2.防火牆(FortiGate)及VPN維運。
+3.WIFI、DNS、DHCP維運。
+4.AD、LDAP、VPN、防毒等資訊設備建置維運。
+5.Proxmox VE (PVE) 伺服器虛擬機管理。
+6.企業網站、NAS(Synology)服務維運。
+7.協助資安技術檢測。監督下，協助電腦與週邊設備之操作及管理等工作。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市板橋區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[35000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[45000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2465065&HIRE_ID=12911123]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[策略數位服務有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261204]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[資深網路與資安工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080104]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[網路安全工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[額滿為止]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.具5年以上網路、Server或IT Infrastructure相關工作經驗
+2.具Fortinet Firewall實務管理經驗
+3.具VMware 虛擬化環境管理經驗
+4.熟悉Windows Server、AD與企業網路環境
+5.具NAS、備份與系統維運管理經驗
+6.能獨立分析問題並完成故障排除
+7.具良好跨部門溝通與協調能力
+8.能與外部廠商有效合作與溝通
+9.可閱讀技術文件並以英文E-mail溝通
+
+【2026新北市現場徵才活動-汐止區公所11樓禮堂】
+活動時間：115/12/10(四) 10：00-14：00
+活動地點：汐止區公所11樓禮堂
+詳細地址：新北市汐止區新台五路一段268號11樓
+活動資訊請開啟以下網址【https://ilabor.ntpc.gov.tw/cloud/GoodJob/activities_content/1100747940】]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市汐止區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[5年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=154209&HIRE_ID=14822203]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[正淩精密工業股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261118]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[軟體測試工程師（ QA Engineer）]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080203]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[網路軟體程式設計師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[額滿為止]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 制定並優化整體測試策略與測試計畫，提升產品品質與測試效率，
+2. 執行 Web／App 功能測試、效能測試、相容性測試及整合測試，分析結果並追蹤問題解決進度。
+3. 設計並建置自動化測試框架（UI 自動化、API 自動化），提升測試覆蓋率。
+4. 配合專案時程，撰寫高品質測試案例，確保產品在上線前達到品質標準。
+5. 依據測試結果提出系統性改善建議，協助開發團隊持續優化產品。
+6. 使用 JIRA 進行問題追蹤與管理，維持測試流程的透明度與效率。
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市新莊區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[3年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=917958&HIRE_ID=14733959]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[互動資通股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261012]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[MIS資訊人員]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080190]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[其他資訊專業人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270117]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 網路機房管理。
+2. 網路疑難查修、防火牆設定、調整、優化。
+3. 建立監控告警機制、流量管控與分析等。
+
+本職缺{依原住民族工作權保障法進用}
+
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市中和區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[1年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=121023&HIRE_ID=14818967]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[佳醫健康事業股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261117]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[系統工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080190]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[其他資訊專業人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.配合業務協助醫院、診所及合作單位，了解與導入 doctorgram 遠距醫療系統
+2.提供系統操作說明、教育訓練與使用支援
+3.回覆客戶系統操作、帳號設定及技術相關等問題
+4.協助整理 FAQ、操作手冊與導入 SOP 文件
+5.協助測試新功能並回饋使用情境與問題
+6.協助業務進行產品DEMO與技術說明
+7.主管交辦事項
+註：本職缺為代本公司關係企業必為健康科技股份有限公司招募人員。
+從事各方面的資訊專業工作。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市五股區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[40000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[40000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=93865&HIRE_ID=14788767]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[基誠科技有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261104]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[資訊安全助理工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080190]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[其他資訊專業人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[5]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261227]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 資安設備監控與維運 (Security Operations)
+•協助監控防火牆 (Palo Alto)、防毒軟體、EDR 等資安系統之告警查詢及應變修正。
+•定期檢視防火牆日誌 (Logs)，協助識別異常流量（如：異常 DNS 查詢、非標準 Port 連線、暴力破解嘗試）。
+•協助維護垃圾郵件過濾系統，處理釣魚郵件通報與分析。
+2. 終端安全與資產管理 (Endpoint & Asset Security)
+•協助執行軟體資產盤點，識別並移除未經授權的軟體。
+•協助導入 DLP (資料外洩防護) 與 Intune 相關端點政策測試。
+3. 弱點管理與修補 (Vulnerability Management)
+•協助執行定期弱點掃描，整理弱點報告。
+•追蹤作業系統與應用程式之安全性更新 (Patch Management)，協調使用者進行修補。
+4. 資安事件應變與行政支援 (Incident Response & Admin)
+•擔任內部資安問題的第一線窗口，協助同仁排除資安疑難雜症。
+•協助整理資安稽核所需之佐證資料與報表。
+•撰寫與更新資安操作標準作業程序 (SOP) 及使用者操作手冊。
+5. 部門主管交辦事項。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市三峽區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[1年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=161487&HIRE_ID=14765831]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[音律電子股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261027]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[網路工程師(新店)]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080309]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[網路管理工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270201]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.熟稔CISCO Router、Switch或其他網路設備維修
+2.具網路、防火牆、WAF等資安設備設定、安裝、維修能力
+3.熟稔網路資安、基本系統並執行故障排除之能力
+4.熟稔無線網路]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市新店區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[3年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=152364&HIRE_ID=14850457]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[國眾電腦股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261201]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[(12/18徵才)軟/韌體工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270201]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.研發系統維運，GitLab、CI runner設定維運及帳號權限
+2.韌體測試與驗證，導入自動化迴歸及AI輔助測試生成
+3.參與產品軟/韌體開發
+4.維護品質閘門、建立SBOM自動產出機制
+5.工作時間：08:30-17:30,週休二日,中午休息1小時
+6.薪資：月薪40,000元起(依學經歷證照核薪)
+---------------------------------------------------------------------------------
+新北市聯合徵才活動-新莊區公所10樓禮堂
+活動時間：12月18日 (五)【上午10點-下午1點半】
+活動地點：新莊區公所【10樓禮堂】(新莊區中正路176號10樓)
+交通方式：可搭乘新莊捷運「新莊站1號出口」右轉步行約3分鐘
+活動資訊：請複製右側網址→【https://taiwangov.com/bllkT/TJ】
+洽詢電話：02-2206-6196
+---------------------------------------------------------------------------------]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市土城區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=409842&HIRE_ID=14850945]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[桓達科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261201]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[行政管理處_副工程師(資訊)]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080190]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[其他資訊專業人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270119]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.資訊環境建置及維護。
+2.應用系統移轉及維運管理。
+3.網站、辦公室自動化系統規劃及建置。
+4.資訊採購、公文辦理等行政業務。
+5.其他資訊相關業務及主管交辦事項。
+_
+
+一、科系要求：資訊工程相關，資訊管理相關
+二、職務類別：網路管理工程師，系統分析師，網路安全分析師
+三、擅長工具：CC Mail、Forti-Firewall、SAN/NAS、VMware
+四、工作技能：資料庫系統管理維護、伺服器管理維護、資訊設備操作維護
+五、其他條件：
+1. 需具專業證照：MCSE、CCNA、VCP相關證照。
+2. 其他：
+(1) 主機、網路防火牆、NAS、AD、Mail及資安等設備建置及操作技能。
+(2) 應用系統及資料庫管理能力。
+(3) 電腦軟、硬體及故障排除能力。
+(4) 熟悉windows、Mac、Linux等作業系統。
+
+
+＊ 歡迎身心障礙人士，需附身心障礙證明。
+依身心障礙權益保障法任用身心障礙者。
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新北市新莊區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[3年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2456585&HIRE_ID=14859059]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[財團法人職業災害預防及重建中心]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261204]]></TRANDATE（職缺更新日期）>
+</Data>
+</DataList>

@@ -1,0 +1,119 @@
+﻿skill_id,skill_name,aliases
+python,Python,Python|Python3|Python 3
+java,Java,Java|Java SE|Java EE|J2EE
+kotlin,Kotlin,Kotlin
+sql,SQL,SQL|T-SQL|PL/SQL|PLSQL|SQL 語法|結構化查詢語言
+power_bi,Power BI,Power BI|PowerBI|Microsoft Power BI
+figma,Figma,Figma
+react,React,React|React.js|ReactJS
+react_native,React Native,React Native
+aws,AWS,AWS|Amazon Web Services|亞馬遜雲端服務
+gcp,GCP,GCP|Google Cloud|Google Cloud Platform
+azure,Azure,Azure|Microsoft Azure
+javascript,JavaScript,JavaScript|Java Script|ECMAScript
+typescript,TypeScript,TypeScript|Type Script
+html,HTML,HTML|HTML5
+css,CSS,CSS|CSS3
+angular,Angular,Angular|AngularJS
+vue,Vue,Vue|Vue.js|VueJS
+nodejs,Node.js,Node.js|NodeJS|Node JS
+php,PHP,PHP
+laravel,Laravel,Laravel
+csharp,C#,C#|C Sharp|CSharp
+cpp,C++,C++|VC++|Visual C++
+dotnet,.NET,.NET|.NET Core|ASP.NET|ASP.Net Core|VB.NET|dotnet
+spring,Spring Framework,Spring Framework|Spring MVC|Spring
+spring_boot,Spring Boot,Spring Boot|SpringBoot
+rest_api,REST API,REST API|RESTful API|RESTful APIs
+api,API,API|APIs|WebAPI|Web API
+git,Git,Git
+github,GitHub,GitHub
+gitlab,GitLab,GitLab
+docker,Docker,Docker
+kubernetes,Kubernetes,Kubernetes|K8s
+linux,Linux,Linux
+android,Android,Android
+ios,iOS,iOS
+swift,Swift,Swift
+flutter,Flutter,Flutter
+mysql,MySQL,MySQL
+postgresql,PostgreSQL,PostgreSQL|Postgres
+sql_server,SQL Server,SQL Server|MSSQL|MS SQL Server
+mongodb,MongoDB,MongoDB|Mongo DB
+redis,Redis,Redis
+opensearch,OpenSearch,OpenSearch
+oracle_db,Oracle Database,Oracle Database|Oracle DB
+pandas,pandas,pandas
+numpy,NumPy,NumPy
+excel,Excel,Excel|Microsoft Excel|MS Excel
+selenium,Selenium,Selenium
+playwright,Playwright,Playwright
+ci_cd,CI/CD,CI/CD|CI / CD
+llm,LLM,LLM|LLMs|Large Language Model|大型語言模型|大語言模型
+rag,RAG,RAG|Retrieval-Augmented Generation|檢索增強生成
+machine_learning,Machine Learning,Machine Learning|機器學習
+deep_learning,Deep Learning,Deep Learning|深度學習
+nlp,NLP,NLP|Natural Language Processing|自然語言處理
+pytorch,PyTorch,PyTorch
+tensorflow,TensorFlow,TensorFlow
+etl,ETL,ETL
+powerbuilder,PowerBuilder,PowerBuilder
+fpga,FPGA,FPGA
+plc,PLC,PLC
+scada,SCADA,SCADA
+rwd,RWD,RWD|響應式網頁設計|Responsive Web Design
+go,Golang,Golang|Go 語言|Go language
+rust,Rust,Rust
+ruby,Ruby,Ruby
+scala,Scala,Scala
+perl,Perl,Perl
+objective_c,Objective-C,Objective-C|Objective C
+bash,Bash,Bash
+django,Django,Django
+flask,Flask,Flask
+fastapi,FastAPI,FastAPI|Fast API
+express,Express.js,Express.js|ExpressJS
+nextjs,Next.js,Next.js|NextJS
+nestjs,NestJS,NestJS|Nest.js
+nuxt,Nuxt,Nuxt|Nuxt.js
+tailwind,Tailwind CSS,Tailwind CSS|TailwindCSS
+jquery,jQuery,jQuery
+sqlite,SQLite,SQLite
+mariadb,MariaDB,MariaDB
+elasticsearch,Elasticsearch,Elasticsearch
+snowflake,Snowflake,Snowflake
+bigquery,BigQuery,BigQuery|Big Query
+spark,Apache Spark,Apache Spark|PySpark
+airflow,Apache Airflow,Apache Airflow|Airflow
+kafka,Kafka,Kafka|Apache Kafka
+terraform,Terraform,Terraform
+jenkins,Jenkins,Jenkins
+github_actions,GitHub Actions,GitHub Actions
+gke,GKE,GKE|Google Kubernetes Engine
+aws_ec2,Amazon EC2,Amazon EC2|AWS EC2|EC2
+aws_s3,Amazon S3,Amazon S3|AWS S3
+aws_lambda,AWS Lambda,AWS Lambda
+tableau,Tableau,Tableau
+looker_studio,Looker Studio,Looker Studio|Google Data Studio
+spss,SPSS,SPSS
+sas,SAS,SAS
+data_viz,資料視覺化,資料視覺化|數據視覺化|data visualization
+data_warehouse,Data Warehouse,Data Warehouse|資料倉儲|數據倉庫
+scikit_learn,scikit-learn,scikit-learn|sklearn
+opencv,OpenCV,OpenCV
+langchain,LangChain,LangChain
+hugging_face,Hugging Face,Hugging Face|HuggingFace
+prompt_engineering,Prompt Engineering,Prompt Engineering|提示工程|提示詞工程
+mlops,MLOps,MLOps|ML Ops
+computer_vision,Computer Vision,Computer Vision|電腦視覺|計算機視覺
+adobe_xd,Adobe XD,Adobe XD
+sketch_app,Sketch App,Sketch App|Sketch 繪圖
+user_research,User Research,User Research|使用者研究|用戶研究
+usability_testing,Usability Testing,Usability Testing|可用性測試
+wireframe,Wireframe,Wireframe|Wireframes|線框圖
+agile,Agile,Agile|敏捷開發|敏捷式開發
+scrum,Scrum,Scrum
+jira,Jira,Jira
+confluence,Confluence,Confluence
+pmp,PMP,PMP
+project_management,專案管理,專案管理|Project Management

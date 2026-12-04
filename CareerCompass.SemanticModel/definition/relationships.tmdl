@@ -1,0 +1,33 @@
+relationship 78ce0868-3958-42a1-904e-000000000001
+	fromColumn: fct職缺明細.occupation_key
+	toColumn: dim職務分類.occupation_key
+
+relationship 78ce0868-3958-42a1-904e-000000000002
+	fromColumn: fct職缺明細.company_key
+	toColumn: dim公司資料.company_key
+
+relationship 78ce0868-3958-42a1-904e-000000000003
+	fromColumn: fct職缺明細.geography_key
+	toColumn: dim地區資料.geography_key
+
+relationship 78ce0868-3958-42a1-904e-000000000004
+	fromColumn: fct職缺明細.qualification_key
+	toColumn: dim求職條件.qualification_key
+
+relationship 78ce0868-3958-42a1-904e-000000000005
+	fromColumn: fct職缺明細.updated_date
+	toColumn: dim日期.日期
+
+relationship 78ce0868-3958-42a1-904e-000000000006
+	isActive: false
+	fromColumn: fct職缺明細.deadline_date
+	toColumn: dim日期.日期
+
+relationship 78ce0868-3958-42a1-904e-000000000007
+	fromColumn: bridge職缺技能.vacancy_id
+	toColumn: fct職缺明細.vacancy_id
+
+relationship 78ce0868-3958-42a1-904e-000000000008
+	fromColumn: bridge職缺技能.skill_id
+	toColumn: dim技能資料.skill_id
+

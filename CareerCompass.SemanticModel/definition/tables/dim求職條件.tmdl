@@ -1,0 +1,50 @@
+table dim求職條件
+	lineageTag: f3ff80b4-3eb2-4231-8830-97589632d60e
+
+	column qualification_key
+		dataType: string
+		isKey
+		lineageTag: a85ba568-37ee-472d-bfde-f4987a0cd811
+		summarizeBy: none
+		sourceColumn: qualification_key
+
+	column education
+		dataType: string
+		lineageTag: 05d31274-6346-4447-8918-8ac3aba42ce1
+		summarizeBy: none
+		sourceColumn: education
+
+	column experience
+		dataType: string
+		lineageTag: 589f86fa-bb73-4fbc-a618-cc69697fa093
+		summarizeBy: none
+		sourceColumn: experience
+
+	column experience_min_months
+		dataType: int64
+		lineageTag: 8b014e09-0b85-400a-add4-f855f5b10431
+		summarizeBy: none
+		sourceColumn: experience_min_months
+
+	column work_type
+		dataType: string
+		lineageTag: 7dff5854-704e-48a7-bb94-4fb6a9f40354
+		summarizeBy: none
+		sourceColumn: work_type
+
+	column 經驗區間 = SWITCH([經驗區間序], 1, "無最低經驗", 2, "1 年內", 3, "逾 1 至 3 年", 4, "逾 3 年", "未判定")
+		dataType: string
+		lineageTag: 7545afa3-d80b-421c-8c2f-96dc41782805
+		summarizeBy: none
+		sortByColumn: 經驗區間序
+
+	column 經驗區間序 = VAR Months = [experience_min_months] RETURN SWITCH(TRUE(), ISBLANK(Months), 5, Months = 0, 1, Months <= 12, 2, Months <= 36, 3, 4)
+		dataType: int64
+		isHidden
+		lineageTag: 08426fd3-2432-4370-9d5d-dbb5ab6cd0b7
+		summarizeBy: none
+
+	partition dim求職條件 = m
+		mode: import
+		source = Table.Distinct(Table.SelectColumns(JobStage, {"qualification_key", "education", "experience", "experience_min_months", "work_type"}), {"qualification_key"})
+

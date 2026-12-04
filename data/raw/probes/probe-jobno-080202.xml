@@ -1,0 +1,347 @@
+<?xml version='1.0' ?><DataList>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[硬/韌體研發工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 對於設計類比/數位電路，有興趣與意願者。
+2. 貫通硬體與韌體，設計客制化解決方案。
+3. 硬體、韌體研發。
+
+其他條件：
+1. 熟悉基本電子電路理論與實做。
+2. 工作技能： SMD、DIP零件焊接 及 儀器操作(示波器、邏輯分析儀、信號產生器)
+3.  擅長以下工具：Altium Designer、MPLAB、Vivado、Quartus、H/W Design、C、Verilog]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新竹市新竹市]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=804914&HIRE_ID=14367909]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[捷創科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261123]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[IoT系統工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[2]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.IoT 產品整合測試與維護
+2.MCU/Firmware韌體程式開發與維護
+3.RMA工程問題分析與解決
+
+【其他條件】
+1.韌體程式開發
+2.軟硬體整合功能測試(function test)
+3.具電子電路知識
+4.具Cortex-M4系統架構經驗尤佳]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新竹市新竹市]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[3年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=883447&HIRE_ID=14715431]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[安研科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261002]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[軟體開發工程師-]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[2]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[(Web)
+1.需求分析：現場需求管理及分析，並提出解決方案。
+2.系統開發：參與從需求分析到系統開發、測試、版控等開發流程。
+3.網頁開發：使用C#及前端技術進行網頁程式開發，熟悉HTML、CSS、JavaScript及前端框架 (Angular)。 
+4.報表開發：根據業務需求設計和開發各類報表 (管理報表、Dashboard)並維運。
+5.數據處理：熟悉Oracle及MongoDB數據庫，能夠進行數據設計和查詢優化。
+(資料庫)
+1.資料庫架構設計：設計並實施高效、可擴展的資料庫架構。
+2.數據平台建置：搭建、配置和維護數據平台。
+3.數據整合與處理：整合多來源數據，進行ETL工作。
+4.數據分析：進行數據分析和報告。
+5.系統優化：持續優化數據平台和資料庫性能。
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新竹市新竹市]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1086&HIRE_ID=14376519]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[頎邦科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260721]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[PLC自動化程式工程師-]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[7]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.設備整機開發、規劃、PLC程式撰寫、HMI應用 
+2.程式設計/維護/修改 
+3.設備功能驗證、試機、客戶端裝機 
+4.程式問題分析、除錯 
+5.電路圖查閱及線路查修 
+6.操作手冊及相關文件撰寫 
+
+其他:
+熟悉OMRON PLC(CJ,NJ Series) , HMI(Proface,Fuji)者尤佳]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新竹市新竹市]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[3年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=151424&HIRE_ID=14707759]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[弘塑科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261203]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[大型語言模型資料工程師 LLM Data Engineer(FI7110)]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[一、工作內容：
+設計、開發和維護資料處理流程，以支援大型語言模型（LLM）的訓練和推理。
+開發和維護API，以支援LLM的應用和服務。
+管理和優化資料庫，包括MongoDB和OpenSearch，以確保資料的高效存取和查詢。
+二、技能要求：
+熟練掌握Python程式設計，能夠編寫高效、可維護的程式碼。精通SQL，能夠撰寫複雜的查詢語句，進行資料抽取、轉換和載入（ETL）操作。熟悉RESTful API的設計、開發和維護，能夠與前端或其他服務進行有效的資料交換。具備大型語言模型（LLM）的實際應用經驗，了解其訓練、微調和部署流程。
+熟悉NoSQL資料庫，如MongoDB，能夠進行資料建模、查詢和優化。
+了解OpenSearch，能夠配置、管理和優化搜尋引擎，以支援高效的資料檢索。
+
+
+
+
+
+
+
+
+
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新竹市新竹市]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[3年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=6848&HIRE_ID=14415403]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[智邦科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260721]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[AI提示工程師Prompt Engineer(FI7110)]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.設計和優化生成式 AI 模型的提示語（如 2.ChatGPT/Claude/MidJourney 等）。
+3.分析和改進 AI 輸出的質量，確保符合業務需求。
+4.追蹤生成式 AI 和自然語言處理（NLP）領域的最新技術進展。
+5.跨部門團隊合作，將 AI 技術應用於實際業務場景。
+6.快速學習新技術的能力，以應對快速變化的 AI 領域
+7.擅長使用不同的AI工具來解決問題
+
+
+
+
+
+
+
+
+
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新竹市新竹市]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[2年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=6848&HIRE_ID=14415355]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[智邦科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260721]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[Camera IQ調整工程師(MA0151)【非誠勿擾】]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[- ISP 影像品質調整.
+- AE/AWB/AF 演算法調校及維護.]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新竹市新竹市]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[1年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[碩士]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=893621&HIRE_ID=14686739]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[凌陽創新科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261002]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[Java軟體開發工程師-]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[3]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270131]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[工作內容：
+1.各項產品線之產品開發與維護及CI/CD。
+2.產品規格設計、文件撰寫(技術文件, API 文件 etc.)。
+
+工作技能：
+具備 Java/Web, Web RestFul API 程式開發、系統維運及問題排除能力
+理解 Java Framework (Spring, Spring Boot, Struts etc.)
+前端理解使用 Javascript, jQuery
+熟悉資料庫操作語法與優化 (MS SQL Server, Oracle, PostgreSQL)
+熟悉 SVN / Git 版控工具
+基本的 Linux 系統操作能力
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新竹市新竹市]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[35000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=396344&HIRE_ID=14790813]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[華苓科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261106]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[軟韌體開發工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[2]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270131]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. RTM系統設備端監控軟韌體開發 
+2. COB產品韌體開發及自動化測試軟體開發 
+3. 主管交辦事項
+*具韌體及自動化測試開發經驗者佳
+
+
+
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新竹市新竹市]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[碩士]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=149813&HIRE_ID=14818289]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[光環科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261117]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[軟體開發工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 維護既有軟體，修正錯誤，確保系統穩定性與可靠性。
+2. 設計與開發自動化設備系統，撰寫控制程式，提升生產效率與品質。
+3. 研究與導入新技術，探索創新解決方案，提升產品效能與競爭力。
+
+其他：
+1. 熟悉至少一種程式語言（C/C++、C#、Python 等）。
+2. 熟悉軟體開發流程並具備實際程式撰寫經驗。
+3. 了解 I/O、網路通訊或多執行緒程式設計。
+4. 具備良好的團隊合作與溝通能力。
+
+* 加分條件 *
+1. 具備半導體測試或測試系統開發經驗者尤佳。
+2. 熟悉 PLC 開發或 Linux 環境操作者尤佳。
+3. 了解 TCP、FTP、SECS/GEM 等工業通訊協定者尤佳。
+4. 有自動化設備或跨系統整合專案經驗者尤佳。
+5. 熟悉 Git/CI/CD 開發流程者尤佳。
+
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新竹市新竹市]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=804914&HIRE_ID=14367919]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[捷創科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260819]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[系統應用工程師(PD0130)【非誠勿擾】]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080202]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[軟(韌)體設計工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. FPGA 開發與功能驗證：
+　＊負責 FPGA 系統的開發、整合與電路功能驗證。
+　＊參與前瞻技術研究：協同 RD 團隊進行 AI 自動生成 RTL的前沿流程研究。
+2. 新晶片系統導通與除錯 ：
+　＊參與新晶片的第一線 Bring-up 流程。
+　＊負責晶片上電後的軟硬體協同除錯、暫存器與週邊介面功能導通。
+3. AI 韌體流程規劃與優化：
+　＊負責 AI 演算法在硬體平台上的韌體流程佈署與串接。
+　＊優化資料傳輸效能，確保 AI 運算棒或加速器能發揮最大算力。
+4. 底層韌體架構設計與維護：
+　＊設計與維護穩健、具擴充性的底層韌體架構。
+　＊編寫清晰、高效的 C/C++ 與 Assembly 參考程式碼。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[新竹市新竹市]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[碩士]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=893621&HIRE_ID=14686903]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[凌陽創新科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260921]]></TRANDATE（職缺更新日期）>
+</Data>
+</DataList>

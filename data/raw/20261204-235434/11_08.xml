@@ -1,0 +1,77 @@
+<?xml version='1.0' ?><DataList>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[NOC Engineer網路管理工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080309]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[網路管理工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[3]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261215]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.負責網路專案網管系統整合規劃與網管系統維運。
+2.網路及基礎設備監控：透過監控系統即時監控網路流量、設備運作狀態，及時發現並處理異常情況。
+3.客訴處理：受理客戶反映之問題與抱怨，協助追蹤、回覆及解決客戶需求，提升客戶滿意度。
+4.網路及基礎設備異常通報：發現網路或設備異常時，依標準作業流程進行通報、記錄並協助初步排除。
+
+需配合三班制輪值工作(07:30-16:00、15:30-24:00、23:30-08:00)，正常工時8小時。
+夜間值班津貼另計(300元~600元/日)]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[基隆市七堵區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班、夜班、輪班三班制、中班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[38000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745035]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[中嘉數位股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261015]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[網路技術工程師(基隆)]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080309]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[網路管理工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[2]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261215]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 企業專線、B2C、B2G網路規劃、技術支援、建置開通與管理。
+2. 企業專線、B2C、B2G網路專線寬頻網路與接取設備之監控、日常維運與技術支援維護、異常排除。
+3. 協助撰寫技術文件、維運手冊及作業流程改善建議。
+4. 支援突發性故障應變與異常事件分析，維持網路服務穩定運作。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[基隆市七堵區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班、夜班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1081888&HIRE_ID=14745037]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[中嘉數位股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261015]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[資訊組-約聘伺服器管理人員]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080106]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[資訊設備管制人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[額滿為止]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 資訊、資工相關科系畢業。
+2. 具網路管理、伺服器主機管理經驗相關。
+3. 可獨立工作，高自制力和溝通能力。
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[基隆市中山區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[41580]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[41580]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=146829&HIRE_ID=14840993]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[德育學校財團法人德育護理健康學院]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261126]]></TRANDATE（職缺更新日期）>
+</Data>
+</DataList>

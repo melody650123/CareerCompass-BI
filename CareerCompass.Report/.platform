@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "CareerCompass"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "760e8547-e3f9-4a23-9ce3-f49e6139e382"
+  }
+}

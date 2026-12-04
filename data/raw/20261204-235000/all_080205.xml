@@ -1,0 +1,55 @@
+<?xml version='1.0' ?><DataList>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[軟體工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080205]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[通訊軟體工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[2]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[額滿為止]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.以情境引導架構進行軟體開發
+2.網頁型的產品開發：
+2-1.Asp.net與Angular開發經驗
+2-2.前後端分離架構
+2-3.UI/UX互動
+3.應用程式的開發:
+3-1.C#開發技能
+3-2.WPF架構
+3-3.前後端分離的軟體架構
+3-4.具備資料庫經驗並熟悉工作流程
+4.雲端Platform的開發:
+4-1.熟悉Golang語言
+4-2.熟悉Web API串接及設計，具備結構化和彈性的API設計經驗
+4-3.熟悉RDBMS和NoSQL資料庫的使用
+4-4.了解網路協議(TCP,HTTP/HTTPS,MQTT等)
+4-5.有Linux操作經驗
+4-6.堅持程式品質、可維護性及可測試性
+5.分析和解決軟體問題，提供技術支援
+6.如能具備其中一項技能尤佳:
+-撰寫應用軟體系統分析（SA）、系統設計（SD）實務經驗
+-熟悉物件導向、設計模式（Design Pattern）、MVC經驗、UML分析
+-對於軟體測試概念、方法，自動測試有建置經驗
+-熟悉餐飲、量販營運模式，或ERP、CRM、進銷存軟體使用經驗
+-Agile(Scrum)軟體開發流程實務經驗
+-有SOA架構概念、JSON等WEB API使用經驗
+-Microsoft SQL Server資料庫系統規劃、設計與建置相關經驗
+-ISO合規資料庫管理/安全管制相關經驗
+
+【2026新北市現場徵才活動-汐止區公所11樓禮堂】
+活動時間：115/12/10(四) 10：00-14：00
+活動地點：汐止區公所11樓禮堂
+詳細地址：新北市汐止區新台五路一段268號11樓
+活動資訊請開啟以下網址【https://ilabor.ntpc.gov.tw/cloud/GoodJob/activities_content/1100747940】]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[台北市內湖區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[2年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[40000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=209183&HIRE_ID=14818431]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[南京資訊股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261117]]></TRANDATE（職缺更新日期）>
+</Data>
+</DataList>

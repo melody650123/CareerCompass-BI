@@ -1,0 +1,419 @@
+<?xml version='1.0' ?><DataList>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[多媒體專員 Multimedia Specialist]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050312]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[多媒體/動畫設計人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[2]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 參與完整的影音製作流程:你將實際參與企劃、腳本、拍攝、剪輯與後期製作。透過品牌形象、產品、人物訪談、活動紀錄與社群短影音等不同專案，累積完整的製作經驗。
+2. 讓作品走向全球市場:歐萊德的影音內容將應用於品牌溝通、產品行銷、社群平台、永續倡議與國際市場。你的作品不只在台灣被看見，也有機會透過多語版本傳遞至世界各地。
+3. 從執行走向提案:我們期待你不只把影片完成，也願意思考影片為什麼而做、要與誰溝通，以及如何用影像讓訊息更容易被理解。在實際專案中，逐步建立自己的判斷與提案能力。
+4. 將 AI 整合進影音工作流程:團隊已將 AI 應用於企劃、字幕、翻譯、影像生成與後期製作。你將結合實拍、剪輯與 AI 工具，提升製作效率，也拓展影像創作的可能性。
+【你的核心任務】: 影音企劃與品牌內容製作:依據品牌、產品、活動與社群需求，發想影片主題、內容架構與腳本，並依目標受眾及平台特性調整敘事與剪輯節奏，提出可實際執行的拍攝方案。
+2. 影片拍攝:執行產品、人物訪談、活動紀錄、品牌形象及社群短影音拍攝，掌握基本構圖、運鏡、收音與燈光。
+3. 影片剪輯與後期製作:使用 Adobe Premiere Pro 完成剪輯、字幕、音樂、音效、基礎調色與版面處理，並依不同平台需求製作橫式、直式及多語版本。
+4. AI 工具應用:將 ChatGPT、AI 字幕、AI 翻譯、生成式影像或其他相關工具運用於影音企劃與製作流程，提升工作效率與內容品質。
+5. 素材與專案管理:依照團隊規範完成素材整理、檔案命名、備份、版本管理與專案歸檔，讓影音資產可以被清楚保存與持續使用。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市龍潭區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[1年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[36000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[45000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=881590&HIRE_ID=14727987]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[歐萊德國際股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261007]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[美工人員]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050303]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[美編人員及助理]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[4]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20300831]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[與客戶進行溝通校稿、打樣與轉檔。
+檢查印前檔案細節是否符合噴畫印刷機出圖，與後加工製作。
+使用Illustrator、Photoshop進行專業色彩校正。
+協助主管交辦事項，完成專案內任務。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市龜山區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[30000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[35000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[高中]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2449401&HIRE_ID=13488145]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[御瀧影像事業有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20250420]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[電器設計-中壢廠]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050304]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[商業設計人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[5]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.變壓器設計人員 2.具電機理論基礎 3.上級交辦事項]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市中壢區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[30000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[35000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=151557&HIRE_ID=11222591]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[巧力工業股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260624]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[電器設計助理-中壢廠]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050304]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[商業設計人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[5]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.協助文書處理資料歸檔 2.上級交辦事項]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市中壢區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[29500]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[30000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[高職]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=151557&HIRE_ID=11222585]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[巧力工業股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260624]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[品牌設計中心｜體驗設計師（空間與陳列）]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050310]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[企業形象設計師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[2]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[✦ 品牌體驗空間策略與設計主導
+• 主導 O'right 專櫃、旗艦體驗店設計（融合在地文化與永續材料）快閃空間的整體視覺與陳列策略，確保設計與品牌永續理念一致。
+• 策劃與執行國內外大型展覽空間設計（如：國內外美容展、品牌發表會），從概念發想到落地，打造沉浸式綠色品牌體驗。
+✦ 設計執行與永續工法開發
+• 繪製施工圖與提案簡報，永續材質應用與設計工法。
+• 完成全套施工圖（CAD/Sketchup），並控管國內外施工品質與材料應用，及永續材質掌握運用
+• 永續性展示道具與模組化櫃體設計。
+✦ 跨媒體視覺協作
+• 展場、專櫃所需的視覺輸出設計（如：燈箱、海報），確保空間與平面視覺的品牌調性一致。
+擅長運用展覽裝潢各種材質(木工、系統材料)]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市龍潭區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[3年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=881590&HIRE_ID=14727857]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[歐萊德國際股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261007]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[行銷美編]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050303]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[美編人員及助理]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[5]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.平面設計
+2.攝影與圖像處理 
+3.行銷活動企劃與促銷相關媒材設計
+4.官網與FB、IG、Line…等相關社群圖文製作與管理
+5.短影音企劃、攝影與剪接（基礎如剪映即可）
+6.Meta後台管理與廣告投放操作經驗（加分）
+7.AI相關軟體應用能力（加分）
+8.電商平台營運與操作經驗（加分）
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市桃園區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[1年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[35000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[不拘]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2463489&HIRE_ID=14247621]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[舒美特精品傢俱有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260401]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[美編客服人員]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050303]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[美編人員及助理]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[2]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 官網及平台上下架管理維護資訊更新。
+2. FB粉絲專業及官方LINE網路廣告文案撰寫及活動規劃。
+3. 美編設計製圖、需會使用Illustrator、photoshop。   
+4. 處理每日出退換貨事宜、商品整理、庫存管理。
+5. 接聽電話、客服處理與協助展示間接待客人。
+6. 公司文件、商品、檔案的建立及管理。
+7. 協助行政處理主管所交辦的其他事項。
+8. 做事細心有責任感且善於團隊合作。
+9. 維護辦公室環境與展間之整潔。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市龜山區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[1年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[35000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[38000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[高中]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=484432&HIRE_ID=14636595]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[海田鐵架帆布企業有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260901]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[網頁切版工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050313]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[網頁設計師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[2]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.WEB和MOBILE平台的網頁切版
+2.RWD響應是網站切版
+3.與PW、網頁設計師(UI/UX)及網頁程式工程師進行協作]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市中壢區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[2年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2502157&HIRE_ID=11972855]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[樺康智雲股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260624]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[產品設計工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050307]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[工業產品設計師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 技術資料及規範研讀。
+2. 產品規格設計（設計卡、規格書、成本計算）。
+3. 樣品分析。
+4. ERP BOM 資料建立及維護。
+5. 產品、原料設計規範審查及制訂。
+6. 專案開發及執行。
+7. 新產品開發研究。
+8. 現場生產參數收集及統計。
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市楊梅區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[38000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[45000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=136199&HIRE_ID=14391189]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[大東電業廠股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260525]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[美編設計人員]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050303]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[美編人員及助理]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[3]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[額滿為止]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 網頁圖片素材製作、商品圖美化編輯、網站活動及BANNER設計製作。
+2. 製作網站Banner、EDM、廣告視覺、社群媒體貼文素材生成。
+3. 廣告投放所需之產品插圖、美編設計。
+4. 網路平台、社群平台（如Facebook、Instagram、threads等）之視覺素材設計需求。
+5. 其他主管交辦事項。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市龍潭區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[1年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[32000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[36000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[高職]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=718189&HIRE_ID=14794965]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[手信坊股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261106]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[永續產品工業設計師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050307]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[工業產品設計師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[✦ 產品設計與創新
+☑規劃並執行產品外觀設計、配合料件設計與機構提案（3D PRO-E 必備）。
+☑分析產品分模與組裝可行性，提出優化方案。
+☑模具檢討與試模，確保設計能真正落地量產。
+✦ 跨部門協作與供應鏈整合
+☑與供應商合作開發、詢價、樣品製作與發包管理。
+☑與協力廠商有效溝通，讓設計與製造精準對接。
+✦ 驗證與品質控管
+☑規劃並執行設計驗證與測試，確保產品符合品質與安全標準。
+☑建立研發紀錄與設計文件，確保開發歷程完整。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市龍潭區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[38000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[50000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=881590&HIRE_ID=14473271]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[歐萊德國際股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260625]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[2D繪圖員]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050302]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[電腦繪圖美工人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[2]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.配電盤繪圖 2.材料開立]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市龜山區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[35000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[43000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[高職]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1057262&HIRE_ID=14838707]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[東金電機有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261125]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[紙結構設計師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050301]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[美術、商業設計師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[3]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[商品設計]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市龍潭區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[1年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[35000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[45000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2260005&HIRE_ID=12681073]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[樺一包裝科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260624]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[美編設計人員]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050303]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[美編人員及助理]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[2]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.曬版出圖 (無經驗者可學)
+2.審稿、改稿、校對
+3.設計平面文宣、海報、DM及T-shirt圖案
+5.與業務、企劃等相關人員配合執行專案
+6.協助拍攝商品型錄 (擅長修圖、去背製作經驗者佳)
+7.網站Banner、EDM宣傳物製作及活動頁設計
+8.收發寄送貨運
+9.現場溝通排程
+10.其他主管交辦事項
+【務必熟操作 Illustrator/Photoshop；具備攝影技能佳;有網版印花相關經驗，具實際印花分色經驗佳;應試者請提供作品集;自我要求高、認真負責;熟悉圖檔分色者優具企圖心與責任感，有團隊合作概念;細心、負責、對工作有熱忱;對流行敏銳度高，熟悉服裝製作流程;可獨立作業，與對外廠商溝通協調能力;具備基本服裝製作能力】
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市蘆竹區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[33000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[高中]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=385019&HIRE_ID=14828083]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[怡凌股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261120]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[平面美編]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050303]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[美編人員及助理]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[5]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20261231]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[印前作業編修]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市龍潭區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[1年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[35000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[45000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2260005&HIRE_ID=12681075]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[樺一包裝科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260624]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[經理特助【歡迎新鮮人】]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[05]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[廣告／公關／設計]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[050311]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[平面廣告設計員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[2]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20271215]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[工作要求：
+1. 熟練操作 photoshop 和 excle。
+2. 歡迎無經驗，應屆畢業生、社會新鮮人。
+3. 有汽機車駕照。開車熟練（自排）。偶爾會需要開車。
+4. 做事認真負責，仔細！真誠，有責任心！
+工作內容：
+1. 協助經理處理每日訂單excle文檔作業。
+2. 協助門市客人，搬貨上車。請自行斟酌體能。
+3. 網站圖片更新，banner設計。熟練 photoshop基本操作。
+4. 購物網站，商品上架，平台客服回復。
+工作時間：週一~週五 8:30~17:30 
+休假時間：周休二日，見紅休。
+聯絡人：0908131219 佳佳（line同號，請搜電話哦）]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[桃園市八德區]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[30000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[32000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[不拘]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2531959&HIRE_ID=13407591]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[宇恆衛浴企業社]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260113]]></TRANDATE（職缺更新日期）>
+</Data>
+</DataList>

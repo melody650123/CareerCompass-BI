@@ -1,0 +1,401 @@
+﻿vacancy_id,skill_id,requirement,matched_alias,required_evidence,preferred_evidence,mention_evidence
+twjobs-186921-13810027,linux,未標示,linux,,,1.管理Window與Linux伺服器
+twjobs-186921-13810027,aws,未標示,aws,,,3.設定AWS、Azure等雲端服務
+twjobs-186921-13810027,azure,未標示,azure,,,3.設定AWS、Azure等雲端服務
+twjobs-497576-14801017,sql,未標示,sql,,,熟悉MS SQL Stored Procedure 、Smart Query及 ETL 工具(Trinity)
+twjobs-497576-14801017,etl,未標示,etl,,,熟悉MS SQL Stored Procedure 、Smart Query及 ETL 工具(Trinity)
+twjobs-2728579-14832887,machine_learning,未標示,機器學習,,,AI、機器學習與演算法研究
+twjobs-2728579-14832887,data_viz,未標示,資料視覺化,,,數據分析與資料視覺化
+twjobs-497576-14833183,python,未標示,python,,,"駐點金融業(銀行)工作, 需有2年以上Python程式設計實務經驗,"
+twjobs-497576-14833183,pandas,未標示,pandas,,,熟悉 pandas、openpyxl、xlsxwriter 及 pymupdf、tabula 等 Python 文件處理套件
+twjobs-497576-14833183,selenium,未標示,selenium,,,熟悉 selenium、playwright 等 Python 瀏覽器自動化套件
+twjobs-497576-14833183,playwright,未標示,playwright,,,熟悉 selenium、playwright 等 Python 瀏覽器自動化套件
+twjobs-497576-14833183,etl,未標示,etl,,,具備資料處理、報表自動化或 ETL 開發經驗
+twjobs-413411-14843183,html,未標示,html,,,"【無求職意願者勿洽/無誠勿試】請至官網 https://www.caves.com.tw/HumanResources.html 查詢應徵方式並投遞完整履歷,合適者會主動聯繫,勿電洽"
+twjobs-413411-14843183,sql,未標示,sql,,,熟悉資料庫之SQL語法指令(PL/SQL或T-SQL)
+twjobs-60731-14821967,fpga,未標示,fpga,,,1.FPGA電腦視覺演算法開發
+twjobs-60731-14821967,computer_vision,未標示,電腦視覺,,,1.FPGA電腦視覺演算法開發
+twjobs-209183-14818431,dotnet,未標示,asp.net,,,2-1.Asp.net與Angular開發經驗
+twjobs-209183-14818431,angular,未標示,angular,,,2-1.Asp.net與Angular開發經驗
+twjobs-209183-14818431,csharp,未標示,c#,,,3-1.C#開發技能
+twjobs-209183-14818431,go,未標示,golang,,,4-1.熟悉Golang語言
+twjobs-209183-14818431,api,未標示,web api,,,"4-2.熟悉Web API串接及設計,具備結構化和彈性的API設計經驗"
+twjobs-209183-14818431,linux,未標示,linux,,,4-5.有Linux操作經驗
+twjobs-209183-14818431,agile,未標示,agile,,,-Agile(Scrum)軟體開發流程實務經驗
+twjobs-209183-14818431,scrum,未標示,scrum,,,-Agile(Scrum)軟體開發流程實務經驗
+twjobs-209183-14818431,sql_server,未標示,sql server,,,-Microsoft SQL Server資料庫系統規劃、設計與建置相關經驗
+twjobs-86369-14815963,aws,未標示,aws,,,6、雲端維運(如AWS等)
+twjobs-1730-14825519,powerbuilder,未標示,powerbuilder,,,2.使用 Powerbuilder 工具進行系統開發
+twjobs-375515-14004607,sql,未標示,sql,,,懂SQL 及Linux 語法、PostgreSQL佳
+twjobs-375515-14004607,linux,未標示,linux,,,懂SQL 及Linux 語法、PostgreSQL佳
+twjobs-375515-14004607,postgresql,未標示,postgresql,,,懂SQL 及Linux 語法、PostgreSQL佳
+twjobs-1236-14821943,project_management,加分,專案管理,,具有專案管理經驗尤佳,"1.負責公司內部系統、網站或應用程式開發需求,進行需求釐清、可行性評估、專案管理、開發協調、測試及驗收追蹤"
+twjobs-2563989-14371643,linux,未標示,linux,,,Windows/Linux系統伺服器管理、系統監控、漏洞修補與維運作業
+twjobs-1236-14820273,sql,未標示,sql,,,4、資料庫設計、管理及 SQL 撰寫
+twjobs-1236-14820273,api,未標示,api,,,1、熟悉 API 串接開發
+twjobs-2697537-14776657,llm,未標示,大語言模型,,,4.大語言模型API串接與應用開發
+twjobs-2697537-14776657,api,未標示,api,,,4.大語言模型API串接與應用開發
+twjobs-2697537-14776657,linux,未標示,linux,,,"5.熟Linux, Python, RDB資料庫"
+twjobs-2697537-14776657,python,未標示,python,,,"5.熟Linux, Python, RDB資料庫"
+twjobs-2289963-14860307,sql,未標示,sql,,,"熟悉MS SQL語法、資料查詢與報表開發,維護更新公司網頁"
+twjobs-36408-14842991,spring_boot,未標示,spring boot,,,"Spring Boot 框架撰寫 RESTful API,串接資料庫與前端應用"
+twjobs-36408-14842991,rest_api,未標示,restful api,,,"Spring Boot 框架撰寫 RESTful API,串接資料庫與前端應用"
+twjobs-36408-14842991,api,未標示,api,,,"根據規格文件或需求說明,開發與維護 API 程式"
+twjobs-36408-14842991,linux,未標示,linux,,,"協助部署系統至 Linux 環境,處理測試與上線流程"
+twjobs-36408-14842991,sql,未標示,sql,,,撰寫與維護 SQL 程式(如 Stored Procedure、View、Trigger 等)
+twjobs-2481153-13741355,aws,未標示,aws,,,"向學生傳授雲端(AWS、GCP)或 AI 等技術,採用淺顯易懂且互動性高的教學方式,致力於培育優秀的雲端與軟體人才"
+twjobs-2481153-13741355,gcp,未標示,gcp,,,"向學生傳授雲端(AWS、GCP)或 AI 等技術,採用淺顯易懂且互動性高的教學方式,致力於培育優秀的雲端與軟體人才"
+twjobs-36408-14842957,api,未標示,api,,,"3.與團隊協作開發前端平台和API串接,編寫高性能且可重用的程式碼,並進行自動化測試以確保產品品質"
+twjobs-1730-14825563,laravel,未標示,laravel,,,1.開發與維護 Laravel 後端系統功能
+twjobs-1730-14825563,api,未標示,api,,,2.API 開發、串接與第三方服務整合
+twjobs-244789-14785759,sql_server,未標示,sql server,,,3.SQL SERVER 維護管理
+twjobs-244789-14785759,sql,未標示,sql,,,DHCP、DNS、Ethernet、Firewall、Hubs/ Routers、LAN、TCP/IP、VLAN、VPN、WAN、MS SQL、Visual C#、Visual Studio、C#、ASP.NET
+twjobs-244789-14785759,csharp,未標示,c#,,,DHCP、DNS、Ethernet、Firewall、Hubs/ Routers、LAN、TCP/IP、VLAN、VPN、WAN、MS SQL、Visual C#、Visual Studio、C#、ASP.NET
+twjobs-244789-14785759,dotnet,未標示,asp.net,,,DHCP、DNS、Ethernet、Firewall、Hubs/ Routers、LAN、TCP/IP、VLAN、VPN、WAN、MS SQL、Visual C#、Visual Studio、C#、ASP.NET
+twjobs-2453411-14805295,project_management,加分,專案管理,,有JIRA/Confluence等專案管理工具使用經驗,一年以上專案管理相關工作經驗
+twjobs-2453411-14805295,scrum,加分,scrum,,有Scrum相關證照,
+twjobs-2453411-14805295,jira,加分,jira,,有JIRA/Confluence等專案管理工具使用經驗,
+twjobs-2453411-14805295,confluence,加分,confluence,,有JIRA/Confluence等專案管理工具使用經驗,
+twjobs-1081888-14745073,sql,未標示,sql,,,3.資料庫schema設計及SQL 撰寫
+twjobs-2306433-14753475,linux,未標示,linux,,,2.對linux熟悉有虛擬平台的安裝使用經驗
+twjobs-2306433-14753475,python,未標示,python,,,4.熟悉Python工具
+twjobs-41434-14807703,sql,加分,sql,,5.有POS系統&資料庫SQL經驗尤佳,1.SQL基礎入門語法
+twjobs-36408-14842929,sql,未標示,sql,,,2.撰寫專案中較複雜的SQL程式
+twjobs-244789-14776697,sql,加分,sql 語法,,"◆技術敏銳度: 熟悉 SQL 語法查詢、理解程式運作邏輯,能加快與開發團隊的溝通效率",
+twjobs-244789-14781961,html,未標示,html,,,1.須能學習熟悉HTML、Java Script、CSS等Web語言
+twjobs-244789-14781961,javascript,未標示,java script,,,1.須能學習熟悉HTML、Java Script、CSS等Web語言
+twjobs-244789-14781961,css,未標示,css,,,1.須能學習熟悉HTML、Java Script、CSS等Web語言
+twjobs-244789-14781961,csharp,未標示,c#,,,"2.須能學習熟悉C#或VB.Net, ASP.Net"
+twjobs-244789-14781961,dotnet,未標示,vb.net,,,"2.須能學習熟悉C#或VB.Net, ASP.Net"
+twjobs-244789-14781961,sql,未標示,sql,,,"3.須能學習熟悉Windows Server,IIS,MS-SQL或Oracle"
+twjobs-244789-14781961,flutter,加分,flutter,,4.熟悉Flutter 尤佳(優先錄取),ASP.NET、C#、Delphi、Visual Basic .net、Visual Studio .net、MS SQL、Oracle、Flutter、JavaScript、IIS
+twjobs-2697537-14841779,rag,未標示,rag,,,"1.協助客戶了解 AI 應用需求,規劃 AI Agent、RAG、企業 AI 等解決方案"
+twjobs-2697537-14841779,llm,未標示,llm,,,"3.串接 LLM、API、企業系統及資料來源,協助 AI 應用落地"
+twjobs-2697537-14841779,api,未標示,api,,,"3.串接 LLM、API、企業系統及資料來源,協助 AI 應用落地"
+twjobs-1730-14825555,csharp,未標示,c#,,,1.使用C#以及.NET Core 進行應用程式與其服務的程式設計、開發、測試
+twjobs-1730-14825555,dotnet,未標示,.net core,,,1.使用C#以及.NET Core 進行應用程式與其服務的程式設計、開發、測試
+twjobs-888656-13484071,linux,未標示,linux,,,5.Windows/Linux programming experience
+twjobs-36408-14843005,spring_boot,未標示,spring boot,,,"使用 Spring Boot 撰寫 RESTful API,實作後端服務"
+twjobs-36408-14843005,rest_api,未標示,restful api,,,"使用 Spring Boot 撰寫 RESTful API,實作後端服務"
+twjobs-36408-14842903,csharp,未標示,c#,,,"1.負責產品開發、程式設計、分析與撰寫(C# , WinForm)"
+twjobs-152364-14850335,linux,未標示,linux,,,5.熟稔linux /windows
+twjobs-971137-14796341,android,未標示,android,,,App 開發與維護: 負責 Android 地面站應用程式的設計、開發、測試與後續維護
+twjobs-2680487-14819737,sql_server,未標示,sql server,,,2.公司平台Web程式及Mail Server、Windows Server 2012 R2、SQL Server維護
+twjobs-993018-14752285,linux,未標示,linux,,,熟悉Linux環境操作與KVM虛擬化技術
+twjobs-152364-14850329,linux,未標示,linux,,,2.具備windows 及LINUX 設備設定、安裝、維修能力
+twjobs-2506905-14341269,php,未標示,php,,,• 具備 PHP 框架 Laravel 能力
+twjobs-2506905-14341269,laravel,未標示,laravel,,,• 具備 PHP 框架 Laravel 能力
+twjobs-2506905-14341269,mysql,未標示,mysql,,,• MySQL/MariaDB操作與資料表設計概念
+twjobs-2506905-14341269,mariadb,未標示,mariadb,,,• MySQL/MariaDB操作與資料表設計概念
+twjobs-2506905-14341269,git,未標示,git,,,• 熟悉Git 版本控制操作流程
+twjobs-2506905-14341269,docker,未標示,docker,,,• 使用過Docker進行開發及環境佈署
+twjobs-2506905-14341269,gcp,未標示,gcp,,,• 使用過GCP進行佈署VM、建置資料庫、相關功能操作
+twjobs-917958-14733959,api,未標示,api,,,"設計並建置自動化測試框架(UI 自動化、API 自動化),提升測試覆蓋率"
+twjobs-917958-14733959,jira,未標示,jira,,,"使用 JIRA 進行問題追蹤與管理,維持測試流程的透明度與效率"
+twjobs-409842-14850945,gitlab,未標示,gitlab,,,"1.研發系統維運,GitLab、CI runner設定維運及帳號權限"
+twjobs-2456585-14859059,linux,未標示,linux,,,(4) 熟悉windows、Mac、Linux等作業系統
+twjobs-403920-14265103,cpp,未標示,c++,,,2、修改與測試 C++ / C# 控制程式
+twjobs-403920-14265103,csharp,未標示,c#,,,2、修改與測試 C++ / C# 控制程式
+twjobs-403920-14265103,plc,未標示,plc,,,3、協助整合 機器視覺、PLC I/O、Motion / Robot
+twjobs-403920-14265103,opencv,未標示,opencv,,,有 Vision / OpenCV 基礎
+twjobs-106980-14397763,csharp,未標示,c#,,,2.C#軟體流程開發與UI設計指導
+twjobs-2425715-14752293,project_management,未標示,專案管理,,,4.資訊化專案管理與執行
+twjobs-150079-14624125,dotnet,未標示,asp.net,,,3.具ASP.NET、Visual Basic .net、Visual C++、MS SQL者佳
+twjobs-150079-14624125,cpp,未標示,visual c++,,,3.具ASP.NET、Visual Basic .net、Visual C++、MS SQL者佳
+twjobs-150079-14624125,sql,未標示,sql,,,3.具ASP.NET、Visual Basic .net、Visual C++、MS SQL者佳
+twjobs-150079-14624125,android,未標示,android,,,4.有Android APP開發經驗者佳
+twjobs-150079-14624125,llm,未標示,大型語言模型,,,"5.具整合AI大型語言模型與工具,實作任務導向應用經驗者佳"
+twjobs-2657059-14837845,data_viz,未標示,資料視覺化,,,"自動化與 SPC/OEE 整合落地:主導 OEE(整體設備效率)計算模組與 SPC(統計製程管制)數據收集邏輯的落地實作,透過資料視覺化工具或報表系統,提供現場工程師即時的製程品質回饋"
+twjobs-1814-14579797,linux,加分,linux,,Windows系統建置、管理及維護 (具Linux系統管理經驗尤佳),
+twjobs-150085-14731105,php,未標示,php,,,1.內部專案開發與維護(需熟悉PHP、SQL、Laravel、JavaScript、HTML、CSS、Git 等)
+twjobs-150085-14731105,sql,未標示,sql,,,1.內部專案開發與維護(需熟悉PHP、SQL、Laravel、JavaScript、HTML、CSS、Git 等)
+twjobs-150085-14731105,laravel,未標示,laravel,,,1.內部專案開發與維護(需熟悉PHP、SQL、Laravel、JavaScript、HTML、CSS、Git 等)
+twjobs-150085-14731105,javascript,未標示,javascript,,,1.內部專案開發與維護(需熟悉PHP、SQL、Laravel、JavaScript、HTML、CSS、Git 等)
+twjobs-150085-14731105,html,未標示,html,,,1.內部專案開發與維護(需熟悉PHP、SQL、Laravel、JavaScript、HTML、CSS、Git 等)
+twjobs-150085-14731105,css,未標示,css,,,1.內部專案開發與維護(需熟悉PHP、SQL、Laravel、JavaScript、HTML、CSS、Git 等)
+twjobs-150085-14731105,git,未標示,git,,,1.內部專案開發與維護(需熟悉PHP、SQL、Laravel、JavaScript、HTML、CSS、Git 等)
+twjobs-2526919-14342723,csharp,未標示,c#,,,C#軟體流程開發與UI設計
+twjobs-153297-14638067,excel,未標示,excel,,,7.EXCEL、VBA、VB Script開發與使用者電腦問題排除
+twjobs-965033-14838763,excel,未標示,excel,,,"■ 熟悉 Word、Excel、PowerPoint,能處理基本報表與圖表製作"
+twjobs-150084-14528977,project_management,未標示,專案管理,,,專案管理與執行
+twjobs-1164864-14795303,rag,未標示,rag,,,"負責生成式 AI、ChatBot、AI Agent、企業系統之開發、功能優化與日常維運,設計 Prompt、RAG 及知識庫架構,整合企業內外部 API,研究新模型並完成 PoC,持續優化 AI 回覆品質、系統效能與維運成本,撰寫相關技術文件,並完成主管交辦事項"
+twjobs-1164864-14795303,api,未標示,api,,,"負責生成式 AI、ChatBot、AI Agent、企業系統之開發、功能優化與日常維運,設計 Prompt、RAG 及知識庫架構,整合企業內外部 API,研究新模型並完成 PoC,持續優化 AI 回覆品質、系統效能與維運成本,撰寫相關技術文件,並完成主管交辦事項"
+twjobs-150630-14814199,cpp,未標示,vc++,,,1.熟VC++/MFC
+twjobs-150630-14814199,api,未標示,webapi,,,5.WebService/WebAPI
+twjobs-150084-14331001,oracle_db,未標示,oracle database,,,1.Oracle Database/MS SQL規劃、安裝管理與維運
+twjobs-150084-14331001,sql,未標示,sql,,,1.Oracle Database/MS SQL規劃、安裝管理與維運
+twjobs-149861-14795913,python,未標示,python,,,•Python
+twjobs-149861-14795913,javascript,未標示,javascript,,,•JavaScript
+twjobs-150084-14666383,git,未標示,git,,,4.熟悉版控工具 (Git/SVN)
+twjobs-879474-14659701,csharp,加分,c#,,"(3)以Visual Studio開發環境為主,熟悉相關程式開發工具(VB/C#.Net)為佳",
+twjobs-879474-14659701,dotnet,加分,.net,,"(3)以Visual Studio開發環境為主,熟悉相關程式開發工具(VB/C#.Net)為佳",
+twjobs-1086-14376519,csharp,未標示,c#,,,"3.網頁開發:使用C#及前端技術進行網頁程式開發,熟悉HTML、CSS、JavaScript及前端框架 (Angular)"
+twjobs-1086-14376519,html,未標示,html,,,"3.網頁開發:使用C#及前端技術進行網頁程式開發,熟悉HTML、CSS、JavaScript及前端框架 (Angular)"
+twjobs-1086-14376519,css,未標示,css,,,"3.網頁開發:使用C#及前端技術進行網頁程式開發,熟悉HTML、CSS、JavaScript及前端框架 (Angular)"
+twjobs-1086-14376519,javascript,未標示,javascript,,,"3.網頁開發:使用C#及前端技術進行網頁程式開發,熟悉HTML、CSS、JavaScript及前端框架 (Angular)"
+twjobs-1086-14376519,angular,未標示,angular,,,"3.網頁開發:使用C#及前端技術進行網頁程式開發,熟悉HTML、CSS、JavaScript及前端框架 (Angular)"
+twjobs-1086-14376519,mongodb,未標示,mongodb,,,"5.數據處理:熟悉Oracle及MongoDB數據庫,能夠進行數據設計和查詢優化"
+twjobs-1086-14376519,etl,未標示,etl,,,"3.數據整合與處理:整合多來源數據,進行ETL工作"
+twjobs-151424-14707759,plc,加分,plc,,"熟悉OMRON PLC(CJ,NJ Series) , HMI(Proface,Fuji)者尤佳",1.設備整機開發、規劃、PLC程式撰寫、HMI應用
+twjobs-883447-14715487,csharp,未標示,c#,,,"1.熟悉C#開發,具備 ASP.NET MVC 5、ASP.NET Web API 開發經驗,熟悉.NET Framework與.NET(Core/5+)"
+twjobs-883447-14715487,dotnet,加分,asp.net,,8.具備ASP.NET Boilerplate(ABP)開發經驗尤佳,"1.熟悉C#開發,具備 ASP.NET MVC 5、ASP.NET Web API 開發經驗,熟悉.NET Framework與.NET(Core/5+)"
+twjobs-883447-14715487,api,未標示,web api,,,"1.熟悉C#開發,具備 ASP.NET MVC 5、ASP.NET Web API 開發經驗,熟悉.NET Framework與.NET(Core/5+)"
+twjobs-883447-14715487,docker,未標示,docker,,,"2.具備Docker與Docker Compose使用經驗,了解容器化部署流程"
+twjobs-883447-14715487,linux,未標示,linux,,,5.具備 Linux 環境操作能力與基本 DevOps 概念
+twjobs-6848-14415403,llm,未標示,大型語言模型,,,"設計、開發和維護資料處理流程,以支援大型語言模型(LLM)的訓練和推理"
+twjobs-6848-14415403,api,未標示,api,,,"開發和維護API,以支援LLM的應用和服務"
+twjobs-6848-14415403,mongodb,未標示,mongodb,,,"管理和優化資料庫,包括MongoDB和OpenSearch,以確保資料的高效存取和查詢"
+twjobs-6848-14415403,opensearch,未標示,opensearch,,,"管理和優化資料庫,包括MongoDB和OpenSearch,以確保資料的高效存取和查詢"
+twjobs-6848-14415403,python,未標示,python,,,"熟練掌握Python程式設計,能夠編寫高效、可維護的程式碼"
+twjobs-6848-14415403,sql,未標示,sql,,,"精通SQL,能夠撰寫複雜的查詢語句,進行資料抽取、轉換和載入(ETL)操作"
+twjobs-6848-14415403,etl,未標示,etl,,,"精通SQL,能夠撰寫複雜的查詢語句,進行資料抽取、轉換和載入(ETL)操作"
+twjobs-6848-14415403,rest_api,未標示,restful api,,,"熟悉RESTful API的設計、開發和維護,能夠與前端或其他服務進行有效的資料交換"
+twjobs-150084-14338957,csharp,未標示,c#,,,"3.熟悉Visual C#,FineReport,版控工具(Git/SVN)"
+twjobs-150084-14338957,git,未標示,git,,,"3.熟悉Visual C#,FineReport,版控工具(Git/SVN)"
+twjobs-6848-14415355,nlp,未標示,自然語言處理,,,4.追蹤生成式 AI 和自然語言處理(NLP)領域的最新技術進展
+twjobs-770649-14824249,excel,未標示,excel,,,4.具備電腦組裝/網路設定相關知識、熟悉Excel VBA巨集使用
+twjobs-2316661-14848397,cpp,未標示,c++,,,1.熟悉 C++、Linux、MySQL 2.具Client / Server架構開發經驗者佳 3.具Linux軟/硬體整合經驗者佳 4.熟悉加減密演算及保護經驗者佳 5.有系統開發經驗者佳
+twjobs-2316661-14848397,linux,未標示,linux,,,1.熟悉 C++、Linux、MySQL 2.具Client / Server架構開發經驗者佳 3.具Linux軟/硬體整合經驗者佳 4.熟悉加減密演算及保護經驗者佳 5.有系統開發經驗者佳
+twjobs-2316661-14848397,mysql,未標示,mysql,,,1.熟悉 C++、Linux、MySQL 2.具Client / Server架構開發經驗者佳 3.具Linux軟/硬體整合經驗者佳 4.熟悉加減密演算及保護經驗者佳 5.有系統開發經驗者佳
+twjobs-893621-14686903,fpga,未標示,fpga,,,FPGA 開發與功能驗證:
+twjobs-893621-14686903,cpp,未標示,c++,,,*編寫清晰、高效的 C/C++ 與 Assembly 參考程式碼
+twjobs-804914-14367919,cpp,未標示,c++,,,熟悉至少一種程式語言(C/C++、C#、Python 等)
+twjobs-804914-14367919,csharp,未標示,c#,,,熟悉至少一種程式語言(C/C++、C#、Python 等)
+twjobs-804914-14367919,python,未標示,python,,,熟悉至少一種程式語言(C/C++、C#、Python 等)
+twjobs-804914-14367919,plc,加分,plc,,熟悉 PLC 開發或 Linux 環境操作者尤佳,
+twjobs-804914-14367919,linux,加分,linux,,熟悉 PLC 開發或 Linux 環境操作者尤佳,
+twjobs-804914-14367919,git,加分,git,,熟悉 Git/CI/CD 開發流程者尤佳,
+twjobs-804914-14367919,ci_cd,加分,ci/cd,,熟悉 Git/CI/CD 開發流程者尤佳,
+twjobs-101092-14669217,csharp,未標示,c#,,,1	Visual studio (C#/VB)應用程式開發與設計
+twjobs-101092-14669217,dotnet,未標示,asp.net,,,ASP.NET (MVC)系統網頁開發與設計
+twjobs-396344-14790813,ci_cd,未標示,ci/cd,,,1.各項產品線之產品開發與維護及CI/CD
+twjobs-396344-14790813,api,未標示,api,,,"2.產品規格設計、文件撰寫(技術文件, API 文件 etc.)"
+twjobs-396344-14790813,java,未標示,java,,,"具備 Java/Web, Web RestFul API 程式開發、系統維運及問題排除能力"
+twjobs-396344-14790813,rest_api,未標示,restful api,,,"具備 Java/Web, Web RestFul API 程式開發、系統維運及問題排除能力"
+twjobs-396344-14790813,spring,未標示,spring,,,"理解 Java Framework (Spring, Spring Boot, Struts etc.)"
+twjobs-396344-14790813,spring_boot,未標示,spring boot,,,"理解 Java Framework (Spring, Spring Boot, Struts etc.)"
+twjobs-396344-14790813,javascript,未標示,javascript,,,"前端理解使用 Javascript, jQuery"
+twjobs-396344-14790813,jquery,未標示,jquery,,,"前端理解使用 Javascript, jQuery"
+twjobs-396344-14790813,sql_server,未標示,ms sql server,,,"熟悉資料庫操作語法與優化 (MS SQL Server, Oracle, PostgreSQL)"
+twjobs-396344-14790813,postgresql,未標示,postgresql,,,"熟悉資料庫操作語法與優化 (MS SQL Server, Oracle, PostgreSQL)"
+twjobs-396344-14790813,git,未標示,git,,,熟悉 SVN / Git 版控工具
+twjobs-396344-14790813,linux,未標示,linux,,,基本的 Linux 系統操作能力
+twjobs-2445269-14848659,plc,未標示,plc,,,協助 PLC、IoT 感測器及工控設備網路連線與測試
+twjobs-56745-14314525,plc,未標示,plc,,,1.PLC系統開發與維護: 負責Keyence(KV系列)、Beckhoff(TwinCAT)之程式Ladder/ST編寫與除錯
+twjobs-923386-14658663,csharp,加分,c#,,3.具 C#.VB經驗尤佳,
+twjobs-923386-14658687,java,未標示,java,,,1.Java/AgentFlow 開發經驗佳
+twjobs-923386-14658687,ios,未標示,ios,,,3.具Andriod、iOS App  開發經驗佳
+twjobs-923386-14658687,llm,未標示,llm,,,4.具 LLM/AI Agent經驗佳
+twjobs-1163827-14246841,linux,未標示,linux,,,"開發韌體於網路攝影機/影音伺服器/IoT相關產品,熟悉:Linux系統,RTOS系統, MCU, Embedded system 的開發與維護"
+twjobs-1163827-14246841,html,未標示,html,,,HTML/Javascript/CSS 網頁程式設計 or
+twjobs-1163827-14246841,javascript,未標示,javascript,,,HTML/Javascript/CSS 網頁程式設計 or
+twjobs-1163827-14246841,css,未標示,css,,,HTML/Javascript/CSS 網頁程式設計 or
+twjobs-2215223-14451741,scada,未標示,scada,,,辦理SCADA、GIS及相關設備請購文件、履約管理及技術文件建置
+twjobs-35023-14765259,cpp,未標示,c++,,,1.熟悉 C/C++/js/Python/css/html ...等
+twjobs-35023-14765259,python,未標示,python,,,1.熟悉 C/C++/js/Python/css/html ...等
+twjobs-35023-14765259,css,未標示,css,,,1.熟悉 C/C++/js/Python/css/html ...等
+twjobs-35023-14765259,html,未標示,html,,,1.熟悉 C/C++/js/Python/css/html ...等
+twjobs-35023-14765259,linux,未標示,linux,,,2.熟悉 Linux/Unix 開發環境下的 make 和 makefile 及 shell
+twjobs-221731-13247979,project_management,未標示,專案管理,,,資深leader : 須具備專案管理能力/PG 工程師
+twjobs-221731-13247979,linux,未標示,linux,,,3.在Linux或Android平台上實做Netflix相關功能(for senior engineer)
+twjobs-221731-13247979,android,未標示,android,,,3.在Linux或Android平台上實做Netflix相關功能(for senior engineer)
+twjobs-221731-13247979,cpp,未標示,c++,,,需求程式語言 : C/C++
+twjobs-221731-13247979,git,未標示,git,,,"相關系統 : 專案管理經驗, Git"
+twjobs-888656-13399979,linux,未標示,linux,,,5.Windows/Linux programming experience
+twjobs-151134-14719803,scada,未標示,scada,,,1.SCADA 程式撰寫、圖面繪製
+twjobs-2464029-14798481,sql,未標示,sql,,,5.熟悉 SQL(PL/SQL & Procedure)
+twjobs-2464029-14798481,git,未標示,git,,,7.Git
+twjobs-2464029-14798481,llm,未標示,llm,,,1.LLM & AI know how
+twjobs-2464029-14798481,python,未標示,python,,,4.程式語言能力(Python、Perl、PHP...)
+twjobs-2464029-14798481,perl,未標示,perl,,,4.程式語言能力(Python、Perl、PHP...)
+twjobs-2464029-14798481,php,未標示,php,,,4.程式語言能力(Python、Perl、PHP...)
+twjobs-149877-14855815,project_management,未標示,專案管理,,,負責技術評估、客戶溝通、專案管理及團隊培育
+twjobs-1984-14782981,sql,未標示,sql,,,2.撰寫 SQL 基礎查詢進行資料確認與錯誤判斷
+twjobs-1984-14782981,api,未標示,api,,,1.運用 Power Automate、VBA 或 API 串接進行內部流程自動化與 AI 工具應用
+twjobs-437960-14602851,sql,加分,sql,,4、專長需求:MS SQL、ASP.NET、C# (具Javascript、JQuery、Git開發經驗尤佳),
+twjobs-437960-14602851,dotnet,加分,asp.net,,4、專長需求:MS SQL、ASP.NET、C# (具Javascript、JQuery、Git開發經驗尤佳),
+twjobs-437960-14602851,csharp,加分,c#,,4、專長需求:MS SQL、ASP.NET、C# (具Javascript、JQuery、Git開發經驗尤佳),
+twjobs-437960-14602851,javascript,加分,javascript,,4、專長需求:MS SQL、ASP.NET、C# (具Javascript、JQuery、Git開發經驗尤佳),
+twjobs-437960-14602851,jquery,加分,jquery,,4、專長需求:MS SQL、ASP.NET、C# (具Javascript、JQuery、Git開發經驗尤佳),
+twjobs-437960-14602851,git,加分,git,,4、專長需求:MS SQL、ASP.NET、C# (具Javascript、JQuery、Git開發經驗尤佳),
+twjobs-431491-14782409,llm,未標示,大型語言模型,,,○ 大型語言模型(LLM)微調、RAG系統或AI Agent應用開發與架構設計
+twjobs-431491-14782409,rag,未標示,rag,,,○ 大型語言模型(LLM)微調、RAG系統或AI Agent應用開發與架構設計
+twjobs-431491-14782409,api,未標示,api,,,○ AI系統前端介面與後端 API 整合
+twjobs-20940-14790395,sql,未標示,sql,,,Oracle/MS-SQL資料庫日常維護、監控維護、異常處理、安全管理、備份備援(HA/DR)、權限管理
+twjobs-20940-14790369,project_management,未標示,專案管理,,,資安專案管理、推動與執行
+twjobs-2376311-14712253,scada,未標示,scada,,,1.負責SCADA系統相關的程式設計、管理及持續優化維護
+twjobs-2609879-13983943,vue,未標示,vue,,,"前端框架開發,如Vue、angular、react等"
+twjobs-2609879-13983943,angular,未標示,angular,,,"前端框架開發,如Vue、angular、react等"
+twjobs-2609879-13983943,react,未標示,react,,,"前端框架開發,如Vue、angular、react等"
+twjobs-2609879-13983943,dotnet,未標示,.net core,,,"後端開發技能,如.Net Core、MVC、C#、MS-SQL、EF、WebService、API等"
+twjobs-2609879-13983943,csharp,未標示,c#,,,"後端開發技能,如.Net Core、MVC、C#、MS-SQL、EF、WebService、API等"
+twjobs-2609879-13983943,sql,未標示,sql,,,"後端開發技能,如.Net Core、MVC、C#、MS-SQL、EF、WebService、API等"
+twjobs-2609879-13983943,api,未標示,api,,,"後端開發技能,如.Net Core、MVC、C#、MS-SQL、EF、WebService、API等"
+twjobs-431491-14757569,linux,未標示,linux,,,b.熟悉 Linux/Windows 伺服器維運
+twjobs-2609879-13984047,rwd,未標示,響應式網頁設計,,,多瀏覽器版面相容性處理與響應式網頁設計
+twjobs-2609879-13984047,css,未標示,css3,,,"前端開發技能,如CSS3、JS、jQuery、Ajax、RWD、Bootstrap等"
+twjobs-2609879-13984047,jquery,未標示,jquery,,,"前端開發技能,如CSS3、JS、jQuery、Ajax、RWD、Bootstrap等"
+twjobs-2609879-13984047,vue,未標示,vue,,,"單頁式框架,如Vue、angular、react等"
+twjobs-2609879-13984047,angular,未標示,angular,,,"單頁式框架,如Vue、angular、react等"
+twjobs-2609879-13984047,react,未標示,react,,,"單頁式框架,如Vue、angular、react等"
+twjobs-2609879-13984047,dotnet,未標示,asp.net,,,"後端開發技能,如ASP.Net、MVC、C#、MS-SQL、EF、WebService、API等"
+twjobs-2609879-13984047,csharp,未標示,c#,,,"後端開發技能,如ASP.Net、MVC、C#、MS-SQL、EF、WebService、API等"
+twjobs-2609879-13984047,sql,未標示,sql,,,"後端開發技能,如ASP.Net、MVC、C#、MS-SQL、EF、WebService、API等"
+twjobs-2609879-13984047,api,未標示,api,,,"後端開發技能,如ASP.Net、MVC、C#、MS-SQL、EF、WebService、API等"
+twjobs-2376311-14712457,scada,未標示,scada,,,3.負責SCADA系統相關的程式設計、管理及持續優化維護
+twjobs-2609879-13984121,vue,未標示,vue,,,"精熟的前端框架開發技能及經驗,如Vue、angular、react等"
+twjobs-2609879-13984121,angular,未標示,angular,,,"精熟的前端框架開發技能及經驗,如Vue、angular、react等"
+twjobs-2609879-13984121,react,未標示,react,,,"精熟的前端框架開發技能及經驗,如Vue、angular、react等"
+twjobs-2609879-13984121,csharp,未標示,c#,,,"精熟的後端開發技能及經驗,包含C#、MVC、Net Core、MS-SQL、ORACLE、EF、WebService、API等"
+twjobs-2609879-13984121,sql,未標示,sql,,,"精熟的後端開發技能及經驗,包含C#、MVC、Net Core、MS-SQL、ORACLE、EF、WebService、API等"
+twjobs-2609879-13984121,api,未標示,api,,,"精熟的後端開發技能及經驗,包含C#、MVC、Net Core、MS-SQL、ORACLE、EF、WebService、API等"
+twjobs-118461-14841675,sql,未標示,sql,,,"MES架構、COBOL資料庫、C語言、資料庫介接、資料庫概念(Oracle、SQLServer)、SQL語法、 FortiGate 設定維護、Cisco Switch 設定維護、Windows Server(AD, DC)設定維護、機房維護"
+twjobs-91527-14767415,sql_server,未標示,sql server,,,協助維護資料庫(SQL Server / MySQL / Oracle 其一)
+twjobs-91527-14767415,mysql,未標示,mysql,,,協助維護資料庫(SQL Server / MySQL / Oracle 其一)
+twjobs-36866-14784739,java,未標示,java,,,1.. Java 程式語言 開發手機APP經驗者 或
+twjobs-36866-14784739,python,未標示,python,,,2.. Python 程式語言 開發API專案經驗者 或
+twjobs-36866-14784739,api,未標示,api,,,2.. Python 程式語言 開發API專案經驗者 或
+twjobs-36866-14784739,csharp,未標示,c#,,,3.. 具C#程式開發經驗者
+twjobs-45250-14749603,cpp,未標示,c++,,,1.熟悉MCU 程式開發、C/C++ /QT 程式語言介面開發、EtherCAT 工業網路通信、嵌入式系統與韌體設計
+twjobs-506203-14859261,linux,未標示,linux,,,4.熟悉作業系統運維管理(Vmware / Hyper-v / Windows server / Linux)
+twjobs-506203-14859261,php,未標示,php,,,※	詳情請參閱:建國科技大學人事室網站https://personnel.ctu.edu.tw/p/412-1007-613.php
+twjobs-54162-14761187,csharp,未標示,c#,,,1.MES工程師 –熟Microsoft.NET C#程式語言.-
+twjobs-54162-14761187,plc,未標示,plc,,,"-具機台連線與機台自動化通訊經驗,懂PLC佳."
+twjobs-54162-14761187,sql,未標示,sql,,,1.熟悉資料庫SQL語法
+twjobs-2357513-14850405,linux,未標示,linux,,,伺服器虛擬化管理:建置 Windows/Linux 環境、ESXi vSphere/vCenter 虛擬化平台與儲存系統(IBM Storage)
+twjobs-96614-14776269,csharp,未標示,c#,,,2.C#/.NET
+twjobs-96614-14776269,dotnet,未標示,.net,,,2.C#/.NET
+twjobs-96614-14776269,javascript,未標示,javascript,,,3.JavaScript/HTML5
+twjobs-96614-14776269,html,未標示,html5,,,3.JavaScript/HTML5
+twjobs-96614-14776269,sql,未標示,sql,,,4.SQL/PL/SQL/T-SQL
+twjobs-96614-14776269,python,未標示,python,,,5.Python
+twjobs-96614-14776269,api,未標示,api,,,6.API設計:RESTful API、SOAP等網路服務協定
+twjobs-96614-14776269,rest_api,未標示,restful api,,,6.API設計:RESTful API、SOAP等網路服務協定
+twjobs-54162-14811005,csharp,未標示,c#,,,1.MES工程師 –熟Microsoft.NET C#程式語言.-
+twjobs-54162-14811005,plc,未標示,plc,,,"-具機台連線與機台自動化通訊經驗,懂PLC佳."
+twjobs-36866-14789751,java,未標示,java,,,1.. 需具Java程式語言開發手機APP經驗
+twjobs-36866-14789751,python,未標示,python,,,2.. 需具Python程式語言開發手機API專案經驗
+twjobs-36866-14789751,api,未標示,api,,,2.. 需具Python程式語言開發手機API專案經驗
+twjobs-36866-14789751,csharp,未標示,c#,,,3.. 具C#開發經驗
+twjobs-132911-14799639,sql,未標示,sql,,,DBA(SQL、Oracle)工作管理
+twjobs-132911-14799639,csharp,未標示,c#,,,2.具3年以上使用C#、ASP.Net、Android Java開發經驗
+twjobs-132911-14799639,dotnet,未標示,asp.net,,,2.具3年以上使用C#、ASP.Net、Android Java開發經驗
+twjobs-132911-14799639,android,未標示,android,,,2.具3年以上使用C#、ASP.Net、Android Java開發經驗
+twjobs-132911-14799639,java,未標示,java,,,2.具3年以上使用C#、ASP.Net、Android Java開發經驗
+twjobs-132911-14799639,plc,未標示,plc,,,3.具3年以上CIM相關系統(MES、MCS、EAP、PLC、BC...)經驗
+twjobs-21646-14861113,java,未標示,java,,,技術支援: 熟悉至前後端程式語言(如 Java、C#、PHP、Python、MySQL 等)
+twjobs-21646-14861113,csharp,未標示,c#,,,技術支援: 熟悉至前後端程式語言(如 Java、C#、PHP、Python、MySQL 等)
+twjobs-21646-14861113,php,未標示,php,,,技術支援: 熟悉至前後端程式語言(如 Java、C#、PHP、Python、MySQL 等)
+twjobs-21646-14861113,python,未標示,python,,,技術支援: 熟悉至前後端程式語言(如 Java、C#、PHP、Python、MySQL 等)
+twjobs-21646-14861113,mysql,未標示,mysql,,,技術支援: 熟悉至前後端程式語言(如 Java、C#、PHP、Python、MySQL 等)
+twjobs-21646-14861113,sql_server,未標示,mssql,,,資料庫開發: 關聯式資料庫(如 MYSQL、MSSQL、PostgreSQL 等)
+twjobs-21646-14861113,postgresql,未標示,postgresql,,,資料庫開發: 關聯式資料庫(如 MYSQL、MSSQL、PostgreSQL 等)
+twjobs-73250-14843745,linux,未標示,linux,,,具基礎的 Windows/Linux 系統操作能力或網路基礎概念
+twjobs-132911-14799243,csharp,未標示,c#,,,1.熟C#、ASP.Net、Java Script等程式經驗
+twjobs-132911-14799243,dotnet,未標示,asp.net,,,1.熟C#、ASP.Net、Java Script等程式經驗
+twjobs-132911-14799243,javascript,未標示,java script,,,1.熟C#、ASP.Net、Java Script等程式經驗
+twjobs-132911-14799243,sql_server,未標示,ms sql server,,,2.熟資料庫 MS SQL Server、Oracle等經驗
+twjobs-132911-14799243,android,未標示,android,,,4.有任何BI或android studio 手機開發經驗者佳
+twjobs-132911-14799615,csharp,未標示,c#,,,"5.具C#,NET程式能力者佳"
+twjobs-115587-14780123,linux,未標示,linux,,,"伺服器管理與備份: 管理維護公司內部伺服器主機(Windows / Linux),落實資料規律備份與還原機制,確保資料安全無虞"
+twjobs-115587-14780123,sql,未標示,sql 語法,,,資料庫管理: 熟練使用 SQL 語法進行資料庫的查詢、維護、數據撈取與報表產出
+twjobs-115587-14780123,php,加分,php,,"程式撰寫與優化: 具備程式撰寫經驗(以 PHP、Python 尤佳),負責內部應用系統、網頁或自動化工具的開發、維護與邏輯修正",(2)具備 1 年以上 PHP 或 Python 等程式實際撰寫/維護經驗者佳
+twjobs-115587-14780123,python,加分,python,,"程式撰寫與優化: 具備程式撰寫經驗(以 PHP、Python 尤佳),負責內部應用系統、網頁或自動化工具的開發、維護與邏輯修正",(2)具備 1 年以上 PHP 或 Python 等程式實際撰寫/維護經驗者佳
+twjobs-829233-14843663,plc,未標示,plc,,,"工業自動化設備之 PLC 控制程式規劃、撰寫與邏輯架構設計(主要使用 Siemens 西門子、Mitsubishi 三菱或永宏等品牌),工業PID控制器,變頻器及伺服器等設備"
+twjobs-2437283-14842319,api,未標示,api,,,"整合各類感測器模組(攝影機、IMU感測器等),撰寫驅動程式或API"
+twjobs-355178-9900417,php,未標示,php,,,"3.具網頁程式開發經驗,熟悉PHP、MySQL、Ajax、JavaScript、HTML、CSS等網頁相關技術"
+twjobs-355178-9900417,mysql,未標示,mysql,,,"3.具網頁程式開發經驗,熟悉PHP、MySQL、Ajax、JavaScript、HTML、CSS等網頁相關技術"
+twjobs-355178-9900417,javascript,未標示,javascript,,,"3.具網頁程式開發經驗,熟悉PHP、MySQL、Ajax、JavaScript、HTML、CSS等網頁相關技術"
+twjobs-355178-9900417,html,未標示,html,,,"3.具網頁程式開發經驗,熟悉PHP、MySQL、Ajax、JavaScript、HTML、CSS等網頁相關技術"
+twjobs-355178-9900417,css,未標示,css,,,"3.具網頁程式開發經驗,熟悉PHP、MySQL、Ajax、JavaScript、HTML、CSS等網頁相關技術"
+twjobs-355178-9900417,laravel,加分,laravel,,"4.具備MVC開發概念, 熟Framework如Laravel者尤佳",
+twjobs-178635-14735687,csharp,未標示,c#,,,1.擅長C#、ASP.NET、Oracle、MS SQL、Windows Server 2012
+twjobs-178635-14735687,dotnet,未標示,asp.net,,,1.擅長C#、ASP.NET、Oracle、MS SQL、Windows Server 2012
+twjobs-178635-14735687,sql,未標示,sql,,,1.擅長C#、ASP.NET、Oracle、MS SQL、Windows Server 2012
+twjobs-178635-14735687,sql_server,加分,sql server,,3.具 Oracle 或 Microsoft SQL Server 資料庫開發能力經驗者尤佳,
+twjobs-413115-14825273,excel,未標示,excel,,,熟悉數據分析工具:例Excel(如樞紐、Vlookup)、SQL、ACCESS資料庫操作
+twjobs-413115-14825273,sql,未標示,sql,,,熟悉數據分析工具:例Excel(如樞紐、Vlookup)、SQL、ACCESS資料庫操作
+twjobs-413115-14825273,python,未標示,python,,,2.孰悉SQL語法、Python、ACCESS或其他商業智能工具
+twjobs-413115-14825273,pmp,未標示,pmp,,,3.具備PMP或其他專案管理相關證照
+twjobs-413115-14825273,project_management,未標示,專案管理,,,3.具備PMP或其他專案管理相關證照
+twjobs-355178-13944655,python,未標示,python,,,Python 基礎
+twjobs-355178-13944655,django,加分,django,,• 進階Django經驗:Django Signals、Middleware、Custom Commands、快取機制、Admin客製化、測試框架,Django 框架經驗
+twjobs-355178-13944655,rest_api,未標示,restful api,,,• 能設計RESTful API
+twjobs-355178-13944655,postgresql,未標示,postgresql,,,• 熟悉PostgreSQL或MySQL
+twjobs-355178-13944655,mysql,未標示,mysql,,,• 熟悉PostgreSQL或MySQL
+twjobs-355178-13944655,sql,未標示,sql,,,• 能編寫SQL查詢(JOIN、子查詢)
+twjobs-355178-13944655,git,未標示,git,,,• 熟悉Git操作
+twjobs-355178-13944655,docker,加分,docker,,"• 容器化技術:Docker、Docker Compose,有Kubernetes經驗更佳",
+twjobs-355178-13944655,kubernetes,加分,kubernetes,,"• 容器化技術:Docker、Docker Compose,有Kubernetes經驗更佳",
+twjobs-355178-13944655,redis,加分,redis,,• 效能優化:資料庫查詢優化、Redis快取策略、API效能調優,
+twjobs-355178-13944655,api,加分,api,,• 效能優化:資料庫查詢優化、Redis快取策略、API效能調優,
+twjobs-355178-13944655,vue,加分,vue.js,,• 前端基礎:能看懂Vue.js程式碼(協作更順暢),
+twjobs-2472907-14858589,sql_server,未標示,mssql,,,4.資料庫管理與維護 & 系統檔案的備份與維護 (MSSQL)
+twjobs-2477063-14614201,sql,未標示,sql,,,"4.需有程式語言基礎,熟悉SQL指令"
+twjobs-51765-14733031,sql,未標示,sql,,,"*需有程式語言基礎,熟悉SQL指令"
+twjobs-1135853-14742161,android,未標示,android,,,"1.與研發團隊合作,設計、開發、維護並優化行動應用程式(Android/iOS/跨平台)"
+twjobs-1135853-14742161,ios,未標示,ios,,,"1.與研發團隊合作,設計、開發、維護並優化行動應用程式(Android/iOS/跨平台)"
+twjobs-1135853-14742161,kotlin,未標示,kotlin,,,1.APP端:Kotlin、Swift、Flutter
+twjobs-1135853-14742161,swift,未標示,swift,,,1.APP端:Kotlin、Swift、Flutter
+twjobs-1135853-14742161,flutter,未標示,flutter,,,1.APP端:Kotlin、Swift、Flutter
+twjobs-1135853-14742161,mongodb,未標示,mongodb,,,2.資料庫:MongoDB、MSSQL
+twjobs-1135853-14742161,sql_server,未標示,mssql,,,2.資料庫:MongoDB、MSSQL
+twjobs-1135853-14742161,nodejs,未標示,node.js,,,3.後端開發:Node.js、PHP、AWS
+twjobs-1135853-14742161,php,未標示,php,,,3.後端開發:Node.js、PHP、AWS
+twjobs-1135853-14742161,aws,未標示,aws,,,3.後端開發:Node.js、PHP、AWS
+twjobs-901261-14807235,plc,未標示,plc,,,PLC軟體開發與邏輯設計(IEC61131-3標準)
+twjobs-901261-14807235,scada,未標示,scada,,,人機介面(HMI/SCADA)設計開發
+twjobs-901261-14806781,plc,未標示,plc,,,PLC控制程式設計、修改及維護
+twjobs-901261-14808309,data_viz,未標示,數據視覺化,,,"協助單位分析數據、建立模型、數據視覺化,並協同轉化成可執行方案,並追蹤方案成效"
+twjobs-901261-14808309,project_management,未標示,專案管理,,,專案管理:協助平行展開設備智慧化專案開發
+twjobs-901261-14808309,python,未標示,python,,,"具Python程式撰寫能力,熟悉資料分析技術(統計學、機器學習、深度學習、強化學習、等)者佳"
+twjobs-901261-14808309,machine_learning,未標示,機器學習,,,"具Python程式撰寫能力,熟悉資料分析技術(統計學、機器學習、深度學習、強化學習、等)者佳"
+twjobs-901261-14808309,deep_learning,未標示,深度學習,,,"具Python程式撰寫能力,熟悉資料分析技術(統計學、機器學習、深度學習、強化學習、等)者佳"
+twjobs-89474-14722809,sql,未標示,sql,,,具有VNware、SQL相關經驗
+twjobs-23433-14798497,project_management,未標示,專案管理,,,"1.負責公司內部Web平台開發(前後端),包含客戶溝通工具、專案管理系統等功能建置與維護"
+twjobs-23433-14798497,api,未標示,api,,,"3.協助開發工程相關自動化工具(如BIM軟體/CAD API),提升繪圖與BIM作業效率"
+twjobs-2382443-14851083,csharp,未標示,c#,,,■參與內部系統或服務功能開發(以 C# / Python 為主)
+twjobs-2382443-14851083,python,未標示,python,,,■參與內部系統或服務功能開發(以 C# / Python 為主)
+twjobs-2382443-14851083,api,未標示,api,,,■整合不同系統與工具(如API 串接、檔案處理、工具呼叫)
+twjobs-2665125-14740343,dotnet,必要,.net core,具備 C# (.NET Core) 與現代前端框架 (React / Vue) 的基礎開發觀念,,"前後端分離開發: 運用 .NET Core 進行後端 RESTful / GraphQL API 開發,並以 React (或 Vue) 實作高互動性的前端模組介面"
+twjobs-2665125-14740343,api,加分,api,,"- 分散式架構與微服務: 了解 Docker 容器化基礎,或對 API Gateway、跨網域資源共享 (CORS)、微前端 (Micro-frontends) 有基本認知","前後端分離開發: 運用 .NET Core 進行後端 RESTful / GraphQL API 開發,並以 React (或 Vue) 實作高互動性的前端模組介面"
+twjobs-2665125-14740343,react,未標示,react,,,"前後端分離開發: 運用 .NET Core 進行後端 RESTful / GraphQL API 開發,並以 React (或 Vue) 實作高互動性的前端模組介面"
+twjobs-2665125-14740343,vue,未標示,vue,,,"前後端分離開發: 運用 .NET Core 進行後端 RESTful / GraphQL API 開發,並以 React (或 Vue) 實作高互動性的前端模組介面"
+twjobs-2665125-14740343,csharp,必要,c#,具備 C# (.NET Core) 與現代前端框架 (React / Vue) 的基礎開發觀念,,
+twjobs-2665125-14740343,prompt_engineering,必要,prompt engineering,"具備「Prompt Engineering」思維,能精準向 AI 描述技術需求並引導產出高品質程式碼",,
+twjobs-2665125-14740343,docker,加分,docker,,"- 分散式架構與微服務: 了解 Docker 容器化基礎,或對 API Gateway、跨網域資源共享 (CORS)、微前端 (Micro-frontends) 有基本認知",
+twjobs-1033722-14757147,python,加分,python,,4.會Matlab、Python尤佳,
+twjobs-1083812-14387353,plc,未標示,plc,,,3.PLC系統維護、故障排除
+twjobs-154007-14746617,csharp,未標示,c#,,,1.C#程式語言與使用者介面應用開發
+twjobs-770649-14824309,excel,未標示,excel,,,4.具備電腦組裝/網路設定相關知識、熟悉Excel VBA巨集使用
+twjobs-2529163-14726511,api,未標示,api,,,"4、與系統後台團隊協作,串接 API、即時通訊及訓練資料"
+twjobs-2256761-14794805,plc,未標示,plc,,,徵:(PLC人機軟體工程師)
+twjobs-876121-14801713,api,未標示,api,,,"後端與整合:開發後端、API及內部工具,串接既有系統、資料庫與第三方服務"
+twjobs-876121-14801713,llm,未標示,llm,,,"AI Agent開發:導入LLM,建置企業知識檢索、文件問答、資料查詢及流程自動化,依授權呼叫工具與執行任務"
+twjobs-876121-14801713,python,未標示,python,,,"熟悉Python或php等至少一種後端語言,具API開發串接能力及JavaScript基礎"
+twjobs-876121-14801713,php,未標示,php,,,"熟悉Python或php等至少一種後端語言,具API開發串接能力及JavaScript基礎"
+twjobs-876121-14801713,javascript,未標示,javascript,,,"熟悉Python或php等至少一種後端語言,具API開發串接能力及JavaScript基礎"
+twjobs-876121-14801713,sql,未標示,sql,,,"熟悉SQL及MS SQL Server或PostgreSQL,能處理資料、維護排程"
+twjobs-876121-14801713,sql_server,未標示,ms sql server,,,"熟悉SQL及MS SQL Server或PostgreSQL,能處理資料、維護排程"
+twjobs-876121-14801713,postgresql,未標示,postgresql,,,"熟悉SQL及MS SQL Server或PostgreSQL,能處理資料、維護排程"
+twjobs-876121-14801713,git,未標示,git,,,"熟悉Git,具Linux、Windows操作及自動化腳本能力"
+twjobs-876121-14801713,linux,未標示,linux,,,"熟悉Git,具Linux、Windows操作及自動化腳本能力"
+twjobs-33459-14848003,cpp,未標示,c++,,,"1.熟悉 C++ / STM32 韌體開發,具備獨立架構與撰寫程式能力"
+twjobs-2607393-14850791,dotnet,未標示,.net,,,3.MES相關系統維護及.NET報表開發
+twjobs-2607393-14850791,csharp,未標示,c#,,,4.具VB.NET、C#、MSSQL、Oracle開發經驗佳
+twjobs-2607393-14850791,sql_server,未標示,mssql,,,4.具VB.NET、C#、MSSQL、Oracle開發經驗佳
+twjobs-21871-14791603,python,未標示,python,,,1.使用 Python / FastAPI 開發與維護後端系統及 RESTful API
+twjobs-21871-14791603,fastapi,未標示,fastapi,,,1.使用 Python / FastAPI 開發與維護後端系統及 RESTful API
+twjobs-21871-14791603,rest_api,未標示,restful api,,,1.使用 Python / FastAPI 開發與維護後端系統及 RESTful API
+twjobs-21871-14791603,mysql,未標示,mysql,,,2.使用 MySQL 進行資料查詢、CRUD、資料表設計及效能優化
+twjobs-21871-14791603,html,未標示,html,,,3.使用 HTML、CSS、JavaScript 開發與維護前端頁面
+twjobs-21871-14791603,css,未標示,css,,,3.使用 HTML、CSS、JavaScript 開發與維護前端頁面
+twjobs-21871-14791603,javascript,未標示,javascript,,,3.使用 HTML、CSS、JavaScript 開發與維護前端頁面
+twjobs-21871-14791603,api,未標示,api,,,"4.串接前後端 API,開發公司內部系統及後台管理功能"
+twjobs-21871-14791603,git,未標示,git,,,6.參與需求討論、系統規劃、Git 協作及系統部署與維護
+twjobs-81034-14782611,scada,未標示,scada,,,"1.具備 2 年以上網路管理、系統維運或資安技術維護之實務經驗,具電廠 OT 系統(如 DCS/SCADA/PLC)維護經驗者佳"
+twjobs-81034-14782611,plc,未標示,plc,,,"1.具備 2 年以上網路管理、系統維運或資安技術維護之實務經驗,具電廠 OT 系統(如 DCS/SCADA/PLC)維護經驗者佳"
+twjobs-426307-14857979,php,未標示,php,,,"四、詳細相關報名方式請連結公告網址(含下載制式附件資料),請參閱網站:https://psn.nttu.edu.tw/p/406-1047-182625,r595.php"
+twjobs-426307-14829543,php,未標示,php,,,"四、詳細相關報名方式請連結公告網址(含下載制式附件資料),請參閱網站:https://psn.nttu.edu.tw/p/406-1047-176553,r595.php"
+twjobs-2434577-14751533,excel,未標示,excel,,,使用電腦進行資料登錄、Excel 表格整理及報表製作
+twjobs-2502157-11972855,rwd,未標示,rwd,,,2.RWD響應是網站切版

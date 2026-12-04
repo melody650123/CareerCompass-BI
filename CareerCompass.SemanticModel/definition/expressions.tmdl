@@ -1,0 +1,45 @@
+expression DataFolder = "D:\CareerCompass\data\processed\20261204-235434" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 6cb835e8-848f-464f-bf55-de1732ed4497
+
+	annotation PBI_ResultType = Text
+
+expression ReadCsv =
+		(file as text) as table =>
+		    Table.PromoteHeaders(
+		        Csv.Document(File.Contents(DataFolder & "\" & file), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		        [PromoteAllScalars = true]
+		    )
+	lineageTag: c2e681bf-de33-47db-98c6-fe3a279286b7
+
+expression JobStage =
+		let
+		    Source = ReadCsv("vacancies_market.csv"),
+		    Nulls = Table.ReplaceValue(Source, "", null, Replacer.ReplaceValue, Table.ColumnNames(Source)),
+		    Typed = Table.TransformColumnTypes(Nulls, {
+		        {"openings", Int64.Type}, {"source_row", Int64.Type}, {"experience_min_months", Int64.Type},
+		        {"updated_date", type date}, {"deadline_date", type date},
+		        {"salary_min", Currency.Type}, {"salary_max", Currency.Type},
+		        {"salary_midpoint_estimate", Currency.Type}, {"salary_comparable", Int64.Type}
+		    }, "en-US"),
+		    EncodeKey = (parts as list) as text => Binary.ToText(Json.FromValue(parts), BinaryEncoding.Base64),
+		    EmployerId = Table.AddColumn(Typed, "employer_id", each
+		        let
+		            Parts = try Uri.Parts([source_job_url]) otherwise null,
+		            Candidate = if Parts <> null and Text.Lower(Parts[Host]) = "job.taiwanjobs.gov.tw"
+		                then Record.FieldOrDefault(Parts[Query], "EMPLOYER_ID") else null
+		        in
+		            if Candidate <> null and Candidate <> "" then Candidate else null, type nullable text),
+		    CompanyMethod = Table.AddColumn(EmployerId, "company_id_method",
+		        each if [employer_id] <> null then "官方雇主 ID" else if [company] <> null then "公司名稱備援" else null, type nullable text),
+		    CompanyKey = Table.AddColumn(CompanyMethod, "company_key",
+		        each if [employer_id] <> null then EncodeKey({"ID", [employer_id]})
+		            else if [company] <> null then EncodeKey({"NAME", Text.Upper(Text.Trim([company]))}) else null, type nullable text),
+		    RoleKey = Table.AddColumn(CompanyKey, "occupation_key",
+		        each EncodeKey({[occupation_code], [occupation_name], [occupation_group], [occupation_subgroup], [classification_status]}), type text),
+		    GeoKey = Table.AddColumn(RoleKey, "geography_key", each EncodeKey({[city], [district]}), type text),
+		    QualificationKey = Table.AddColumn(GeoKey, "qualification_key",
+		        each EncodeKey({[education], [experience], [experience_min_months], [work_type]}), type text)
+		in
+		    QualificationKey
+	lineageTag: ee9ba6b1-b6f1-4330-a103-4923c8b23351
+

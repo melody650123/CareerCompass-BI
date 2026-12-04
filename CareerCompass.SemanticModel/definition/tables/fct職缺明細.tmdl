@@ -1,0 +1,197 @@
+table fct職缺明細
+	lineageTag: 6f65818d-9db0-4de6-90c7-a5c477b0997b
+
+	measure 不重複職缺刊登數 = DISTINCTCOUNT('fct職缺明細'[vacancy_id])
+		formatString: 0
+		lineageTag: f053bed8-75cc-4c49-a724-89b35177a6b0
+
+	measure 刊登企業數 = DISTINCTCOUNTNOBLANK('fct職缺明細'[company_key])
+		formatString: 0
+		lineageTag: b81ed531-7009-4ec4-a04c-c694b7e466b9
+
+	measure 招募需求人數 = SUM('fct職缺明細'[openings])
+		formatString: #,0
+		lineageTag: db441726-7d0c-44fd-859c-9c56a3e67321
+
+	measure 有效月薪樣本數 = CALCULATE([不重複職缺刊登數], KEEPFILTERS('fct職缺明細'[salary_unit] = "月薪"), KEEPFILTERS('fct職缺明細'[salary_comparable] = 1))
+		formatString: 0
+		lineageTag: 2f3a6382-3439-4a63-a6a8-cabedde10683
+
+	measure 刊登月薪區間中點中位數 = CALCULATE(MEDIAN('fct職缺明細'[salary_midpoint_estimate]), KEEPFILTERS('fct職缺明細'[salary_unit] = "月薪"), KEEPFILTERS('fct職缺明細'[salary_comparable] = 1))
+		formatString: #,0.##
+		lineageTag: a7af3404-81cb-40cc-8f4b-282a61157846
+
+	measure 無最低經驗要求比例 = DIVIDE(CALCULATE([不重複職缺刊登數], KEEPFILTERS('dim求職條件'[experience_min_months] = 0 && NOT ISBLANK('dim求職條件'[experience_min_months]))), CALCULATE([不重複職缺刊登數], KEEPFILTERS(NOT ISBLANK('dim求職條件'[experience_min_months]))))
+		formatString: 0.0%
+		lineageTag: afd81c51-4bb9-4249-9e0c-15d887a3695f
+
+	measure 各職務大類職缺占比 = DIVIDE([不重複職缺刊登數], CALCULATE([不重複職缺刊登數], REMOVEFILTERS('dim職務分類'[occupation_group], 'dim職務分類'[occupation_subgroup])))
+		formatString: 0.0%
+		lineageTag: 027f6a14-1989-443c-b31c-d039ff141b41
+
+	measure 技能提及職缺數 = DISTINCTCOUNT('bridge職缺技能'[vacancy_id])
+		formatString: 0
+		lineageTag: 96739682-d6ea-4124-8b3e-d42d2ff21f24
+
+	measure 技能提及率 = DIVIDE([技能提及職缺數], [不重複職缺刊登數])
+		formatString: 0.0%
+		lineageTag: 9535ae12-ac56-45d5-b0f9-89957f48ff99
+
+	measure 辨識到的技能數 = DISTINCTCOUNT('bridge職缺技能'[skill_id])
+		formatString: #,0
+		lineageTag: 6a8d0910-c1bd-442f-b58d-dba38c731aed
+
+	measure 月薪比較中位數 = IF([有效月薪樣本數] >= 7 && SELECTEDVALUE('dim職務分類'[occupation_group]) <> "未分類職務", [刊登月薪區間中點中位數])
+		formatString: "NT$"#,0
+		lineageTag: 0af69a8f-c2c1-4192-b02f-2336b7bd8e8f
+
+	column vacancy_id
+		dataType: string
+		isKey
+		lineageTag: 355d98bd-605e-4123-bb9b-850c25955770
+		summarizeBy: none
+		sourceColumn: vacancy_id
+
+	column company_key
+		dataType: string
+		isHidden
+		lineageTag: e9d208c3-d1ae-40fd-b06c-693292536d53
+		summarizeBy: none
+		sourceColumn: company_key
+
+	column occupation_key
+		dataType: string
+		isHidden
+		lineageTag: ad0126d0-6283-4efa-b775-0c0531ced0e1
+		summarizeBy: none
+		sourceColumn: occupation_key
+
+	column geography_key
+		dataType: string
+		isHidden
+		lineageTag: 7f81dd28-8e40-4154-9d96-c99e19807547
+		summarizeBy: none
+		sourceColumn: geography_key
+
+	column qualification_key
+		dataType: string
+		isHidden
+		lineageTag: d92d7558-3cae-45a3-b6fd-481391f8670e
+		summarizeBy: none
+		sourceColumn: qualification_key
+
+	column title
+		dataType: string
+		lineageTag: 68f2f572-75f5-45c0-9cb4-c21b93547206
+		summarizeBy: none
+		sourceColumn: title
+
+	column raw_OCCU_DESC
+		dataType: string
+		lineageTag: ed06cdc8-6495-44b5-885c-399f279da14a
+		summarizeBy: none
+		sourceColumn: raw_OCCU_DESC
+
+	column job_detail
+		dataType: string
+		lineageTag: 8cd19d8c-291e-422a-93e9-be66f2edda5b
+		summarizeBy: none
+		sourceColumn: job_detail
+
+	column source_job_url
+		dataType: string
+		lineageTag: 6210c82a-03d1-4804-891a-2d56156c4d06
+		summarizeBy: none
+		sourceColumn: source_job_url
+
+	column source_file
+		dataType: string
+		isHidden
+		lineageTag: 008eaafa-e05a-498a-ad50-10f2286f70ab
+		summarizeBy: none
+		sourceColumn: source_file
+
+	column source_row
+		dataType: int64
+		isHidden
+		lineageTag: 548742e4-840c-480e-be59-8dc9c3c09731
+		summarizeBy: none
+		sourceColumn: source_row
+
+	column openings
+		dataType: int64
+		lineageTag: 2a11c364-f109-4932-9752-a6817c14ae9b
+		summarizeBy: none
+		sourceColumn: openings
+
+	column updated_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 148c5577-33da-4851-9abc-cf0a50f64d08
+		summarizeBy: none
+		sourceColumn: updated_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column deadline_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 57fd9878-4f02-43f7-94b1-4a154cc6bcca
+		summarizeBy: none
+		sourceColumn: deadline_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column deadline_status
+		dataType: string
+		lineageTag: e4fc1e5e-799b-48bc-9ea2-80559ae1f604
+		summarizeBy: none
+		sourceColumn: deadline_status
+
+	column salary_unit
+		dataType: string
+		lineageTag: 69e502c8-1ee4-4d95-bb9a-453cd5cdaf6f
+		summarizeBy: none
+		sourceColumn: salary_unit
+
+	column salary_type
+		dataType: string
+		lineageTag: 721751a9-3113-4bf7-8a25-c5a4ca544d84
+		summarizeBy: none
+		sourceColumn: salary_type
+
+	column salary_min
+		dataType: decimal
+		lineageTag: 5a807ef1-d8a5-4fc5-9d50-d94cd1276b8c
+		summarizeBy: none
+		sourceColumn: salary_min
+
+	column salary_max
+		dataType: decimal
+		lineageTag: f0aa735f-7165-4bf7-a69a-510875041543
+		summarizeBy: none
+		sourceColumn: salary_max
+
+	column salary_midpoint_estimate
+		dataType: decimal
+		lineageTag: 0d80ce13-472a-4bc2-994d-aa246204bb97
+		summarizeBy: none
+		sourceColumn: salary_midpoint_estimate
+
+	column salary_comparable
+		dataType: int64
+		isHidden
+		lineageTag: 49b05282-5198-4f6e-906e-688dcc21cccd
+		summarizeBy: none
+		sourceColumn: salary_comparable
+
+	column salary_terms
+		dataType: string
+		lineageTag: f14ae989-183a-4389-989d-09793c36e7e0
+		summarizeBy: none
+		sourceColumn: salary_terms
+
+	partition fct職缺明細 = m
+		mode: import
+		source = Table.SelectColumns(JobStage, {"vacancy_id", "company_key", "occupation_key", "geography_key", "qualification_key", "title", "raw_OCCU_DESC", "job_detail", "source_job_url", "source_file", "source_row", "openings", "updated_date", "deadline_date", "deadline_status", "salary_unit", "salary_type", "salary_min", "salary_max", "salary_midpoint_estimate", "salary_comparable", "salary_terms"})
+

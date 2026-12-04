@@ -1,0 +1,26 @@
+table dim地區資料
+	lineageTag: 275e2b30-9d0e-49e7-8211-b6b6c3b96423
+
+	column geography_key
+		dataType: string
+		isKey
+		lineageTag: 005d8fb6-fb42-4a3a-82a8-c6dad669c5c6
+		summarizeBy: none
+		sourceColumn: geography_key
+
+	column city
+		dataType: string
+		lineageTag: 04028832-3bf1-4480-a4c3-b13558f120ce
+		summarizeBy: none
+		sourceColumn: city
+
+	column district
+		dataType: string
+		lineageTag: 9d7ce40a-5012-4b80-833c-1cb0204f6ba1
+		summarizeBy: none
+		sourceColumn: district
+
+	partition dim地區資料 = m
+		mode: import
+		source = Table.Distinct(Table.SelectColumns(JobStage, {"geography_key", "city", "district"}), {"geography_key"})
+

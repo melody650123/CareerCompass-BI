@@ -1,0 +1,265 @@
+<?xml version='1.0' ?><DataList>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[藥廠 MIS 資訊工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080301]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[MIS程式設計師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270228]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 資訊設備維護： 負責廠區內同仁電腦、印表機、條碼機等資訊設備與周邊維護、故障排除與資產管理。
+2. 網路設定與管理： 負責廠區內部基本網路設定、通訊管理、防火牆及無線網路維護，確保網路連線順暢與資安防護。
+3. 伺服器管理與備份： 管理維護公司內部伺服器主機(Windows / Linux)，落實資料規律備份與還原機制，確保資料安全無虞。
+4. 資料庫管理： 熟練使用 SQL 語法進行資料庫的查詢、維護、數據撈取與報表產出。
+5. 程式撰寫與優化： 具備程式撰寫經驗(以 PHP、Python 尤佳)，負責內部應用系統、網頁或自動化工具的開發、維護與邏輯修正。
+
+其他條件：
+1. 熟悉 Windows / Linux 伺服器管理、基本網路架構與概念。
+(1)具備關聯式資料庫概念，能運用 SQL 語法。
+(2)具備 1 年以上 PHP 或 Python 等程式實際撰寫/維護經驗者佳。
+2. 學歷要求： 大專院校以上，資訊工程、資訊管理、電機電子等相關科系畢業。
+3. 工作經歷： 不拘(具備 1~2 年以上企業 MIS、網管或軟體工程師經驗者尤佳)。
+4. 必備特質： 邏輯清晰、具備獨立解決問題能力，並有良好的服務熱忱與跨部門溝通協調能力。
+
+加分條件：
+1. 資訊相關科系畢業者或具備網路管理經驗者。
+2. 鼎新ERP有實務操作經驗者佳。
+3. 工作心態積極。
+
+意者請複製下列連結，填寫線上求職登記表，合適者將通知面試，未獲通知請勿自行前往。
+網址：https://forms.gle/Pgx2fTzbmUoV1wbKA
+請同步至104人力銀行投遞履歷]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[嘉義縣民雄鄉]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[35000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=115587&HIRE_ID=14780123]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[永勝藥品工業股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261130]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[PCB製前設計(OP技術員)]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080105]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[資訊助理員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270131]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 依客戶規範資料製作工單。
+2. 製程製作規格條件撰寫。
+3. 出貨排版及發料尺寸計算。
+4. 執行主管交辦事項。
+
+加分條件：
+1. 具PCB廠OP製前工程撰寫經驗者，優先錄用。
+2. 無經驗但有興趣者亦可。
+3. 具基本英文識讀能力者佳。
+
+意者請填寫線上求職登記表，合適者將通知面試，未獲通知請勿自行前往，無誠者請勿嘗試。
+網址：https://forms.gle/Pgx2fTzbmUoV1wbKA
+可同步至104人力銀行投遞履歷]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[嘉義縣民雄鄉]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[1年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[32000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[35000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=59244&HIRE_ID=14733815]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[霖宏科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261012]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[嘉義-台積電-網路機房駐廠工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080106]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[資訊設備管制人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270101]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[【職務說明】
+－協助tsmc廠區及工區機房設備維護、環境6S
+－配合tsmc調度安排工作及交辦事項
+－遵守相關法規與tsmc規範
+【工作內容】
+ - 機房設備巡檢、盤點、保養、環境6S
+ - 協助工程進行，與工程師及施工廠商工作溝通、協調、現場進度追蹤及回報
+－支援各部門推動資訊相關業務
+
+【工作時間】
+－08:30~17:30 中午休息1H
+－依工作需求與同仁配合夜間/假日on-call，提供on-call津貼
+
+【工作地點】
+－前期需於台積台南區受訓三個月，期間提供個人宿舍或交通津貼
+－完成訓練後，長期駐廠在台積嘉義廠區
+
+【 適合對象 】
+－無經驗可，資訊、電力、機械相關科系畢業
+－有台積經驗佳
+－有工安經驗佳
+－善於溝通、細心、嚴謹
+
+
+【福利】
+－部門每季考核獎金制度
+－生日禮金、中秋、端午、勞動禮金、年終獎金
+－員工旅遊、不定期聚餐、尾牙抽獎活動]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[嘉義縣朴子市]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[35000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[40000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1081902&HIRE_ID=14054671]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[領鋒科技有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260112]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[資訊主管]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080101]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[資訊管理部門主管]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270131]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 主導ERP(SAP、Tiptop)等資訊系統之導入、整合、優化與維護管理。
+2. 負責資訊基礎架構規劃與管理，包括伺服器、網路、資料庫及雲端環境。
+3. 建立並強化資訊安全管理制度，執行資安防護、風險評估及異常事件處理。
+4. 領導資訊團隊，負責人員管理、工作規劃、教育訓練及績效管理。
+5. 與各部門進行需求訪談與流程分析，規劃資訊化解決方案並推動跨部門專案。
+6. 評估及導入新興技術(AI應用、數據分析、流程自動化等)，提升決策品質。
+7. 負責年度IT預算編列、專案規劃及執行成效追蹤。
+8. 管理外部資訊廠商與系統供應商，確保服務品質與專案進度。
+9. 協助處理公司各項日常資訊需求及資訊服務工作。
+
+其他說明：
+1. 具備資訊策略規劃能力與團隊管理經驗，負責統籌資訊系統規劃、軟體開發管理、MIS及資訊安全管理等。
+2. 需具備5 年以上資訊相關工作經驗，其中需包含 2 年以上團隊管理或大型專案 PM 經驗(有財務會計背景及食品通路製造業經驗者佳)。
+3. 公司營運穩定，視年度盈餘發放獎金。
+
+意者請填寫線上求職登記表，合適者將另通知面試時間，未獲通知者請勿自行前往，無誠者請勿嘗試。
+網址：https://forms.gle/Pgx2fTzbmUoV1wbKA
+請同步至104人力銀行投遞履歷]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[嘉義縣民雄鄉]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[5年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[依學經歷、證照核薪(每月經常性薪資達4萬元以上)]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[-]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[-]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=26962&HIRE_ID=14747567]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[愛之味股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261016]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[(嘉義廠)資訊硬體助理工程師]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080190]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[其他資訊專業人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270430]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1.用戶端資訊設備故障排除，包含操作系統、應用程式、硬體及網路連接問題。
+2.安裝、配置、更新及維護用戶端資訊設備所用系統與軟體。
+3.管理用戶端資訊設備軟硬體資產。
+4.維護及管理防毒軟體系統，並進行事件分析及加強防禦。
+5.撰寫及更新資訊設備操作手冊與常見問題解答資料，並協助團隊改進管理工作。
+6.負責資訊設備資產之請購及驗收、出入庫房(庫存)管理、設備轉移、維修與報廢工作。
+7.配合內控審查工作。
+8.臨時交辦事項。]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[嘉義縣鹿草鄉]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[1年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[35000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[40000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[大學]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=93360&HIRE_ID=14859711]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[松川精密股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261204]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[嘉義-台積電-網路駐廠工程師(有線/無線網路)]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080106]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[資訊設備管制人員]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270101]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[【工作內容】
+1.有線/無線網路 設備操作
+2.有線/無線網路 運作日誌查看
+3.有線/無線網路 訊號測試
+4.與使用者溝通，協助障礙排除
+5.完成主管交辦事項
+
+【 適合對象 】
+ 男女皆適合
+ 有教育訓練SOP、同事協助指導
+相關科系畢業 或 了解網路架構背景 (歡迎跨領域求職者)
+
+【工作時間，地點】
+周休二日、固定日班 08:30~17:30 中午休息1H
+台積電-嘉義廠區
+
+【福利】
+部門每季考核獎金制度
+生日禮金、中秋、端午、勞動禮金、年終獎金
+員工旅遊、不定期聚餐、尾牙抽獎活動]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[嘉義縣朴子市]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[無]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[35000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[40000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1081902&HIRE_ID=14054887]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[領鋒科技有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20260112]]></TRANDATE（職缺更新日期）>
+</Data>
+<Data>
+<OCCU_DESC（職務名稱）><![CDATA[資訊管理專員]]></OCCU_DESC（職務名稱）>
+<WK_TYPE（職務性質）><![CDATA[全職]]></WK_TYPE（職務性質）>
+<CJOB1_COUNT（職務大類別代碼）><![CDATA[08]]></CJOB1_COUNT（職務大類別代碼）>
+<CJOB_NAME1（職務大類別名稱）><![CDATA[資訊／軟體／系統]]></CJOB_NAME1（職務大類別名稱）>
+<CJOB2_COUNT（職務小類別代碼）><![CDATA[080309]]></CJOB2_COUNT（職務小類別代碼）>
+<CJOB_NAME2（職務小類別名稱）><![CDATA[網路管理工程師]]></CJOB_NAME2（職務小類別名稱）>
+<JOB_PERSON（雇用人數）><![CDATA[1]]></JOB_PERSON（雇用人數）>
+<STOP_DATE（應徵截止日期）><![CDATA[20270201]]></STOP_DATE（應徵截止日期）>
+<JOB_DETAIL（工作內容）><![CDATA[1. 具備任一程式語言與資料庫實務開發與維運經驗 。
+2. 負責各項專案需求功能開發，包括系統設計、程式開發、實做及維護 。
+3. ERP系統環境維護管理 。
+4. 資訊機房及訊號類設備管理。 
+5. 資訊硬體設備維護、檢修、故障排除及軟體安裝等。
+6. 跨部門溝通與協調 。
+7. 主管交辦事項。
+
+
+
+
+
+
+]]></JOB_DETAIL（工作內容）>
+<CITYNAME（工作地點）><![CDATA[嘉義縣朴子市]]></CITYNAME（工作地點）>
+<EXPERIENCE（工作經驗）><![CDATA[2年以上]]></EXPERIENCE（工作經驗）>
+<WKTIME（工作時間）><![CDATA[日班]]></WKTIME（工作時間）>
+<SALARYCD（核薪方式）><![CDATA[月薪]]></SALARYCD（核薪方式）>
+<NT_L（薪資範圍下限）><![CDATA[35000]]></NT_L（薪資範圍下限）>
+<NT_U（薪資範圍上限）><![CDATA[45000]]></NT_U（薪資範圍上限）>
+<EDGRDESC（最低學歷要求）><![CDATA[專科]]></EDGRDESC（最低學歷要求）>
+<URL_QUERY（職缺資料URL）><![CDATA[https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2370645&HIRE_ID=14850797]]></URL_QUERY（職缺資料URL）>
+<COMPNAME（公司名稱）><![CDATA[信吉媒體科技股份有限公司]]></COMPNAME（公司名稱）>
+<TRANDATE（職缺更新日期）><![CDATA[20261201]]></TRANDATE（職缺更新日期）>
+</Data>
+</DataList>

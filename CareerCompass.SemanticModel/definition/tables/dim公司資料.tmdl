@@ -1,0 +1,42 @@
+table dim公司資料
+	lineageTag: f6d16967-1382-4442-a8cf-c9080b2e3c5b
+
+	column company_key
+		dataType: string
+		isKey
+		lineageTag: c28f8e7d-a6e8-4d9a-a92b-dbcd5a53a2a3
+		summarizeBy: none
+		sourceColumn: company_key
+
+	column company
+		dataType: string
+		lineageTag: 0b3b6c30-352e-48f4-8f23-e572b7438141
+		summarizeBy: none
+		sourceColumn: company
+
+	column employer_id
+		dataType: string
+		lineageTag: 6b70ed08-db37-44ce-a939-b4291910be63
+		summarizeBy: none
+		sourceColumn: employer_id
+
+	column company_id_method
+		dataType: string
+		lineageTag: 1ad8a38b-1640-4648-a02d-9d60d529fdce
+		summarizeBy: none
+		sourceColumn: company_id_method
+
+	partition dim公司資料 = m
+		mode: import
+		source =
+				let
+				    Rows = Table.SelectRows(Table.SelectColumns(JobStage, {"company_key", "company", "employer_id", "company_id_method"}), each [company_key] <> null),
+				    PickName = (items as list) as nullable text => List.First(List.Sort(List.RemoveNulls(items), Comparer.Ordinal), null),
+				    Companies = Table.Group(Rows, {"company_key"}, {
+				        {"company", each PickName([company]), type nullable text},
+				        {"employer_id", each PickName([employer_id]), type nullable text},
+				        {"company_id_method", each PickName([company_id_method]), type nullable text}
+				    })
+				in
+				    Companies
+

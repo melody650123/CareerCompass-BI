@@ -1,0 +1,108 @@
+﻿vacancy_id,skill_id,matched_alias
+twjobs-2481153-13741355,aws,aws
+twjobs-2481153-13741355,gcp,gcp
+twjobs-1236-14820273,sql,sql
+twjobs-1236-14820273,api,api
+twjobs-2697537-14841779,rag,rag
+twjobs-2697537-14841779,llm,llm
+twjobs-2697537-14841779,api,api
+twjobs-2697537-14776657,llm,大語言模型
+twjobs-2697537-14776657,api,api
+twjobs-2697537-14776657,linux,linux
+twjobs-2697537-14776657,python,python
+twjobs-2306433-14753475,linux,linux
+twjobs-2306433-14753475,python,python
+twjobs-497576-14833183,python,python
+twjobs-497576-14833183,pandas,pandas
+twjobs-497576-14833183,selenium,selenium
+twjobs-497576-14833183,playwright,playwright
+twjobs-497576-14833183,etl,etl
+twjobs-413411-14843183,html,html
+twjobs-413411-14843183,sql,sql
+twjobs-1730-14825519,powerbuilder,powerbuilder
+twjobs-36408-14842991,spring_boot,spring boot
+twjobs-36408-14842991,rest_api,restful api
+twjobs-36408-14842991,api,api
+twjobs-36408-14842991,linux,linux
+twjobs-36408-14842991,sql,sql
+twjobs-36408-14842957,api,api
+twjobs-1730-14825563,laravel,laravel
+twjobs-1730-14825563,api,api
+twjobs-36408-14842929,sql,sql
+twjobs-1730-14825555,csharp,c#
+twjobs-1730-14825555,dotnet,.net core
+twjobs-36408-14843005,spring_boot,spring boot
+twjobs-36408-14843005,rest_api,restful api
+twjobs-36408-14842903,csharp,c#
+twjobs-1081888-14745073,sql,sql
+twjobs-60731-14821967,fpga,fpga
+twjobs-244789-14781961,html,html
+twjobs-244789-14781961,javascript,java script
+twjobs-244789-14781961,css,css
+twjobs-244789-14781961,csharp,c#
+twjobs-244789-14781961,dotnet,vb.net
+twjobs-244789-14781961,sql,sql
+twjobs-244789-14781961,flutter,flutter
+twjobs-244789-14785759,sql_server,sql server
+twjobs-244789-14785759,sql,sql
+twjobs-244789-14785759,csharp,c#
+twjobs-244789-14785759,dotnet,asp.net
+twjobs-497576-14801017,sql,sql
+twjobs-497576-14801017,etl,etl
+twjobs-2456585-14859059,linux,linux
+twjobs-917958-14733959,api,api
+twjobs-2502157-11972855,rwd,rwd
+twjobs-150085-14731105,php,php
+twjobs-150085-14731105,sql,sql
+twjobs-150085-14731105,laravel,laravel
+twjobs-150085-14731105,javascript,javascript
+twjobs-150085-14731105,html,html
+twjobs-150085-14731105,css,css
+twjobs-150085-14731105,git,git
+twjobs-150630-14814199,cpp,vc++
+twjobs-150630-14814199,api,webapi
+twjobs-1086-14376519,csharp,c#
+twjobs-1086-14376519,html,html
+twjobs-1086-14376519,css,css
+twjobs-1086-14376519,javascript,javascript
+twjobs-1086-14376519,angular,angular
+twjobs-1086-14376519,mongodb,mongodb
+twjobs-1086-14376519,etl,etl
+twjobs-151424-14707759,plc,plc
+twjobs-6848-14415403,llm,大型語言模型
+twjobs-6848-14415403,api,api
+twjobs-6848-14415403,mongodb,mongodb
+twjobs-6848-14415403,opensearch,opensearch
+twjobs-6848-14415403,python,python
+twjobs-6848-14415403,sql,sql
+twjobs-6848-14415403,etl,etl
+twjobs-6848-14415403,rest_api,restful api
+twjobs-6848-14415355,nlp,自然語言處理
+twjobs-396344-14790813,ci_cd,ci/cd
+twjobs-396344-14790813,api,api
+twjobs-396344-14790813,java,java
+twjobs-396344-14790813,rest_api,restful api
+twjobs-396344-14790813,spring,spring
+twjobs-396344-14790813,spring_boot,spring boot
+twjobs-396344-14790813,javascript,javascript
+twjobs-396344-14790813,sql_server,ms sql server
+twjobs-396344-14790813,postgresql,postgresql
+twjobs-396344-14790813,git,git
+twjobs-396344-14790813,linux,linux
+twjobs-804914-14367919,cpp,c++
+twjobs-804914-14367919,csharp,c#
+twjobs-804914-14367919,python,python
+twjobs-804914-14367919,plc,plc
+twjobs-804914-14367919,linux,linux
+twjobs-804914-14367919,git,git
+twjobs-804914-14367919,ci_cd,ci/cd
+twjobs-893621-14686903,fpga,fpga
+twjobs-893621-14686903,cpp,c++
+twjobs-1164864-14795303,rag,rag
+twjobs-1164864-14795303,api,api
+twjobs-221731-13247979,linux,linux
+twjobs-221731-13247979,android,android
+twjobs-221731-13247979,cpp,c++
+twjobs-221731-13247979,git,git
+twjobs-151134-14719803,scada,scada
+twjobs-888656-13399979,linux,linux

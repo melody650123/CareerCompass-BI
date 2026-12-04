@@ -1,0 +1,23 @@
+model Model
+	culture: zh-TW
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: zh-TW
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["fct職缺明細","dim職務分類","dim公司資料","dim地區資料","dim求職條件","dim技能資料","bridge職缺技能","DataFolder","ReadCsv","JobStage"]
+
+annotation PBI_ProTooling = ["DaxQueryView_Desktop","DevMode"]
+
+ref table fct職缺明細
+ref table dim職務分類
+ref table dim公司資料
+ref table dim地區資料
+ref table dim求職條件
+ref table dim日期
+ref table dim技能資料
+ref table bridge職缺技能
+

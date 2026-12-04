@@ -1,0 +1,15 @@
+EVALUATE
+VAR TaipeiSoftware = TREATAS({"臺北市"}, 'dim地區資料'[city])
+VAR Software = TREATAS({"軟體與應用程式開發"}, 'dim職務分類'[occupation_group])
+VAR PythonSQL = TREATAS({"python", "sql"}, 'dim技能資料'[skill_id])
+RETURN
+UNION(
+    ROW("檢查", "職缺／公司／招募人數", "結果", [不重複職缺刊登數] & " / " & [刊登企業數] & " / " & [招募需求人數]),
+    ROW("檢查", "有效月薪／中點中位數", "結果", [有效月薪樣本數] & " / " & [刊登月薪區間中點中位數]),
+    ROW("檢查", "無最低經驗要求比例", "結果", FORMAT([無最低經驗要求比例], "0.00%")),
+    ROW("檢查", "日曆列／技能字典／技能對應", "結果", COUNTROWS('dim日期') & " / " & COUNTROWS('dim技能資料') & " / " & COUNTROWS('bridge職缺技能')),
+    ROW("檢查", "有技能職缺／提及率", "結果", [技能提及職缺數] & " / " & FORMAT([技能提及率], "0.00%")),
+    ROW("檢查", "Python 或 SQL：唯一職缺／關聯數", "結果", CALCULATE([技能提及職缺數], PythonSQL) & " / " & CALCULATE(COUNTROWS('bridge職缺技能'), PythonSQL)),
+    ROW("檢查", "臺北軟體：職缺／占比", "結果", CALCULATE([不重複職缺刊登數], TaipeiSoftware, Software) & " / " & FORMAT(CALCULATE([各職務大類職缺占比], TaipeiSoftware, Software), "0.00%")),
+    ROW("檢查", "臺北軟體 Python 或 SQL：職缺／提及率", "結果", CALCULATE([技能提及職缺數], TaipeiSoftware, Software, PythonSQL) & " / " & FORMAT(CALCULATE([技能提及率], TaipeiSoftware, Software, PythonSQL), "0.00%"))
+)

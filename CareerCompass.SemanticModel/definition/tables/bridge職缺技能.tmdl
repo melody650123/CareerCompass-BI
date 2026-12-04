@@ -1,0 +1,51 @@
+table bridge職缺技能
+	lineageTag: 11021cab-c27b-41a6-8be4-5a80e8484311
+
+	column vacancy_id
+		dataType: string
+		isHidden
+		lineageTag: 066c015e-62c3-4139-b330-8399daf07d61
+		summarizeBy: none
+		sourceColumn: vacancy_id
+
+	column skill_id
+		dataType: string
+		isHidden
+		lineageTag: a91327e4-f4d2-4f69-87e1-9215ba80d8b6
+		summarizeBy: none
+		sourceColumn: skill_id
+
+	column requirement
+		dataType: string
+		lineageTag: 71f29de6-1cc7-4cd3-9fd5-5022b8506ff9
+		summarizeBy: none
+		sourceColumn: requirement
+
+	column matched_alias
+		dataType: string
+		lineageTag: 5e1371cc-83e7-406b-ade9-b1cca7a9f0e4
+		summarizeBy: none
+		sourceColumn: matched_alias
+
+	column required_evidence
+		dataType: string
+		lineageTag: fd497687-b01e-42e2-8a03-4dd14c40f0d6
+		summarizeBy: none
+		sourceColumn: required_evidence
+
+	column preferred_evidence
+		dataType: string
+		lineageTag: c33a2a3e-9346-4430-aa15-f6c98f4b7e2e
+		summarizeBy: none
+		sourceColumn: preferred_evidence
+
+	column mention_evidence
+		dataType: string
+		lineageTag: d682550e-ef75-4f47-80ca-e3e5b0efc0f6
+		summarizeBy: none
+		sourceColumn: mention_evidence
+
+	partition bridge職缺技能 = m
+		mode: import
+		source = Table.SelectColumns(ReadCsv("vacancy_skills.csv"), {"vacancy_id", "skill_id", "requirement", "matched_alias", "required_evidence", "preferred_evidence", "mention_evidence"})
+

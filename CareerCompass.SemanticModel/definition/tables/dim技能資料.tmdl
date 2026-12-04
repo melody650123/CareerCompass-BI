@@ -1,0 +1,26 @@
+table dim技能資料
+	lineageTag: 5cb98521-de15-4108-8cfa-b4a214068794
+
+	column skill_id
+		dataType: string
+		isKey
+		lineageTag: 8f325902-92e0-4681-85cb-f80f412d6591
+		summarizeBy: none
+		sourceColumn: skill_id
+
+	column skill_name
+		dataType: string
+		lineageTag: 76c744ca-a525-4931-a118-77b81a625bb7
+		summarizeBy: none
+		sourceColumn: skill_name
+
+	column aliases
+		dataType: string
+		lineageTag: 902e2670-1df9-4cad-88b4-4562f9efbd81
+		summarizeBy: none
+		sourceColumn: aliases
+
+	partition dim技能資料 = m
+		mode: import
+		source = Table.SelectColumns(ReadCsv("skill_dictionary.csv"), {"skill_id", "skill_name", "aliases"})
+

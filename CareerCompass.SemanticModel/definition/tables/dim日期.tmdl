@@ -1,0 +1,70 @@
+table dim日期
+	lineageTag: 978c863a-443d-496c-981c-2be54a349a0e
+	dataCategory: Time
+
+	column 日期
+		dataType: dateTime
+		isKey
+		formatString: yyyy-MM-dd
+		lineageTag: 5bbf2003-d63a-45e3-949f-5c51b4d62bd1
+		summarizeBy: none
+		sourceColumn: [日期]
+
+	column 年份
+		dataType: int64
+		lineageTag: 053dd20c-58d1-48f7-9832-1e0c7ceff663
+		summarizeBy: none
+		sourceColumn: [年份]
+
+	column 季別
+		dataType: string
+		lineageTag: 7f4c31d7-d2f5-47ac-adf4-d56a1afa7af5
+		summarizeBy: none
+		sourceColumn: [季別]
+
+	column 月份
+		dataType: int64
+		lineageTag: 7d08cae9-1857-413a-ac7e-26ee1a2bfdc0
+		summarizeBy: none
+		sourceColumn: [月份]
+
+	column 星期序
+		dataType: int64
+		isHidden
+		lineageTag: 20a87594-fe30-41d0-87c5-364f449efa49
+		summarizeBy: none
+		sourceColumn: [星期序]
+
+	column 星期
+		dataType: string
+		lineageTag: 5632ae4b-e720-45dd-a003-f25ab47b07cf
+		summarizeBy: none
+		sourceColumn: [星期]
+		sortByColumn: 星期序
+
+	column 年月
+		dataType: string
+		lineageTag: debc8cdf-5a63-42c5-8974-a499dd11820c
+		summarizeBy: none
+		sourceColumn: [年月]
+		sortByColumn: 年月序
+
+	column 年月序
+		dataType: int64
+		isHidden
+		lineageTag: 3769e90c-1554-4cc1-a767-1b0d65b5f1f9
+		summarizeBy: none
+		sourceColumn: [年月序]
+
+	partition dim日期 = calculated
+		mode: import
+		source =
+				VAR Dates = FILTER(UNION(SELECTCOLUMNS('fct職缺明細', "D", 'fct職缺明細'[updated_date]), SELECTCOLUMNS('fct職缺明細', "D", 'fct職缺明細'[deadline_date])), NOT ISBLANK([D]))
+				VAR CalendarDates = CALENDAR(MINX(Dates, [D]), MAXX(Dates, [D]))
+				RETURN
+				    SELECTCOLUMNS(CalendarDates,
+				        "日期", [Date], "年份", YEAR([Date]), "季別", "Q" & QUARTER([Date]),
+				        "月份", MONTH([Date]), "星期序", WEEKDAY([Date], 2),
+				        "星期", SWITCH(WEEKDAY([Date], 2), 1, "一", 2, "二", 3, "三", 4, "四", 5, "五", 6, "六", "日"),
+				        "年月", FORMAT([Date], "yyyy-MM"), "年月序", YEAR([Date]) * 100 + MONTH([Date]))
+
