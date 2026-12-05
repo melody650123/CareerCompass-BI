@@ -47,23 +47,8 @@
                 }
               },
               "queryRef": "fct職缺明細.月薪有效樣本 n",
-              "nativeQueryRef": "有效筆數",
-              "displayName": "有效筆數"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fct職缺明細"
-                    }
-                  },
-                  "Property": "月薪下限閱讀值"
-                }
-              },
-              "queryRef": "fct職缺明細.月薪下限閱讀值",
-              "nativeQueryRef": "下限",
-              "displayName": "下限"
+              "nativeQueryRef": "有效月薪樣本數",
+              "displayName": "有效月薪樣本數"
             },
             {
               "field": {
@@ -77,23 +62,8 @@
                 }
               },
               "queryRef": "fct職缺明細.月薪中點閱讀值",
-              "nativeQueryRef": "中點／狀態",
-              "displayName": "中點／狀態"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fct職缺明細"
-                    }
-                  },
-                  "Property": "月薪上限閱讀值"
-                }
-              },
-              "queryRef": "fct職缺明細.月薪上限閱讀值",
-              "nativeQueryRef": "上限",
-              "displayName": "上限"
+              "nativeQueryRef": "區間中點中位數",
+              "displayName": "區間中點中位數"
             }
           ]
         }
@@ -224,7 +194,7 @@
             "rowPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "3D"
+                  "Value": "0D"
                 }
               }
             }
@@ -328,7 +298,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'不同職務的月薪範圍'"
+                  "Value": "'各職務刊登月薪摘要'"
                 }
               }
             },
@@ -380,7 +350,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'金額為刊登區間的中位數 · NT$／月'"
+                  "Value": "'有效樣本達 7 筆才顯示金額 · NT$／月'"
                 }
               }
             },

@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ca200000000000000016",
   "position": {
-    "x": 530,
+    "x": 656,
     "y": 250,
     "z": 22000,
-    "height": 327,
-    "width": 734,
+    "height": 273,
+    "width": 608,
     "tabOrder": 22000
   },
   "visual": {
@@ -63,12 +63,12 @@
                       "Entity": "fct職缺明細"
                     }
                   },
-                  "Property": "技能辨識職缺顯示"
+                  "Property": "基準技能提及筆數"
                 }
               },
-              "queryRef": "fct職缺明細.技能辨識職缺顯示",
-              "nativeQueryRef": "提及刊登數",
-              "displayName": "提及刊登數"
+              "queryRef": "fct職缺明細.基準技能提及筆數",
+              "nativeQueryRef": "提及筆數",
+              "displayName": "提及筆數"
             }
           ]
         }
@@ -206,7 +206,7 @@
                               "Entity": "fct職缺明細"
                             }
                           },
-                          "Property": "技能辨識職缺顯示"
+                          "Property": "基準技能提及筆數"
                         }
                       },
                       "FillRule": {
@@ -251,7 +251,7 @@
                 }
               }
             ],
-            "metadata": "fct職缺明細.技能辨識職缺顯示"
+            "metadata": "fct職缺明細.基準技能提及筆數"
           }
         }
       ],
@@ -261,7 +261,7 @@
             "rowPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "3D"
+                  "Value": "0D"
                 }
               }
             }
@@ -365,7 +365,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'六項熱門技能的職務分布'"
+                  "Value": "'全市場基準技能 × 職務'"
                 }
               }
             },
@@ -417,7 +417,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'固定六項 · 隨右側求職條件變動，保留共同基準'"
+                  "Value": "'2026-12-04 全部刊登的提及筆數前六名 · 格內為目前範圍筆數'"
                 }
               }
             },

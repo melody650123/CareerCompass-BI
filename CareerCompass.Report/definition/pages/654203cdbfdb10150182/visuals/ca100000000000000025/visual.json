@@ -20,7 +20,7 @@
                 "horizontalTextAlignment": "right",
                 "textRuns": [
                   {
-                    "value": "單期刊登資料｜有效月薪樣本少於 7 筆時，顯示筆數與狀態",
+                    "value": "下限、中點、上限各自統計，並非單一刊登的區間｜有效樣本少於 7 筆時不顯示金額",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
                       "fontSize": "10pt",

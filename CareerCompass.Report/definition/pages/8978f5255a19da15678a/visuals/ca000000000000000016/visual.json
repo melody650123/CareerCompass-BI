@@ -3,9 +3,9 @@
   "name": "ca000000000000000016",
   "position": {
     "x": 36,
-    "y": 575,
+    "y": 607,
     "z": 22000,
-    "height": 237,
+    "height": 205,
     "width": 1228,
     "tabOrder": 22000
   },
@@ -261,7 +261,7 @@
             "rowPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "3D"
+                  "Value": "0D"
                 }
               }
             }

@@ -110,7 +110,10 @@ table fct職缺明細
 	measure 職務學歷交叉刊登數 = VAR RowJobs = CALCULATE([不重複職缺刊登數], REMOVEFILTERS('dim求職條件'[education], 'dim求職條件'[學歷序])) RETURN IF(RowJobs > 0, COALESCE([不重複職缺刊登數], 0))
 		lineageTag: 16619578-fbcd-4fae-9600-0f129cce3a7d
 
-	measure 技能辨識職缺顯示 = IF([不重複職缺刊登數] > 0, COALESCE([技能提及職缺數], 0))
+	measure 技能辨識職缺顯示 =
+			VAR Jobs = [不重複職缺刊登數]
+			VAR Matched = CALCULATE([技能提及職缺數], REMOVEFILTERS('dim技能資料'))
+			RETURN IF(Jobs > 0, COALESCE(Matched, 0))
 		lineageTag: 431cda5c-e688-4f3a-869d-3cd32d056aab
 
 	measure 技能覆蓋率顯示 = DIVIDE([技能辨識職缺顯示], [不重複職缺刊登數])
@@ -120,13 +123,58 @@ table fct職缺明細
 	measure 技能種類顯示 = IF([不重複職缺刊登數] > 0, COALESCE([辨識到的技能數], 0))
 		lineageTag: 3a6b7c06-1c2e-4592-a288-78cbfefb0eeb
 
-	measure 市場主結論 = VAR Scored = FILTER(ADDCOLUMNS(VALUES('dim職務分類'[occupation_group]), "@Count", CALCULATE([不重複職缺刊登數])), [@Count] > 0) VAR Highest = MAXX(Scored, [@Count]) VAR Winners = FILTER(Scored, [@Count] = Highest) VAR Displayed = TOPN(2, Winners, 'dim職務分類'[occupation_group], ASC) VAR WinnerCount = COUNTROWS(Winners) VAR Names = CONCATENATEX(Displayed, 'dim職務分類'[occupation_group], "、", 'dim職務分類'[occupation_group], ASC) RETURN IF(ISBLANK(Highest), "無符合職缺", Names & IF(WinnerCount > 2, "等 " & FORMAT(WinnerCount, "0") & " 類", "") & IF(WinnerCount > 1, "各 ", " ") & FORMAT(Highest, "#,0") & " 筆刊登" & IF(WinnerCount > 1, "，並列最多", "，為刊登最多的職務大類"))
+	measure 市場主結論 =
+			VAR Jobs = [不重複職缺刊登數]
+			VAR Groups = VALUES('dim職務分類'[occupation_group])
+			VAR GroupName = SELECTEDVALUE('dim職務分類'[occupation_group])
+			VAR CityCounts =
+			    FILTER(
+			        ADDCOLUMNS(VALUES('dim地區資料'[city]), "@Jobs", CALCULATE([不重複職缺刊登數])),
+			        NOT ISBLANK('dim地區資料'[city]) && [@Jobs] > 0
+			    )
+			VAR LeadingCity = TOPN(1, CityCounts, [@Jobs], DESC)
+			VAR CitySummary =
+			    IF(
+			        COUNTROWS(LeadingCity) = 1,
+			        "｜刊登最多的縣市為 " & MAXX(LeadingCity, 'dim地區資料'[city])
+			            & "（" & FORMAT(MAXX(LeadingCity, [@Jobs]), "#,0") & " 筆）"
+			    )
+			VAR GroupCounts = ADDCOLUMNS(Groups, "@Jobs", CALCULATE([不重複職缺刊登數]))
+			VAR Leaders = TOPN(1, GroupCounts, [@Jobs], DESC)
+			VAR LeaderNames = CONCATENATEX(Leaders, 'dim職務分類'[occupation_group], "、", 'dim職務分類'[occupation_group], ASC)
+			VAR LeaderJobs = MAXX(Leaders, [@Jobs])
+			VAR Tie = COUNTROWS(Leaders) > 1
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        NOT (Jobs > 0), "目前篩選條件下無符合職缺",
+			        NOT ISBLANK(GroupName), GroupName & "有 " & FORMAT(Jobs, "#,0") & " 筆刊登" & CitySummary,
+			        LeaderNames & IF(Tie, "並列最多，各 ", "刊登最多，共 ")
+			            & FORMAT(LeaderJobs, "#,0") & " 筆（占目前範圍 "
+			            & FORMAT(DIVIDE(LeaderJobs, Jobs), "0.0%") & IF(Tie, "／類）", "）")
+			    )
 		lineageTag: e6e6357c-2fe6-405d-8360-481d6bf7601d
 
-	measure 月薪範圍摘要 = VAR Jobs = [不重複職缺刊登數] RETURN IF(ISBLANK(Jobs), "無符合職缺", "共 " & FORMAT(Jobs, "#,0") & " 筆刊登｜揭露 " & FORMAT(COALESCE([月薪揭露刊登數], 0), "#,0") & " 筆｜可比較 " & FORMAT(COALESCE([有效月薪樣本數], 0), "#,0") & " 筆")
+	measure 月薪範圍摘要 =
+			VAR Jobs = [不重複職缺刊登數]
+			VAR Disclosed = COALESCE([月薪揭露刊登數], 0)
+			RETURN
+			    IF(
+			        Jobs > 0,
+			        "月薪揭露 " & FORMAT(Disclosed, "#,0") & "／" & FORMAT(Jobs, "#,0")
+			            & " 筆｜未揭露月薪金額 " & FORMAT(Jobs - Disclosed, "#,0") & " 筆",
+			        "無符合職缺"
+			    )
 		lineageTag: 72c67ba9-0eb7-4987-aad1-f58d781ececb
 
-	measure 技能刊登狀態 = VAR Jobs = [不重複職缺刊登數] VAR Matched = [技能辨識職缺顯示] RETURN SWITCH(TRUE(), ISBLANK(Jobs), "無符合職缺", Matched = 0, "未辨識到技能", FORMAT(Matched, "#,0") & "／" & FORMAT(Jobs, "#,0") & " 筆")
+	measure 技能刊登狀態 =
+			VAR Jobs = [不重複職缺刊登數]
+			RETURN
+			    IF(
+			        Jobs > 0,
+			        FORMAT([技能辨識職缺顯示], "#,0") & "／" & FORMAT(Jobs, "#,0") & " 筆",
+			        "無符合職缺"
+			    )
 		lineageTag: 177125bf-427b-4ceb-96a1-46f36658eabb
 
 	measure 技能要求摘要 = VAR Pairs = [職缺技能關聯數] VAR Unmarked = CALCULATE([職缺技能關聯數], KEEPFILTERS('bridge職缺技能'[requirement] = "未標示")) RETURN IF(Pairs > 0, FORMAT(COALESCE(Unmarked, 0), "#,0") & "／" & FORMAT(Pairs, "#,0") & " 組關聯未明確標為必要或加分", IF([不重複職缺刊登數] > 0, "未辨識到技能", "無符合職缺"))
@@ -147,6 +195,49 @@ table fct職缺明細
 	measure 月薪樣本顯示為零 = COALESCE([有效月薪樣本數], 0)
 		formatString: #,0
 		lineageTag: 41dbc9c2-a8f6-4ae6-a43f-1c26444e82ec
+
+
+	measure 所選技能提及摘要 =
+			VAR Jobs = [不重複職缺刊登數]
+			VAR SelectedSkills = VALUES('dim技能資料'[skill_name])
+			VAR IsSkillSelected = ISFILTERED('dim技能資料'[skill_name]) || ISFILTERED('dim技能資料'[skill_id])
+			VAR Mentions = COALESCE([技能提及職缺數], 0)
+			VAR Label =
+			    IF(
+			        COUNTROWS(SelectedSkills) = 1,
+			        SELECTEDVALUE('dim技能資料'[skill_name]),
+			        "所選 " & FORMAT(COUNTROWS(SelectedSkills), "0") & " 項技能（任一符合，同筆僅計一次）"
+			    )
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        NOT (Jobs > 0), "目前篩選條件下無符合職缺",
+			        NOT IsSkillSelected, "點選排行中的技能查看提及率（Ctrl 可多選）",
+			        Label & "：" & FORMAT(Mentions, "#,0") & "／" & FORMAT(Jobs, "#,0")
+			            & " 筆刊登提及（" & FORMAT(DIVIDE(Mentions, Jobs), "0.0%") & "）"
+			    )
+
+	measure 基準技能提及筆數 = IF([不重複職缺刊登數] > 0, COALESCE([技能提及職缺數], 0))
+		formatString: #,0
+
+	measure 排行技能提及率 = IF(NOT ISBLANK([技能 TOP 10]), [技能提及率])
+		formatString: 0.0%
+
+	measure 排行提及率分母 = IF(NOT ISBLANK([技能 TOP 10]), [不重複職缺刊登數])
+		formatString: #,0
+
+	measure 月薪端點摘要 =
+			VAR Jobs = [不重複職缺刊登數]
+			VAR Samples = COALESCE([有效月薪樣本數], 0)
+			RETURN
+			    SWITCH(
+			        TRUE(),
+			        NOT (Jobs > 0), "無符合職缺",
+			        Samples = 0, "無有效月薪",
+			        Samples < 7, "樣本不足",
+			        "下限中位數 NT$" & FORMAT([月薪下限中位數], "#,0", "en-US")
+			            & "｜上限中位數 NT$" & FORMAT([月薪上限中位數], "#,0", "en-US")
+			    )
 
 	column vacancy_id
 		dataType: string
@@ -203,6 +294,7 @@ table fct職缺明細
 
 	column source_job_url
 		dataType: string
+		dataCategory: WebUrl
 		lineageTag: 6210c82a-03d1-4804-891a-2d56156c4d06
 		summarizeBy: none
 		sourceColumn: source_job_url

@@ -5,10 +5,15 @@ expression DataFolder = "D:\CareerCompass\data\processed\20261204-235434-skills-
 
 expression ReadCsv =
 		(file as text) as table =>
-		    Table.PromoteHeaders(
-		        Csv.Document(File.Contents(DataFolder & "\" & file), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
-		        [PromoteAllScalars = true]
-		    )
+		    let
+		        Folder = Text.TrimEnd(Text.Trim(DataFolder), {"\", "/"}),
+		        Source = if Folder = "" then error "請將 DataFolder 指向 20261204-235434-skills-reviewed 資料夾。" else
+		            Table.PromoteHeaders(
+		                Csv.Document(File.Contents(Folder & "\" & file), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+		                [PromoteAllScalars = true]
+		            )
+		    in
+		        Source
 	lineageTag: c2e681bf-de33-47db-98c6-fe3a279286b7
 
 expression JobStage =

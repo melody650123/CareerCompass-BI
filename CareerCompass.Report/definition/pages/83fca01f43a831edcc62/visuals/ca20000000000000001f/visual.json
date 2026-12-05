@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ca20000000000000001f",
   "position": {
-    "x": 36,
-    "y": 590,
+    "x": 656,
+    "y": 535,
     "z": 31000,
-    "height": 222,
-    "width": 710,
+    "height": 277,
+    "width": 608,
     "tabOrder": 31000
   },
   "visual": {
@@ -42,8 +42,8 @@
                 }
               },
               "queryRef": "fct職缺明細.技能辨識職缺顯示",
-              "nativeQueryRef": "已辨識",
-              "displayName": "已辨識"
+              "nativeQueryRef": "辨識筆數",
+              "displayName": "辨識筆數"
             },
             {
               "field": {
@@ -226,7 +226,7 @@
             "rowPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "2D"
+                  "Value": "0D"
                 }
               }
             }

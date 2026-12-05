@@ -2,9 +2,9 @@
 
 ## 開啟與重新整理
 
-開啟 [CareerCompass.pbip](../CareerCompass.pbip)。工作區原始報表是 `CareerCompass.pbix`，其中的空白報表頁及主題已帶入新的 PBIP。原 PBIX 保留。模型使用 TMDL，原始定義位於 `CareerCompass.SemanticModel/definition/`。目前包含三頁原生互動報表，詳見 [dashboard.md](dashboard.md)。
+正式報表 [CareerCompass.pbip](../CareerCompass.pbip) 連接以 TMDL 定義的模型。可在 Power Query 的「管理參數」更新 `DataFolder`。預設路徑為 `D:\CareerCompass\data\processed\20261204-235434-skills-reviewed`。搬移專案後使用新位置下該目錄的完整路徑，按「關閉並套用」後重新整理。讀取函式接受目錄末尾的斜線或反斜線。
 
-Power Query 的 `DataFolder` 參數指向 `D:\CareerCompass\data\processed\20261204-235434-skills-reviewed`。搬移專案時，在 Power Query 更新此參數後重新整理。查詢共用 `ReadCsv` 讀取 UTF-8 CSV；`JobStage` 設定型別及組合鍵。職業代碼與來源識別碼維持文字，日期、招募名額及薪資依用途轉型。三個來源是 `vacancies_market.csv`、`skill_dictionary.csv` 及 `vacancy_skills.csv`，詳見 [DataSource.md](DataSource.md) 與 [DataCleaning.md](DataCleaning.md)。
+`ReadCsv` 讀取 UTF-8 的 `vacancies_market.csv`、`skill_dictionary.csv` 及 `vacancy_skills.csv`。`JobStage` 設定型別及組合鍵。職業代碼與來源識別碼維持文字，日期、招募名額及薪資依用途轉型。[資料來源](DataSource.md) · [資料清理](DataCleaning.md) · [開啟與重新整理](../README.md)
 
 ## 資料表與資料粒度
 
@@ -36,7 +36,7 @@ Power Query 的 `DataFolder` 參數指向 `D:\CareerCompass\data\processed\20261
 | fct職缺明細.vacancy_id | bridge職缺技能.vacancy_id | 作用中 |
 | dim技能資料.skill_id | bridge職缺技能.skill_id | 作用中 |
 
-地區、職務、日期等條件先篩選事實表，再傳到技能對應表。技能切片器直接篩選技能對應表。多選技能採任一技能符合的口徑，同一職缺在分子只計一次。一般職缺總數不隨技能切片器變化，因此可作為技能提及率的分母。如後續視覺需要以技能篩選薪資，可使用 `TREATAS(VALUES('bridge職缺技能'[vacancy_id]), 'fct職缺明細'[vacancy_id])` 明確將職缺集合傳回事實表。
+地區、職務、日期等條件先篩選事實表，再傳到技能對應表。技能排行的選取透過技能維度篩選技能對應表。多選技能採任一技能符合的口徑，同一職缺在分子只計一次。一般職缺總數不隨技能選取變化，因此可作為技能提及率的分母。如後續視覺需要以技能篩選薪資，可使用 `TREATAS(VALUES('bridge職缺技能'[vacancy_id]), 'fct職缺明細'[vacancy_id])` 明確將職缺集合傳回事實表。
 
 ## DAX 量值定義
 
@@ -54,19 +54,24 @@ Power Query 的 `DataFolder` 參數指向 `D:\CareerCompass\data\processed\20261
 | 技能提及職缺數 | `DISTINCTCOUNT` 技能對應表的 `vacancy_id`。沒有技能篩選時是有任一技能記錄的職缺數。 |
 | 技能提及率 | 技能提及職缺數除以同地區、職務、日期及求職條件下的全部職缺數，包含無技能記錄的職缺。 |
 
-## 原快照驗收基準
-
-已在 **Power BI Desktop 開啟 PBIP、重新整理所有資料、執行 DAX 查詢並儲存**。三份 CSV 也獨立驗證過主鍵、技能複合鍵與雙端外鍵，無重複鍵或技能孤兒列。維度由事實來源共用的鍵生成；Desktop 重新整理、關聯載入及交叉篩選均成功。此快照 364 筆均能從來源網址取得官方雇主 ID。
-
-| 檢查 | Desktop 實測 |
+| 補充量值 | DAX 計算口徑 |
 | --- | --- |
-| 不重複職缺／刊登公司／招募名額 | 364／240／807 |
-| 有效月薪／刊登月薪區間中點中位數 | 158 筆／NT$40,000 |
-| 無最低經驗要求比例 | 191／363，52.62% |
-| 日曆／技能字典／技能對應 | 4,984／118／400 |
-| 有技能記錄的職缺／提及率 | 141／38.74% |
-| 多選 Python 或 SQL | 55 條關聯，48 筆唯一刊登 |
-| 臺北市 × 軟體與應用程式開發 | 25 筆，占臺北市 71 筆的 35.21% |
-| 臺北軟體 × Python 或 SQL | 7 筆，提及率 28.00%（7／25） |
+| 技能辨識職缺顯示、技能覆蓋率顯示 | 用 `REMOVEFILTERS` 清除技能維度篩選後計算橋接表的唯一刊登；分母保留求職條件。 |
+| 所選技能提及摘要 | 有技能選取時使用橋接表唯一刊登數，分母是同一求職範圍的事實表刊登數。多選採集合聯集。 |
+| 基準技能提及筆數 | 保留矩陣上各技能欄位的篩選。當職務有刊登且該技能未命中時顯示 0。 |
+| 市場主結論 | 依當前範圍計排名及占比。單一職務大類時呈現刊登數，縣市有唯一首位才補充；多個職務並列時列出所有首位。 |
+| 月薪閱讀值、月薪端點摘要 | 採相同有效月薪定義；1 至 6 筆顯示樣本不足，至少 7 筆才呈現金額。 |
 
-可在 Desktop 的 DAX 查詢檢視重跑已儲存的驗收查詢。主報表已切換到同快照的技能複核衍生資料，技能字典 126 種、關聯 460 組、辨識刊登 163 筆（44.8%）。技能橋接追加 `source_field`，技能維度追加複核新詞的 `evidence_kind`。完整比較見 [dashboard.md](dashboard.md)。
+## V1.0 快照核對
+
+| 檢查 | V1.0 |
+| --- | --- |
+| 刊登／企業／招募名額 | 364／240／807 |
+| 有效月薪／區間中點中位數 | 158／NT$40,000 |
+| 無最低經驗要求比例 | 191／363（52.62%） |
+| 日曆／技能字典／橋接表 | 4,984 日／126 種／460 組 |
+| 技能辨識覆蓋率 | 163／364（44.8%） |
+| SQL 或 Python | 55 組關聯，48 筆唯一刊登 |
+| 臺北市 × 軟體與應用程式開發 | 25 筆，占臺北市 71 筆的 35.21% |
+
+技能複核前的 118 項字典、400 組關聯及 141 筆辨識刊登屬於歷史比較。技能橋接追加 `source_field`，技能維度追加複核新詞的 `evidence_kind`。[歷史與 V1.0 比較](dashboard.md) · [驗收記錄](acceptance.md)

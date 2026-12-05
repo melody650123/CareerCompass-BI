@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca200000000000000014",
   "position": {
-    "x": 862,
+    "x": 636,
     "y": 130,
     "z": 20000,
-    "width": 401,
+    "width": 628,
     "height": 104,
     "tabOrder": 20000
   },
@@ -23,12 +23,12 @@
                       "Entity": "fct職缺明細"
                     }
                   },
-                  "Property": "技能種類顯示"
+                  "Property": "所選技能提及摘要"
                 }
               },
-              "queryRef": "fct職缺明細.技能種類顯示",
-              "nativeQueryRef": "辨識到的技能種類",
-              "displayName": "辨識到的技能種類"
+              "queryRef": "fct職缺明細.所選技能提及摘要",
+              "nativeQueryRef": "所選技能提及率",
+              "displayName": "所選技能提及率"
             }
           ]
         }
@@ -52,7 +52,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "24D"
+                  "Value": "16D"
                 }
               }
             },
@@ -163,7 +163,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'辨識到的技能種類'"
+                  "Value": "'所選技能提及率'"
                 }
               }
             },

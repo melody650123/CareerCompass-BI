@@ -5,8 +5,8 @@
     "x": 36,
     "y": 250,
     "z": 21000,
-    "height": 327,
-    "width": 482,
+    "height": 498,
+    "width": 608,
     "tabOrder": 21000
   },
   "visual": {
@@ -42,11 +42,27 @@
                       "Entity": "fct職缺明細"
                     }
                   },
-                  "Property": "技能提及率"
+                  "Property": "排行技能提及率"
                 }
               },
-              "queryRef": "fct職缺明細.技能提及率",
-              "nativeQueryRef": "技能提及率"
+              "queryRef": "fct職缺明細.排行技能提及率",
+              "nativeQueryRef": "技能提及率",
+              "displayName": "技能提及率"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fct職缺明細"
+                    }
+                  },
+                  "Property": "排行提及率分母"
+                }
+              },
+              "queryRef": "fct職缺明細.排行提及率分母",
+              "nativeQueryRef": "分母（全部刊登）",
+              "displayName": "分母（全部刊登）"
             }
           ]
         },
@@ -129,7 +145,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "12D"
                 }
               }
             },
@@ -160,7 +176,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "12D"
                 }
               }
             }
@@ -288,7 +304,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'最常被提及的 10 項技能'"
+                  "Value": "'目前選取範圍最常提及的技能'"
                 }
               }
             },
@@ -340,7 +356,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'依刊登數排序 · 點選技能可更新指標與下方分布'"
+                  "Value": "'前 10 名 · 畫面顯示提及筆數，指向長條查看提及率與分母'"
                 }
               }
             },

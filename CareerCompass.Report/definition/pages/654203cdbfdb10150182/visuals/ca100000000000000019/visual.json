@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ca100000000000000019",
   "position": {
-    "x": 578,
-    "y": 540,
+    "x": 36,
+    "y": 536,
     "z": 25000,
-    "height": 272,
-    "width": 686,
+    "height": 276,
+    "width": 760,
     "tabOrder": 25000
   },
   "visual": {
@@ -113,12 +113,12 @@
                       "Entity": "fct職缺明細"
                     }
                   },
-                  "Property": "vacancy_id"
+                  "Property": "source_job_url"
                 }
               },
-              "queryRef": "fct職缺明細.vacancy_id",
-              "nativeQueryRef": "刊登 ID",
-              "displayName": "刊登 ID"
+              "queryRef": "fct職缺明細.source_job_url",
+              "nativeQueryRef": "原文連結",
+              "displayName": "原文連結"
             }
           ]
         }
@@ -146,7 +146,7 @@
                     "Entity": "fct職缺明細"
                   }
                 },
-                "Property": "vacancy_id"
+                "Property": "source_job_url"
               }
             },
             "direction": "Ascending"
@@ -267,6 +267,13 @@
                   "Value": "false"
                 }
               }
+            },
+            "urlIcon": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
             }
           }
         }
@@ -317,7 +324,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "66D"
+                  "Value": "63D"
                 }
               }
             }
@@ -331,7 +338,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "65D"
+                  "Value": "60D"
                 }
               }
             }
@@ -345,7 +352,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "90D"
+                  "Value": "87D"
                 }
               }
             }
@@ -359,7 +366,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "145D"
+                  "Value": "123D"
                 }
               }
             }
@@ -373,7 +380,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "112D"
+                  "Value": "102D"
                 }
               }
             }
@@ -387,13 +394,13 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "176D"
+                  "Value": "76D"
                 }
               }
             }
           },
           "selector": {
-            "metadata": "fct職缺明細.vacancy_id"
+            "metadata": "fct職缺明細.source_job_url"
           }
         }
       ]
@@ -526,7 +533,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'僅列可比較月薪 · 當前無有效樣本時不顯示明細'"
+                  "Value": "'按更新日排序 · 點選原文連結查看刊登與任職條件'"
                 }
               }
             },

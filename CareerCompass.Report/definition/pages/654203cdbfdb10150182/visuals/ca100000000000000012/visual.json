@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ca100000000000000012",
   "position": {
-    "x": 36,
-    "y": 540,
+    "x": 808,
+    "y": 599,
     "z": 18000,
-    "height": 272,
-    "width": 530,
+    "height": 213,
+    "width": 456,
     "tabOrder": 18000
   },
   "visual": {
@@ -261,7 +261,7 @@
             "rowPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "3D"
+                  "Value": "1D"
                 }
               }
             }
@@ -365,7 +365,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'各職務的最低學歷要求'"
+                  "Value": "'職務 × 最低學歷'"
                 }
               }
             },
@@ -417,7 +417,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'格內為刊登數；0 或空格表示該組合沒有刊登'"
+                  "Value": "'查閱各職務的刊登筆數'"
                 }
               }
             },
