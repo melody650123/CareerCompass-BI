@@ -38,6 +38,11 @@ table dim職務分類
 		summarizeBy: none
 		sourceColumn: classification_status
 
+	column 細分類顯示 = COALESCE([occupation_subgroup], "未細分")
+		dataType: string
+		lineageTag: ef80a55a-e34b-4b2a-a55a-7ca65cf46e1b
+		summarizeBy: none
+
 	partition dim職務分類 = m
 		mode: import
 		source = Table.Distinct(Table.SelectColumns(JobStage, {"occupation_key", "occupation_code", "occupation_name", "occupation_group", "occupation_subgroup", "classification_status"}), {"occupation_key"})

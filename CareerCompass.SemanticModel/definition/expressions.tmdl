@@ -1,4 +1,4 @@
-expression DataFolder = "D:\CareerCompass\data\processed\20261204-235434" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+expression DataFolder = "D:\CareerCompass\data\processed\20261204-235434-skills-reviewed" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
 	lineageTag: 6cb835e8-848f-464f-bf55-de1732ed4497
 
 	annotation PBI_ResultType = Text

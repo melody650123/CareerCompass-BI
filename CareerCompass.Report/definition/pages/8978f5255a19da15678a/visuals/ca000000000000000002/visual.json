@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca000000000000000002",
   "position": {
-    "x": 25,
-    "y": 29,
+    "x": 36,
+    "y": 17,
     "z": 2000,
-    "height": 50,
-    "width": 227,
+    "width": 580,
+    "height": 34,
     "tabOrder": 2000
   },
   "visual": {
@@ -17,13 +17,14 @@
           "properties": {
             "paragraphs": [
               {
+                "horizontalTextAlignment": "left",
                 "textRuns": [
                   {
-                    "value": "Career Compass",
+                    "value": "Career Compass 職涯羅盤",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
-                      "fontSize": "21pt",
-                      "color": "#FFFFFF",
+                      "fontSize": "15pt",
+                      "color": "#6354A5",
                       "fontWeight": "bold"
                     }
                   }

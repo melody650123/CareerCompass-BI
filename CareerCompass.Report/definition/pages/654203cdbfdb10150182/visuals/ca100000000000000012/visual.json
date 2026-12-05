@@ -1,19 +1,19 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ca100000000000000012",
   "position": {
-    "x": 302,
-    "y": 706,
+    "x": 36,
+    "y": 540,
     "z": 18000,
-    "height": 301,
-    "width": 1583,
+    "height": 272,
+    "width": 530,
     "tabOrder": 18000
   },
   "visual": {
     "visualType": "pivotTable",
     "query": {
       "queryState": {
-        "Rows": {
+        "Columns": {
           "projections": [
             {
               "field": {
@@ -28,26 +28,28 @@
               },
               "queryRef": "dim求職條件.education",
               "nativeQueryRef": "最低學歷",
-              "active": true
+              "active": true,
+              "displayName": "最低學歷"
             }
           ]
         },
-        "Columns": {
+        "Rows": {
           "projections": [
             {
               "field": {
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim求職條件"
+                      "Entity": "dim職務分類"
                     }
                   },
-                  "Property": "經驗區間"
+                  "Property": "occupation_group"
                 }
               },
-              "queryRef": "dim求職條件.經驗區間",
-              "nativeQueryRef": "工作經驗",
-              "active": true
+              "queryRef": "dim職務分類.occupation_group",
+              "nativeQueryRef": "職務大類",
+              "active": true,
+              "displayName": "職務大類"
             }
           ]
         },
@@ -61,11 +63,12 @@
                       "Entity": "fct職缺明細"
                     }
                   },
-                  "Property": "不重複職缺刊登數"
+                  "Property": "職務學歷交叉刊登數"
                 }
               },
-              "queryRef": "fct職缺明細.不重複職缺刊登數",
-              "nativeQueryRef": "職缺數"
+              "queryRef": "fct職缺明細.職務學歷交叉刊登數",
+              "nativeQueryRef": "刊登數",
+              "displayName": "刊登數"
             }
           ]
         }
@@ -96,7 +99,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "13D"
+                  "Value": "10D"
                 }
               }
             }
@@ -129,7 +132,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#EEEBF8'"
+                      "Value": "'#EEE9F7'"
                     }
                   }
                 }
@@ -138,7 +141,21 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "10D"
+                }
+              }
+            },
+            "autoSizeColumnWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
                 }
               }
             }
@@ -169,7 +186,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "13D"
+                  "Value": "10D"
                 }
               }
             }
@@ -177,7 +194,7 @@
         },
         {
           "properties": {
-            "backColorPrimary": {
+            "backColor": {
               "solid": {
                 "color": {
                   "expr": {
@@ -189,7 +206,7 @@
                               "Entity": "fct職缺明細"
                             }
                           },
-                          "Property": "不重複職缺刊登數"
+                          "Property": "職務學歷交叉刊登數"
                         }
                       },
                       "FillRule": {
@@ -197,7 +214,7 @@
                           "min": {
                             "color": {
                               "Literal": {
-                                "Value": "'#F6F5FA'"
+                                "Value": "'#F5F4FA'"
                               }
                             },
                             "value": {
@@ -209,60 +226,12 @@
                           "max": {
                             "color": {
                               "Literal": {
-                                "Value": "'#B5A5DD'"
+                                "Value": "'#A99BD4'"
                               }
                             },
                             "value": {
                               "Literal": {
-                                "Value": "99D"
-                              }
-                            }
-                          }
-                        }
-                      }
-                    }
-                  }
-                }
-              }
-            },
-            "backColorSecondary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "FillRule": {
-                      "Input": {
-                        "Measure": {
-                          "Expression": {
-                            "SourceRef": {
-                              "Entity": "fct職缺明細"
-                            }
-                          },
-                          "Property": "不重複職缺刊登數"
-                        }
-                      },
-                      "FillRule": {
-                        "linearGradient2": {
-                          "min": {
-                            "color": {
-                              "Literal": {
-                                "Value": "'#F6F5FA'"
-                              }
-                            },
-                            "value": {
-                              "Literal": {
-                                "Value": "0D"
-                              }
-                            }
-                          },
-                          "max": {
-                            "color": {
-                              "Literal": {
-                                "Value": "'#B5A5DD'"
-                              }
-                            },
-                            "value": {
-                              "Literal": {
-                                "Value": "99D"
+                                "Value": "79D"
                               }
                             }
                           }
@@ -278,11 +247,11 @@
             "data": [
               {
                 "dataViewWildcard": {
-                  "matchingOption": 0
+                  "matchingOption": 1
                 }
               }
             ],
-            "metadata": "fct職缺明細.不重複職缺刊登數"
+            "metadata": "fct職缺明細.職務學歷交叉刊登數"
           }
         }
       ],
@@ -292,7 +261,7 @@
             "rowPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "8D"
+                  "Value": "3D"
                 }
               }
             }
@@ -367,7 +336,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E4DFF0'"
+                      "Value": "'#E8E3F0'"
                     }
                   }
                 }
@@ -376,7 +345,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "12D"
                 }
               }
             }
@@ -396,7 +365,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'學歷 × 經驗｜唯一職缺數'"
+                  "Value": "'各職務的最低學歷要求'"
                 }
               }
             },
@@ -421,7 +390,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "17D"
+                  "Value": "15D"
                 }
               }
             },
@@ -441,7 +410,39 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'格內為刊登數；0 或空格表示該組合沒有刊登'"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Microsoft JhengHei'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#655E77'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
                 }
               }
             }

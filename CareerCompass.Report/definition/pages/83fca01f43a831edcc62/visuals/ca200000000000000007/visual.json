@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca200000000000000007",
   "position": {
-    "x": 23,
-    "y": 301,
+    "x": 356,
+    "y": 845,
     "z": 7000,
-    "height": 48,
-    "width": 221,
+    "width": 150,
+    "height": 37,
     "tabOrder": 7000
   },
   "visual": {
@@ -29,7 +29,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'技能需求探索'"
+                  "Value": "'人才技能洞察'"
                 }
               }
             },
@@ -47,7 +47,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "14D"
+                  "Value": "11D"
                 }
               }
             },
@@ -216,7 +216,7 @@
             "tooltip": {
               "expr": {
                 "Literal": {
-                  "Value": "'技能需求探索'"
+                  "Value": "'人才技能洞察'"
                 }
               }
             },

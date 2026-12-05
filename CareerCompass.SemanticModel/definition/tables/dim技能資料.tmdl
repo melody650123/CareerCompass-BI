@@ -13,6 +13,7 @@ table dim技能資料
 		lineageTag: 76c744ca-a525-4931-a118-77b81a625bb7
 		summarizeBy: none
 		sourceColumn: skill_name
+		sortByColumn: 技能矩陣序
 
 	column aliases
 		dataType: string
@@ -20,7 +21,31 @@ table dim技能資料
 		summarizeBy: none
 		sourceColumn: aliases
 
+	column 技能類型 = SWITCH(TRUE(), [skill_id] IN {"windows_server", "vmware", "active_directory"}, "雲端與系統維運", [skill_id] IN {"fortigate", "tcp_ip", "vulnerability_scanning"}, "資安與網路", [evidence_kind] = "標準或證照", "標準或證照", [skill_id] IN {"python", "java", "kotlin", "react", "react_native", "javascript", "typescript", "html", "css", "angular", "vue", "nodejs", "php", "laravel", "csharp", "cpp", "dotnet", "spring", "spring_boot", "rest_api", "api", "android", "ios", "swift", "flutter", "selenium", "playwright", "powerbuilder", "rwd", "go", "rust", "ruby", "scala", "perl", "objective_c", "django", "flask", "fastapi", "express", "nextjs", "nestjs", "nuxt", "tailwind", "jquery"}, "程式開發與測試", [skill_id] IN {"sql", "power_bi", "mysql", "postgresql", "sql_server", "mongodb", "redis", "opensearch", "oracle_db", "pandas", "numpy", "excel", "etl", "sqlite", "mariadb", "elasticsearch", "snowflake", "bigquery", "spark", "airflow", "kafka", "tableau", "looker_studio", "spss", "sas", "data_viz", "data_warehouse"}, "資料工程與分析", [skill_id] IN {"aws", "gcp", "azure", "git", "github", "gitlab", "docker", "kubernetes", "linux", "ci_cd", "bash", "terraform", "jenkins", "github_actions", "gke", "aws_ec2", "aws_s3", "aws_lambda"}, "雲端與系統維運", [skill_id] IN {"fpga", "plc", "scada"}, "工控與硬體", [skill_id] IN {"llm", "rag", "machine_learning", "deep_learning", "nlp", "pytorch", "tensorflow", "scikit_learn", "opencv", "langchain", "hugging_face", "prompt_engineering", "mlops", "computer_vision"}, "人工智慧與機器學習", [skill_id] IN {"agile", "scrum", "jira", "confluence", "pmp", "project_management"}, "專案與協作", [skill_id] IN {"figma", "adobe_xd", "sketch_app", "user_research", "usability_testing", "wireframe"}, "設計與使用者研究", "待分類")
+		dataType: string
+		lineageTag: 6a30a5c1-0fc3-4c5d-b012-28134fcdb3d4
+		summarizeBy: none
+
+	column 技能矩陣序
+		dataType: int64
+		isHidden
+		lineageTag: 27d5fc72-4522-4fe7-82a7-317ee91c01ee
+		summarizeBy: none
+		sourceColumn: 技能矩陣序
+
+	column evidence_kind
+		dataType: string
+		lineageTag: ca68b4ca-d369-4d7a-8a43-9760153ab3be
+		summarizeBy: none
+		sourceColumn: evidence_kind
+
 	partition dim技能資料 = m
 		mode: import
-		source = Table.SelectColumns(ReadCsv("skill_dictionary.csv"), {"skill_id", "skill_name", "aliases"})
+		source =
+				let
+				    Dictionary = Table.SelectColumns(ReadCsv("skill_dictionary.csv"), {"skill_id", "skill_name", "aliases", "evidence_kind"}, MissingField.UseNull),
+				    MatrixSkills = {"sql", "csharp", "api", "linux", "python", "dotnet"},
+				    Ordered = Table.AddColumn(Dictionary, "技能矩陣序", each let Position = List.PositionOf(MatrixSkills, [skill_id]) in if Position < 0 then 99 else Position + 1, Int64.Type)
+				in
+				    Ordered
 

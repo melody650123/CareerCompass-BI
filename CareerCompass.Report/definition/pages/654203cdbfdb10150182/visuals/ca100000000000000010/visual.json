@@ -2,18 +2,18 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ca100000000000000010",
   "position": {
-    "x": 302,
-    "y": 245,
+    "x": 36,
+    "y": 250,
     "z": 16000,
-    "height": 441,
-    "width": 725,
+    "height": 274,
+    "width": 608,
     "tabOrder": 16000
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "pivotTable",
     "query": {
       "queryState": {
-        "Category": {
+        "Rows": {
           "projections": [
             {
               "field": {
@@ -28,11 +28,12 @@
               },
               "queryRef": "dim職務分類.occupation_group",
               "nativeQueryRef": "職務大類",
-              "active": true
+              "active": true,
+              "displayName": "職務大類"
             }
           ]
         },
-        "Tooltips": {
+        "Values": {
           "projections": [
             {
               "field": {
@@ -42,16 +43,13 @@
                       "Entity": "fct職缺明細"
                     }
                   },
-                  "Property": "有效月薪樣本數"
+                  "Property": "月薪有效樣本 n"
                 }
               },
-              "queryRef": "fct職缺明細.有效月薪樣本數",
-              "nativeQueryRef": "有效月薪筆數"
-            }
-          ]
-        },
-        "Y": {
-          "projections": [
+              "queryRef": "fct職缺明細.月薪有效樣本 n",
+              "nativeQueryRef": "有效筆數",
+              "displayName": "有效筆數"
+            },
             {
               "field": {
                 "Measure": {
@@ -60,63 +58,146 @@
                       "Entity": "fct職缺明細"
                     }
                   },
-                  "Property": "月薪比較中位數"
+                  "Property": "月薪下限閱讀值"
                 }
               },
-              "queryRef": "fct職缺明細.月薪比較中位數",
-              "nativeQueryRef": "月薪中位數"
+              "queryRef": "fct職缺明細.月薪下限閱讀值",
+              "nativeQueryRef": "下限",
+              "displayName": "下限"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fct職缺明細"
+                    }
+                  },
+                  "Property": "月薪中點閱讀值"
+                }
+              },
+              "queryRef": "fct職缺明細.月薪中點閱讀值",
+              "nativeQueryRef": "中點／狀態",
+              "displayName": "中點／狀態"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fct職缺明細"
+                    }
+                  },
+                  "Property": "月薪上限閱讀值"
+                }
+              },
+              "queryRef": "fct職缺明細.月薪上限閱讀值",
+              "nativeQueryRef": "上限",
+              "displayName": "上限"
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "fct職缺明細"
-                  }
-                },
-                "Property": "月薪比較中位數"
-              }
-            },
-            "direction": "Descending"
-          }
-        ],
-        "isDefaultSort": true
       }
     },
     "objects": {
-      "dataPoint": [
+      "rowHeaders": [
         {
           "properties": {
-            "defaultColor": {
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Microsoft JhengHei'"
+                }
+              }
+            },
+            "fontColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#6354A5'"
+                      "Value": "'#2D2643'"
                     }
                   }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
                 }
               }
             }
           }
         }
       ],
-      "labels": [
+      "columnHeaders": [
         {
           "properties": {
-            "show": {
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Microsoft JhengHei'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#2D2643'"
+                    }
+                  }
+                }
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EEE9F7'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "autoSizeColumnWidth": {
               "expr": {
                 "Literal": {
                   "Value": "true"
                 }
               }
             },
-            "color": {
+            "columnAdjustment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'growToFit'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Microsoft JhengHei'"
+                }
+              }
+            },
+            "fontColorPrimary": {
               "solid": {
                 "color": {
                   "expr": {
@@ -130,72 +211,37 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
-                }
-              }
-            },
-            "labelDisplayUnits": {
-              "expr": {
-                "Literal": {
-                  "Value": "1D"
+                  "Value": "10D"
                 }
               }
             }
           }
         }
       ],
-      "categoryAxis": [
+      "grid": [
         {
           "properties": {
-            "labelColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#2D2643'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontSize": {
+            "rowPadding": {
               "expr": {
                 "Literal": {
-                  "Value": "13D"
+                  "Value": "3D"
                 }
               }
             }
           }
         }
       ],
-      "valueAxis": [
+      "subTotals": [
         {
           "properties": {
-            "labelColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#655E76'"
-                    }
-                  }
+            "rowSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "11D"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "legend": [
-        {
-          "properties": {
-            "show": {
+            "columnSubtotals": {
               "expr": {
                 "Literal": {
                   "Value": "false"
@@ -253,7 +299,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E4DFF0'"
+                      "Value": "'#E8E3F0'"
                     }
                   }
                 }
@@ -262,7 +308,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "12D"
                 }
               }
             }
@@ -282,7 +328,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'各職務月薪中位數（NT$）'"
+                  "Value": "'不同職務的月薪範圍'"
                 }
               }
             },
@@ -307,7 +353,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "17D"
+                  "Value": "15D"
                 }
               }
             },
@@ -327,7 +373,39 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'金額為刊登區間的中位數 · NT$／月'"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Microsoft JhengHei'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#655E77'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
                 }
               }
             }

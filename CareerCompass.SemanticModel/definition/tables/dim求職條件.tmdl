@@ -13,6 +13,7 @@ table dim求職條件
 		lineageTag: 05d31274-6346-4447-8918-8ac3aba42ce1
 		summarizeBy: none
 		sourceColumn: education
+		sortByColumn: 學歷序
 
 	column experience
 		dataType: string
@@ -44,7 +45,20 @@ table dim求職條件
 		lineageTag: 08426fd3-2432-4370-9d5d-dbb5ab6cd0b7
 		summarizeBy: none
 
+	column 學歷序
+		dataType: int64
+		isHidden
+		lineageTag: b88e170b-6a79-4dc2-9faf-0f8e21300e78
+		summarizeBy: none
+		sourceColumn: 學歷序
+
 	partition dim求職條件 = m
 		mode: import
-		source = Table.Distinct(Table.SelectColumns(JobStage, {"qualification_key", "education", "experience", "experience_min_months", "work_type"}), {"qualification_key"})
+		source =
+				let
+				    Qualifications = Table.Distinct(Table.SelectColumns(JobStage, {"qualification_key", "education", "experience", "experience_min_months", "work_type"}), {"qualification_key"}),
+				    EducationOrder = {"碩士", "大學", "專科", "高中", "高職", "不拘"},
+				    Ordered = Table.AddColumn(Qualifications, "學歷序", each let Position = List.PositionOf(EducationOrder, [education]) in if Position < 0 then 99 else Position + 1, Int64.Type)
+				in
+				    Ordered
 

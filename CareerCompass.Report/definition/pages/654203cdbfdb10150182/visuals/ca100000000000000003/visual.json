@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca100000000000000003",
   "position": {
-    "x": 27,
-    "y": 77,
+    "x": 1280,
+    "y": 29,
     "z": 3000,
-    "height": 38,
-    "width": 220,
+    "width": 284,
+    "height": 25,
     "tabOrder": 3000
   },
   "visual": {
@@ -17,13 +17,14 @@
           "properties": {
             "paragraphs": [
               {
+                "horizontalTextAlignment": "right",
                 "textRuns": [
                   {
-                    "value": "職涯羅盤",
+                    "value": "資料更新日期",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
-                      "fontSize": "14pt",
-                      "color": "#D8CCEA"
+                      "fontSize": "10pt",
+                      "color": "#655E77"
                     }
                   }
                 ]

@@ -1,0 +1,141 @@
+{
+  "snapshot": "20261204-235434",
+  "posts": 364,
+  "reviewed_core": 19,
+  "reviewed_original_unrecognized": 29,
+  "reviewed_all": 48,
+  "unreviewed": 194,
+  "reviewed_pending": 1,
+  "before_recognized": 141,
+  "after_recognized": 163,
+  "before_links": 400,
+  "after_links": 460,
+  "after_skill_kinds": 79,
+  "dictionary_size": 126,
+  "requirements": {
+    "未標示": 414,
+    "加分": 43,
+    "必要": 3
+  },
+  "top10": [
+    [
+      "sql",
+      35
+    ],
+    [
+      "csharp",
+      34
+    ],
+    [
+      "api",
+      29
+    ],
+    [
+      "linux",
+      28
+    ],
+    [
+      "python",
+      20
+    ],
+    [
+      "dotnet",
+      18
+    ],
+    [
+      "plc",
+      14
+    ],
+    [
+      "windows_server",
+      14
+    ],
+    [
+      "git",
+      12
+    ],
+    [
+      "iso_27001",
+      12
+    ]
+  ],
+  "by_role": [
+    {
+      "occupation_group": "軟體與應用程式開發",
+      "postings": 123,
+      "before_recognized": 67,
+      "after_recognized": 68,
+      "before_coverage": 0.544715,
+      "after_coverage": 0.552846
+    },
+    {
+      "occupation_group": "資訊安全與網路管理",
+      "postings": 77,
+      "before_recognized": 13,
+      "after_recognized": 30,
+      "before_coverage": 0.168831,
+      "after_coverage": 0.38961
+    },
+    {
+      "occupation_group": "資訊維運與技術支援",
+      "postings": 60,
+      "before_recognized": 14,
+      "after_recognized": 16,
+      "before_coverage": 0.233333,
+      "after_coverage": 0.266667
+    },
+    {
+      "occupation_group": "資訊系統與系統分析",
+      "postings": 34,
+      "before_recognized": 18,
+      "after_recognized": 19,
+      "before_coverage": 0.529412,
+      "after_coverage": 0.558824
+    },
+    {
+      "occupation_group": "未分類職務",
+      "postings": 27,
+      "before_recognized": 6,
+      "after_recognized": 6,
+      "before_coverage": 0.222222,
+      "after_coverage": 0.222222
+    },
+    {
+      "occupation_group": "資訊專案與產品管理",
+      "postings": 17,
+      "before_recognized": 9,
+      "after_recognized": 9,
+      "before_coverage": 0.529412,
+      "after_coverage": 0.529412
+    },
+    {
+      "occupation_group": "資料庫與雲端技術",
+      "postings": 11,
+      "before_recognized": 6,
+      "after_recognized": 7,
+      "before_coverage": 0.545455,
+      "after_coverage": 0.636364
+    },
+    {
+      "occupation_group": "其他資訊相關職務",
+      "postings": 8,
+      "before_recognized": 2,
+      "after_recognized": 2,
+      "before_coverage": 0.25,
+      "after_coverage": 0.25
+    },
+    {
+      "occupation_group": "資料分析與人工智慧",
+      "postings": 7,
+      "before_recognized": 6,
+      "after_recognized": 6,
+      "before_coverage": 0.857143,
+      "after_coverage": 0.857143
+    }
+  ],
+  "source_sha256": {
+    "vacancies_market.csv": "17025e1fac963ade15b9feb7639ffb210d146907f4fe0dad8ebe0fcafd8e3528",
+    "skill_dictionary.csv": "4647a643f573c17b27ca68c65189a00af71c6e9793e2f87ea0ec53fd8d3e3e2e",
+    "vacancy_skills.csv": "439389a2d420b11cf949bcd582b2eb50d701e3824885dda601a4d8ee299d7112"
+  }
+}

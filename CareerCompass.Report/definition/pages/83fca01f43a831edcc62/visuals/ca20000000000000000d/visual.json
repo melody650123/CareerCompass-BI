@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca20000000000000000d",
   "position": {
-    "x": 784,
-    "y": 145,
+    "x": 1301,
+    "y": 439,
     "z": 13000,
-    "height": 79,
-    "width": 225,
+    "width": 242,
+    "height": 63,
     "tabOrder": 13000
   },
   "visual": {
@@ -27,7 +27,7 @@
                 }
               },
               "queryRef": "dim求職條件.education",
-              "nativeQueryRef": "最低學歷",
+              "nativeQueryRef": "學歷",
               "active": true
             }
           ]
@@ -98,7 +98,7 @@
             "textSize": {
               "expr": {
                 "Literal": {
-                  "Value": "14D"
+                  "Value": "11D"
                 }
               }
             }
@@ -153,7 +153,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E4DFF0'"
+                      "Value": "'#E8E3F0'"
                     }
                   }
                 }
@@ -162,7 +162,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "8D"
                 }
               }
             }
@@ -182,7 +182,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'最低學歷'"
+                  "Value": "'學歷'"
                 }
               }
             },
@@ -207,7 +207,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "13D"
+                  "Value": "10D"
                 }
               }
             },
@@ -222,6 +222,11 @@
         }
       ]
     },
-    "drillFilterOtherVisuals": true
+    "drillFilterOtherVisuals": true,
+    "syncGroup": {
+      "groupName": "education",
+      "fieldChanges": true,
+      "filterChanges": true
+    }
   }
 }

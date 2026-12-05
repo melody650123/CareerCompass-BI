@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca000000000000000011",
   "position": {
-    "x": 702,
-    "y": 245,
+    "x": 346,
+    "y": 130,
     "z": 17000,
-    "height": 112,
-    "width": 384,
+    "width": 298,
+    "height": 104,
     "tabOrder": 17000
   },
   "visual": {
@@ -23,11 +23,12 @@
                       "Entity": "fct職缺明細"
                     }
                   },
-                  "Property": "刊登企業數"
+                  "Property": "企業數顯示為零"
                 }
               },
-              "queryRef": "fct職缺明細.刊登企業數",
-              "nativeQueryRef": "刊登企業數"
+              "queryRef": "fct職缺明細.企業數顯示為零",
+              "nativeQueryRef": "企業數",
+              "displayName": "企業數"
             }
           ]
         }
@@ -42,7 +43,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#6354A5'"
+                      "Value": "'#2D2643'"
                     }
                   }
                 }
@@ -51,14 +52,14 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "31D"
+                  "Value": "24D"
                 }
               }
             },
             "fontFamily": {
               "expr": {
                 "Literal": {
-                  "Value": "'Microsoft JhengHei'"
+                  "Value": "'Segoe UI'"
                 }
               }
             },
@@ -133,7 +134,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E4DFF0'"
+                      "Value": "'#E8E3F0'"
                     }
                   }
                 }
@@ -142,7 +143,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "12D"
                 }
               }
             }
@@ -162,7 +163,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'刊登企業數'"
+                  "Value": "'招募企業數'"
                 }
               }
             },
@@ -187,7 +188,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "11D"
                 }
               }
             },

@@ -2,9 +2,9 @@
 
 ## 開啟與重新整理
 
-開啟 [CareerCompass.pbip](../CareerCompass.pbip)。工作區原始報表是 `CareerCompass.pbix`，其中的空白報表頁及主題已帶入新的 PBIP。原 PBIX 保留。模型使用 TMDL，原始定義位於 `CareerCompass.SemanticModel/definition/`。目前沒有新增報表視覺或儀表板。
+開啟 [CareerCompass.pbip](../CareerCompass.pbip)。工作區原始報表是 `CareerCompass.pbix`，其中的空白報表頁及主題已帶入新的 PBIP。原 PBIX 保留。模型使用 TMDL，原始定義位於 `CareerCompass.SemanticModel/definition/`。目前包含三頁原生互動報表，詳見 [dashboard.md](dashboard.md)。
 
-Power Query 的 `DataFolder` 參數指向 `D:\CareerCompass\data\processed\20261204-235434`。搬移專案時，在 Power Query 更新此參數後重新整理。查詢共用 `ReadCsv` 讀取 UTF-8 CSV；`JobStage` 設定型別及組合鍵。職業代碼與來源識別碼維持文字，日期、招募名額及薪資依用途轉型。三個來源是 `vacancies_market.csv`、`skill_dictionary.csv` 及 `vacancy_skills.csv`，詳見 [DataSource.md](DataSource.md) 與 [DataCleaning.md](DataCleaning.md)。
+Power Query 的 `DataFolder` 參數指向 `D:\CareerCompass\data\processed\20261204-235434-skills-reviewed`。搬移專案時，在 Power Query 更新此參數後重新整理。查詢共用 `ReadCsv` 讀取 UTF-8 CSV；`JobStage` 設定型別及組合鍵。職業代碼與來源識別碼維持文字，日期、招募名額及薪資依用途轉型。三個來源是 `vacancies_market.csv`、`skill_dictionary.csv` 及 `vacancy_skills.csv`，詳見 [DataSource.md](DataSource.md) 與 [DataCleaning.md](DataCleaning.md)。
 
 ## 資料表與資料粒度
 
@@ -54,7 +54,7 @@ Power Query 的 `DataFolder` 參數指向 `D:\CareerCompass\data\processed\20261
 | 技能提及職缺數 | `DISTINCTCOUNT` 技能對應表的 `vacancy_id`。沒有技能篩選時是有任一技能記錄的職缺數。 |
 | 技能提及率 | 技能提及職缺數除以同地區、職務、日期及求職條件下的全部職缺數，包含無技能記錄的職缺。 |
 
-## 驗收結果
+## 原快照驗收基準
 
 已在 **Power BI Desktop 開啟 PBIP、重新整理所有資料、執行 DAX 查詢並儲存**。三份 CSV 也獨立驗證過主鍵、技能複合鍵與雙端外鍵，無重複鍵或技能孤兒列。維度由事實來源共用的鍵生成；Desktop 重新整理、關聯載入及交叉篩選均成功。此快照 364 筆均能從來源網址取得官方雇主 ID。
 
@@ -69,4 +69,4 @@ Power Query 的 `DataFolder` 參數指向 `D:\CareerCompass\data\processed\20261
 | 臺北市 × 軟體與應用程式開發 | 25 筆，占臺北市 71 筆的 35.21% |
 | 臺北軟體 × Python 或 SQL | 7 筆，提及率 28.00%（7／25） |
 
-可在 Desktop 的 DAX 查詢檢視重跑已儲存的驗收查詢。
+可在 Desktop 的 DAX 查詢檢視重跑已儲存的驗收查詢。主報表已切換到同快照的技能複核衍生資料，技能字典 126 種、關聯 460 組、辨識刊登 163 筆（44.8%）。技能橋接追加 `source_field`，技能維度追加複核新詞的 `evidence_kind`。完整比較見 [dashboard.md](dashboard.md)。

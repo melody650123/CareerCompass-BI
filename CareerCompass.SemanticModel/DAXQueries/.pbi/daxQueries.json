@@ -1,7 +1,8 @@
 {
   "version": "1.0.0",
   "tabOrder": [
-    "查詢 1"
+    "查詢 1",
+    "查詢 2"
   ],
-  "defaultTab": "查詢 1"
+  "defaultTab": "查詢 2"
 }

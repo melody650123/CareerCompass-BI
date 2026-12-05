@@ -4,9 +4,9 @@
   "position": {
     "x": 0,
     "y": 0,
-    "z": 1000,
-    "height": 1080,
-    "width": 270,
+    "z": 0,
+    "width": 1600,
+    "height": 5,
     "tabOrder": 1000
   },
   "visual": {
@@ -17,12 +17,13 @@
           "properties": {
             "paragraphs": [
               {
+                "horizontalTextAlignment": "left",
                 "textRuns": [
                   {
-                    "value": " ",
+                    "value": "",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
-                      "fontSize": "1pt",
+                      "fontSize": "8pt",
                       "color": "#2D2643"
                     }
                   }
@@ -49,7 +50,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#6354A5'"
                     }
                   }
                 }

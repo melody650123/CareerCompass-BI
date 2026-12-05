@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ca000000000000000015",
   "position": {
-    "x": 1106,
-    "y": 381,
+    "x": 656,
+    "y": 309,
     "z": 21000,
-    "height": 302,
-    "width": 779,
+    "height": 254,
+    "width": 608,
     "tabOrder": 21000
   },
   "visual": {
@@ -46,7 +46,7 @@
                 }
               },
               "queryRef": "fct職缺明細.不重複職缺刊登數",
-              "nativeQueryRef": "職缺數"
+              "nativeQueryRef": "刊登數"
             }
           ]
         }
@@ -66,8 +66,7 @@
             },
             "direction": "Descending"
           }
-        ],
-        "isDefaultSort": true
+        ]
       }
     },
     "objects": {
@@ -79,7 +78,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#A99BD4'"
+                      "Value": "'#6354A5'"
                     }
                   }
                 }
@@ -112,7 +111,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "10D"
                 }
               }
             },
@@ -143,7 +142,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "13D"
+                  "Value": "10D"
                 }
               }
             }
@@ -168,6 +167,13 @@
               "expr": {
                 "Literal": {
                   "Value": "11D"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -235,7 +241,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E4DFF0'"
+                      "Value": "'#E8E3F0'"
                     }
                   }
                 }
@@ -244,7 +250,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "12D"
                 }
               }
             }
@@ -264,7 +270,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'工作地區分布'"
+                  "Value": "'哪些縣市的刊登最多？'"
                 }
               }
             },
@@ -289,7 +295,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "17D"
+                  "Value": "15D"
                 }
               }
             },
@@ -309,7 +315,39 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'按工作地點排序 · 可捲動看其餘地區'"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Microsoft JhengHei'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#655E77'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
                 }
               }
             }
@@ -318,37 +356,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "722801c20a250764478a",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim地區資料"
-              }
-            },
-            "Property": "city"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "00ece66092427e828a65",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fct職缺明細"
-              }
-            },
-            "Property": "不重複職缺刊登數"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca000000000000000005",
   "position": {
-    "x": 23,
-    "y": 177,
+    "x": 36,
+    "y": 845,
     "z": 5000,
-    "height": 48,
-    "width": 221,
+    "width": 150,
+    "height": 37,
     "tabOrder": 5000
   },
   "visual": {
@@ -29,7 +29,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'職缺市場總覽'"
+                  "Value": "'就業市場總覽'"
                 }
               }
             },
@@ -47,7 +47,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "14D"
+                  "Value": "11D"
                 }
               }
             },
@@ -216,7 +216,7 @@
             "tooltip": {
               "expr": {
                 "Literal": {
-                  "Value": "'職缺市場總覽'"
+                  "Value": "'就業市場總覽'"
                 }
               }
             },

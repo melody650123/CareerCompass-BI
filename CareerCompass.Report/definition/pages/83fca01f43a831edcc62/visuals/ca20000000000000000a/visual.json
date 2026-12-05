@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca20000000000000000a",
   "position": {
-    "x": 305,
-    "y": 90,
+    "x": 36,
+    "y": 95,
     "z": 10000,
-    "height": 39,
-    "width": 1550,
+    "width": 600,
+    "height": 30,
     "tabOrder": 10000
   },
   "visual": {
@@ -17,13 +17,14 @@
           "properties": {
             "paragraphs": [
               {
+                "horizontalTextAlignment": "left",
                 "textRuns": [
                   {
-                    "value": "依職務探索熱門技能，查看哪些技能在工作內容中被提及。",
+                    "value": "先看哪些技能最常被提及，再比較不同職務",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
-                      "fontSize": "15pt",
-                      "color": "#655E76"
+                      "fontSize": "11pt",
+                      "color": "#655E77"
                     }
                   }
                 ]

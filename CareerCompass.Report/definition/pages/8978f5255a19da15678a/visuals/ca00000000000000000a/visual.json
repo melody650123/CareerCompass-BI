@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca00000000000000000a",
   "position": {
-    "x": 305,
-    "y": 90,
+    "x": 36,
+    "y": 95,
     "z": 10000,
-    "height": 39,
-    "width": 1550,
+    "width": 600,
+    "height": 30,
     "tabOrder": 10000
   },
   "visual": {
@@ -17,13 +17,14 @@
           "properties": {
             "paragraphs": [
               {
+                "horizontalTextAlignment": "left",
                 "textRuns": [
                   {
-                    "value": "找第一份工作前，看看職務、地點與任職條件。",
+                    "value": "先看哪裡有職缺，再看需要哪些入門條件",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
-                      "fontSize": "15pt",
-                      "color": "#655E76"
+                      "fontSize": "11pt",
+                      "color": "#655E77"
                     }
                   }
                 ]

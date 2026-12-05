@@ -45,7 +45,13 @@ table bridge職缺技能
 		summarizeBy: none
 		sourceColumn: mention_evidence
 
+	column source_field
+		dataType: string
+		lineageTag: 9d401aac-75f3-4887-bc25-3d7d8f607ec9
+		summarizeBy: none
+		sourceColumn: source_field
+
 	partition bridge職缺技能 = m
 		mode: import
-		source = Table.SelectColumns(ReadCsv("vacancy_skills.csv"), {"vacancy_id", "skill_id", "requirement", "matched_alias", "required_evidence", "preferred_evidence", "mention_evidence"})
+		source = Table.SelectColumns(ReadCsv("vacancy_skills.csv"), {"vacancy_id", "skill_id", "requirement", "matched_alias", "required_evidence", "preferred_evidence", "mention_evidence", "source_field"}, MissingField.UseNull)
 

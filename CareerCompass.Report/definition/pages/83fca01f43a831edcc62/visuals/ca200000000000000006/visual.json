@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca200000000000000006",
   "position": {
-    "x": 23,
-    "y": 239,
+    "x": 196,
+    "y": 845,
     "z": 6000,
-    "height": 48,
-    "width": 221,
+    "width": 150,
+    "height": 37,
     "tabOrder": 6000
   },
   "visual": {
@@ -29,7 +29,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'職涯與薪資比較'"
+                  "Value": "'薪資與任職條件'"
                 }
               }
             },
@@ -38,7 +38,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#FFFFFF'"
+                      "Value": "'#6354A5'"
                     }
                   }
                 }
@@ -47,7 +47,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "14D"
+                  "Value": "11D"
                 }
               }
             },
@@ -109,7 +109,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#382E50'"
+                      "Value": "'#EEE9F7'"
                     }
                   }
                 }
@@ -216,7 +216,7 @@
             "tooltip": {
               "expr": {
                 "Literal": {
-                  "Value": "'職涯與薪資比較'"
+                  "Value": "'薪資與任職條件'"
                 }
               }
             },

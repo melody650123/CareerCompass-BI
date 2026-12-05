@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca000000000000000013",
   "position": {
-    "x": 1502,
-    "y": 245,
+    "x": 966,
+    "y": 130,
     "z": 19000,
-    "height": 112,
-    "width": 384,
+    "width": 298,
+    "height": 104,
     "tabOrder": 19000
   },
   "visual": {
@@ -27,7 +27,7 @@
                 }
               },
               "queryRef": "fct職缺明細.無最低經驗要求比例",
-              "nativeQueryRef": "無最低經驗要求比例"
+              "nativeQueryRef": "經驗不拘比例"
             }
           ]
         }
@@ -42,7 +42,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#6354A5'"
+                      "Value": "'#2D2643'"
                     }
                   }
                 }
@@ -51,14 +51,14 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "31D"
+                  "Value": "24D"
                 }
               }
             },
             "fontFamily": {
               "expr": {
                 "Literal": {
-                  "Value": "'Microsoft JhengHei'"
+                  "Value": "'Segoe UI'"
                 }
               }
             },
@@ -133,7 +133,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E4DFF0'"
+                      "Value": "'#E8E3F0'"
                     }
                   }
                 }
@@ -142,7 +142,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "12D"
                 }
               }
             }
@@ -162,7 +162,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'無最低經驗要求'"
+                  "Value": "'經驗不拘比例'"
                 }
               }
             },
@@ -187,7 +187,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "11D"
                 }
               }
             },
