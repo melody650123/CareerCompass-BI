@@ -4,8 +4,8 @@ from collections import Counter
 import json
 import re
 
-from clean_jobs_v2 import BASELINE, read_csv, v1
-from check_quality import FIELDS
+import job_fields
+
 
 SOFTWARE = "軟體與應用程式開發"
 DATA_AI = "資料分析與人工智慧"
@@ -86,8 +86,8 @@ GROUPS = (SOFTWARE, DATA_AI, SYSTEMS, DESIGN, PLATFORM, NETWORK, SUPPORT, PROJEC
 
 
 def classify(job, raw):
-    title = v1.normalized(raw.get("OCCU_DESC"))
-    detail = v1.normalized(raw.get("JOB_DETAIL"))
+    title = job_fields.normalized(raw.get("OCCU_DESC"))
+    detail = job_fields.normalized(raw.get("JOB_DETAIL"))
     code = job["occupation_code"]
     if re.search(r"招募|徵才", title):
         # Remove event banners before title matching while retaining the verbatim source field.
@@ -130,66 +130,3 @@ def dictionary():
                criterion="證據不足或明確證據跨多個大類")
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("snapshot")
-    args = parser.parse_args()
-    if not re.fullmatch(r"\d{8}-\d{6}", args.snapshot) or args.snapshot == BASELINE:
-        parser.error("Specify a second-stage snapshot (YYYYMMDD-HHMMSS)")
-    destination = v1.ROOT / "data/processed" / args.snapshot
-    jobs = read_csv(destination / "vacancies_clean.csv")
-    links = read_csv(destination / "vacancy_skills.csv")
-    skills = read_csv(destination / "skill_dictionary.csv")
-    _, originals = v1.read_snapshot(v1.ROOT / "data/raw" / args.snapshot)
-    by_source = {(entry["file"], index): row for row, entry, index in originals}
-    ids = {row["vacancy_id"] for row in jobs}
-    skill_ids = {row["skill_id"] for row in skills}
-    pairs = {(row["vacancy_id"], row["skill_id"]) for row in links}
-    if (not jobs or len(ids) != len(jobs) or len(skill_ids) != len(skills)
-            or len(pairs) != len(links)
-            or any(job_id not in ids or skill_id not in skill_ids for job_id, skill_id in pairs)):
-        raise ValueError("Invalid vacancy or skill table keys")
-    skill_counts = Counter(row["vacancy_id"] for row in links)
-    raw_fields = FIELDS + sorted({field for row, _, _ in originals for field in row} - set(FIELDS))
-    raw_columns = {f"raw_{field}": field for field in raw_fields}
-    if len({name.casefold() for name in [*jobs[0], *NEW_FIELDS, *raw_columns]}) != (
-        len(jobs[0]) + len(NEW_FIELDS) + len(raw_columns)
-    ):
-        raise ValueError("Output field would overwrite an existing column")
-    results = []
-    metrics = {group: dict(vacancies=0, monthly_salary_samples=0, vacancies_with_recognized_skills=0)
-               for group in GROUPS}
-    for job in jobs:
-        raw = by_source[job["source_file"], int(job["source_row"])]
-        if (v1.cleaned(raw.get("URL_QUERY")) != job["source_job_url"]
-                or v1.cleaned(raw.get("CJOB2_COUNT")) != job["occupation_code"]
-                or skill_counts[job["vacancy_id"]] != int(job["skill_count"])):
-            raise ValueError(f"Source or skill count mismatch: {job['vacancy_id']}")
-        values = classify(job, raw)
-        results.append(dict(job, **dict(zip(NEW_FIELDS, values)),
-                            **{column: raw.get(field, "") for column, field in raw_columns.items()}))
-        group = metrics[values[0]]
-        group["vacancies"] += 1
-        group["monthly_salary_samples"] += job["salary_unit"] == "月薪" and job["salary_comparable"] == "1"
-        group["vacancies_with_recognized_skills"] += skill_counts[job["vacancy_id"]] > 0
-    for group in metrics.values():
-        count = group["vacancies"]
-        group["skill_recognition_coverage"] = (
-            round(group["vacancies_with_recognized_skills"] / count, 6) if count else None)
-    report = dict(
-        snapshot=args.snapshot, vacancies=len(results), unchanged_fields=list(jobs[0]),
-        added_classification_fields=NEW_FIELDS, added_verbatim_source_fields=raw_columns,
-        previous_classification=Counter(row["career"] for row in jobs),
-        classification_status=Counter(row["classification_status"] for row in results),
-        occupation_groups=metrics, skill_ids=len(skill_ids), skill_links=len(pairs),
-        skill_recognition_coverage=round(len(skill_counts) / len(jobs), 6))
-    v1.write_csv(destination / "vacancies_market.csv", list(results[0]), results)
-    v1.write_csv(destination / "occupation_dictionary.csv",
-                 ["rule_source", "occupation_group", "occupation_subgroup", "criterion"], dictionary())
-    (destination / "market_classification_quality.json").write_text(
-        json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps(report, ensure_ascii=False, indent=2))
-
-
-if __name__ == "__main__":
-    main()

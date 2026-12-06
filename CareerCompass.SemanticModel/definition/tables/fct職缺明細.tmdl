@@ -280,12 +280,6 @@ table fct職缺明細
 		summarizeBy: none
 		sourceColumn: title
 
-	column raw_OCCU_DESC
-		dataType: string
-		lineageTag: ed06cdc8-6495-44b5-885c-399f279da14a
-		summarizeBy: none
-		sourceColumn: raw_OCCU_DESC
-
 	column job_detail
 		dataType: string
 		lineageTag: 8cd19d8c-291e-422a-93e9-be66f2edda5b
@@ -399,5 +393,5 @@ table fct職缺明細
 
 	partition fct職缺明細 = m
 		mode: import
-		source = Table.SelectColumns(JobStage, {"vacancy_id", "company_key", "occupation_key", "geography_key", "qualification_key", "title", "raw_OCCU_DESC", "job_detail", "source_job_url", "source_file", "source_row", "openings", "updated_date", "deadline_date", "deadline_status", "salary_unit", "salary_type", "salary_min", "salary_max", "salary_midpoint_estimate", "salary_comparable", "salary_terms", "pay_method"})
+		source = Table.SelectColumns(JobStage, {"vacancy_id", "company_key", "occupation_key", "geography_key", "qualification_key", "title", "job_detail", "source_job_url", "source_file", "source_row", "openings", "updated_date", "deadline_date", "deadline_status", "salary_unit", "salary_type", "salary_min", "salary_max", "salary_midpoint_estimate", "salary_comparable", "salary_terms", "pay_method"})
 

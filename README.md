@@ -6,10 +6,10 @@ Career Compass 是一份 Power BI 求職市場分析報表，供資訊相關求�
 
 | 觀察 | 數據 |
 | --- | --- |
-| 軟體與應用程式開發刊登最多 | 123／364 筆，占 33.8%。臺北市有 25 筆，為該職務大類最多的縣市。 |
+| 軟體與應用程式開發刊登最多 | 122／364 筆，占 33.5%。臺北市有 25 筆，為該職務大類最多的縣市。 |
 | 臺北市的刊登數居首 | 71 筆，占全部刊登 19.5%；次為新竹市 47 筆。 |
 | 完整月薪區間涵蓋不到一半刊登 | 210 筆揭露至少一個月薪端點，158 筆可比較，占全部刊登 43.4%；可比較樣本的區間中點中位數為 NT$40,000。 |
-| SQL 是全選範圍提及最多的技能 | 35 筆提及 SQL（9.6%）；163 筆至少辨識到一項技能（44.8%），皆以 364 筆為分母。 |
+| SQL 是全選範圍提及最多的技能 | 35 筆提及 SQL（9.6%）；164 筆至少辨識到一項技能（45.1%），皆以 364 筆為分母。 |
 | 資安與網路管理有自己的技能排行 | 77 筆刊登中，ISO 27001 有 8 筆（10.4%），Windows Server 有 7 筆（9.1%）。 |
 
 ## 三頁 Power BI Desktop 畫面
@@ -30,12 +30,7 @@ Career Compass 是一份 Power BI 求職市場分析報表，供資訊相關求�
 
 台灣就業通公開職缺 API 於臺灣時間 2026-12-04 23:54:34 至 23:58:46，以 22 個縣市代碼和 5 組職類條件查詢 110 批，保留 501 列原始 XML 回應。依資訊職務相關性保留 364 筆唯一刊登，合計 240 家企業和 807 個招募名額。[資料來源與查詢範圍](docs/DataSource.md)
 
-| Python ETL 階段 | 產出 |
-| --- | --- |
-| [collect_v2.py](scripts/collect_v2.py) | 擷取官方 XML、查詢日誌與職類對照。 |
-| [clean_jobs_v2.py](scripts/clean_jobs_v2.py) | 清理識別碼與欄位，保留原始薪資，標記可比較區間並產出技能關聯。 |
-| [classify_market.py](scripts/classify_market.py) | 依職稱、職責及官方職類建立職務大類與細分類，保留分類證據。 |
-| [review_skills.py](scripts/review_skills.py) | 依刊登原文複核技能證據與標記，產出報表使用的衍生快照。 |
+在專案根目錄使用 Python 3.10 以上執行 `python -B scripts/run_pipeline.py`，預設讀取正式 XML、套用分類及技能複核規則，驗證後重新匯出分析 CSV。
 
 Power Query 讀取三份 UTF-8 CSV。星形模型以唯一職缺刊登為事實表，連接日期、地區、雇主、職務與任職條件維度。技能維度與刊登透過橋接表連接，以單向關聯及 DAX 計算覆蓋率、提及率、薪資和摘要。[資料清理](docs/DataCleaning.md) · [星形模型](docs/StarSchema.md)
 
@@ -46,7 +41,7 @@ Power Query 讀取三份 UTF-8 CSV。星形模型以唯一職缺刊登為事實�
 3. 確認目錄內有 `vacancies_market.csv`、`skill_dictionary.csv`、`vacancy_skills.csv`。按「關閉並套用」後重新整理。重新整理只讀既有快照，不需重新呼叫 API。
 4. 在右側選工作地區、職務分類或任職條件，三頁切片器同步。Desktop 編輯模式可用 Ctrl＋點擊觸發畫布導覽與清除篩選。[報表操作指南](docs/dashboard.md) · [V1.0 驗收](docs/acceptance.md)
 
-[CareerCompass-Desktop.pbix](CareerCompass-Desktop.pbix) 與 [CareerCompass.pbix](CareerCompass.pbix) 為歷史備份。V1.0 的報表與模型定義由 PBIP 載入。
+[下載四表分析 Excel](CareerCompass_AnalysisData.xlsx) · [下載期末單檔 PBIX](CareerCompass-V1.0.pbix) · [繁體中文資料字典](docs/DataDictionary.md)
 
 ## 資料限制與後續規劃
 

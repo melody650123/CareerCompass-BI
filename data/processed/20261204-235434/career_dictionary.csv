@@ -1,8 +1,0 @@
-﻿career,title_aliases,title_pattern
-前端工程師,前端網頁開發｜網頁切版｜Frontend Developer｜Front-end Engineer,前端|網頁切版|front[ -]?end
-後端工程師,後端開發｜伺服器端開發｜Backend Developer｜Server-side Engineer,後端|伺服器端開發|back[ -]?end|server[ -]side (?:developer|engineer)
-UI/UX 設計師,使用者介面設計師｜互動設計師｜UX Designer｜UI Designer｜UX Researcher,(?:\b(?:ui|ux)(?:\s*[/&]\s*(?:ui|ux))?|uiux)\s*(?:設計|designer|researcher)|(?:使用者介面|使用者體驗|互動)設計師
-資料分析師,數據分析師｜商業智慧分析師｜Data Analyst｜BI Analyst｜Analytics Analyst,(?:資料|數據|商業智慧)分析(?:師|工程師)|\b(?:data|bi|analytics) analyst\b
-AI 工程師,人工智慧工程師｜機器學習工程師｜AI 系統設計師｜ML Engineer｜Prompt Engineer｜LLM Data Engineer,(?:人工智慧|機器學習|深度學習|生成式\s*ai|ai\s*(?:系統|提示)?|大型語言模型資料)(?:工程師|設計師)|\b(?:ai|ml|machine learning|deep learning|prompt|mlops) engineer\b|\bllm data engineer\b
-系統分析師,系統分析工程師｜資訊系統分析師｜System Analyst｜Systems Analyst,系統分析(?:師|工程師)|\bsystems? analyst\b
-行動 App 工程師,行動應用開發｜Android Developer｜iOS Engineer｜Flutter Developer｜Mobile Developer,(?:行動\s*(?:app|應用(?:程式)?)|app|android|ios|flutter|react native|mobile(?: app)?)\s*(?:開發|工程師|developer|engineer)

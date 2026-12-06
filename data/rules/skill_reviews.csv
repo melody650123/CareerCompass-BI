@@ -1,0 +1,63 @@
+﻿vacancy_id,skill_id,requirement,matched_alias,required_evidence,preferred_evidence,mention_evidence,source_field,source_file,source_row
+twjobs-933695-14325607,windows_server,未標示,Windows Server,,,.Windows Server建置與管理,job_detail,01_08.xml,3
+twjobs-86369-14815963,iso_27001,未標示,ISO27001,,,4、資安設備規劃與維運(ISO27001),job_detail,01_08.xml,13
+twjobs-933695-14314397,windows_server,未標示,Windows Server,,,.Windows Server建置與管理,job_detail,01_08.xml,27
+twjobs-1730-14825569,fortigate,未標示,FortiGate,,,2.防火牆(Firewall)設定與 ACL 管理(如:FortiGate、Palo Alto),job_detail,01_08.xml,36
+twjobs-244789-14785759,tcp_ip,未標示,TCP/IP,,,DHCP、DNS、Ethernet、Firewall、Hubs/ Routers、LAN、TCP/IP、VLAN、VPN、WAN、MS SQL、Visual C#、Visual Studio、C#、ASP.NET,job_detail,01_08.xml,45
+twjobs-516228-14798581,vmware,未標示,VMWare,,,3.NAS、VMWare、Firewall管理,job_detail,01_08.xml,53
+twjobs-516228-14798581,windows_server,未標示,Windows Server,,,4.Windows Server建置及管理,job_detail,01_08.xml,53
+twjobs-244789-14781961,windows_server,未標示,Windows Server,,,"3.須能學習熟悉Windows Server,IIS,MS-SQL或Oracle",job_detail,01_08.xml,59
+twjobs-2374573-14773703,iso_27001,未標示,ISO27001,,,1. 本社ISO27001-資訊安全各項工作推動,job_detail,01_08.xml,61
+twjobs-971137-14796341,tcp_ip,未標示,TCP/IP,,,"通訊整合: 串接與整合無人機通訊協定(如 MAVLink 或其他客製化協定),處理 TCP/IP, UDP, Bluetooth 等通訊方式",job_detail,31_08.xml,3
+twjobs-2680487-14819737,windows_server,未標示,Windows Server,,,2.公司平台Web程式及Mail Server、Windows Server 2012 R2、SQL Server維護,job_detail,31_08.xml,4
+twjobs-879514-14805115,iso_27001,未標示,ISO27001,,,1.ISO27001 (ISMS) 制度之推行、維護與管理,job_detail,31_08.xml,5
+twjobs-993018-14752285,tcp_ip,未標示,TCP/IP,,,1. 具備乙太網路TCP/IP技術,job_detail,31_08.xml,7
+twjobs-154209-14853507,vmware,未標示,VMware,,,*管理VMware 虛擬化環境與Dell Server 基礎架構,job_detail,31_08.xml,12
+twjobs-2465065-12911123,fortigate,未標示,FortiGate,,,2.防火牆(FortiGate)及VPN維運,job_detail,31_08.xml,16
+twjobs-154209-14822203,vmware,未標示,VMware,,,3.具VMware 虛擬化環境管理經驗,job_detail,31_08.xml,17
+twjobs-154209-14822203,windows_server,未標示,Windows Server,,,4.熟悉Windows Server、AD與企業網路環境,job_detail,31_08.xml,17
+twjobs-154209-14822203,active_directory,未標示,AD,,,4.熟悉Windows Server、AD與企業網路環境,job_detail,31_08.xml,17
+twjobs-2456585-14859059,vmware,未標示,VMware,,,三、擅長工具:CC Mail、Forti-Firewall、SAN/NAS、VMware,job_detail,31_08.xml,24
+twjobs-610587-14596809,windows_server,未標示,Windows Server,,,"伺服器以 Windows Server or Liunx 為主,提供建置、規劃、備份、維護工作",job_detail,33_08.xml,19
+twjobs-610587-14596809,linux,未標示,Liunx,,,"伺服器以 Windows Server or Liunx 為主,提供建置、規劃、備份、維護工作",job_detail,33_08.xml,19
+twjobs-150084-14528977,iso_27001,未標示,ISO27001,,,1. ISO27001 制度推動與相關作業執行,job_detail,12_08.xml,5
+twjobs-24688-14823389,iso_27001,未標示,ISO 27001,,,6.協助辦理ISO 27001資訊安全相關事務,job_detail,12_08.xml,40
+twjobs-1163827-14246841,tcp_ip,未標示,TCP/IP,,,a. 熟悉TCP/IP網路通訊協定,job_detail,34_08.xml,13
+twjobs-635289-14788459,vmware,未標示,Vmware,,,4.支援 Vmware虛擬化環境維護,job_detail,35_08.xml,2
+twjobs-1984-14782981,windows_server,未標示,Windows Server,,,1.Windows Server、NAS 備份管理與異地還原測試(確保 RTO/RPO 安全),job_detail,35_08.xml,10
+twjobs-118461-14846049,fortigate,未標示,FortiGate,,,8. FortiGate 設定維護,job_detail,38_08.xml,3
+twjobs-118461-14846049,windows_server,未標示,Windows Server,,,"10. Windows Server(AD, DC)設定維護",job_detail,38_08.xml,3
+twjobs-118461-14846049,active_directory,未標示,AD,,,"10. Windows Server(AD, DC)設定維護",job_detail,38_08.xml,3
+twjobs-118461-14841675,fortigate,未標示,FortiGate,,,"MES架構、COBOL資料庫、C語言、資料庫介接、資料庫概念(Oracle、SQLServer)、SQL語法、 FortiGate 設定維護、Cisco Switch 設定維護、Windows Server(AD, DC)設定維護、機房維護",job_detail,38_08.xml,4
+twjobs-118461-14841675,windows_server,未標示,Windows Server,,,"MES架構、COBOL資料庫、C語言、資料庫介接、資料庫概念(Oracle、SQLServer)、SQL語法、 FortiGate 設定維護、Cisco Switch 設定維護、Windows Server(AD, DC)設定維護、機房維護",job_detail,38_08.xml,4
+twjobs-118461-14841675,active_directory,未標示,AD,,,"MES架構、COBOL資料庫、C語言、資料庫介接、資料庫概念(Oracle、SQLServer)、SQL語法、 FortiGate 設定維護、Cisco Switch 設定維護、Windows Server(AD, DC)設定維護、機房維護",job_detail,38_08.xml,4
+twjobs-506203-14859261,vmware,未標示,Vmware,,,4.熟悉作業系統運維管理(Vmware / Hyper-v / Windows server / Linux),job_detail,37_08.xml,5
+twjobs-506203-14859261,windows_server,未標示,Windows server,,,4.熟悉作業系統運維管理(Vmware / Hyper-v / Windows server / Linux),job_detail,37_08.xml,5
+twjobs-506203-14859261,iso_27001,加分,ISO 27001,,6.加分條件:具備ISO 27001或ISO 27701或iPAS資訊安全工程師等專業證照,,job_detail,37_08.xml,5
+twjobs-2357513-14850405,fortigate,未標示,FortiGate,,,"網路與機房規劃:佈署與維護網路設備(Router, Switch, FortiGate, AP)與機房系統,確保園區連通性",job_detail,37_08.xml,8
+twjobs-2357513-14850405,iso_27001,未標示,ISO 27001,,,"管理防火牆規則、處理資安事件,並推動 ISO 27001 標準導入",job_detail,37_08.xml,8
+twjobs-132911-14799259,iso_27001,加分,ISO27001,,2.具TISAX/ISO27001相關管理知識者佳,,job_detail,39_08.xml,6
+twjobs-73250-14843731,iso_27001,加分,ISO 27001,,3. 具相關技術認證或熟悉 ISO 27001 資安作業者佳,,job_detail,39_08.xml,12
+twjobs-132911-14799615,iso_27001,加分,ISO27001,,3.具TISAX/ISO27001管理相關知識者佳,,job_detail,39_08.xml,13
+twjobs-178635-14735687,windows_server,未標示,Windows Server,,,1.擅長C#、ASP.NET、Oracle、MS SQL、Windows Server 2012,job_detail,15_08.xml,7
+twjobs-2472907-14858589,vmware,未標示,Vmware,,,2.相關設備規劃既網路管理機制規劃 (Fortinet、AD Server、Synology NAS、Vmware 、HyperV),job_detail,15_08.xml,14
+twjobs-2472907-14858589,active_directory,未標示,AD Server,,,2.相關設備規劃既網路管理機制規劃 (Fortinet、AD Server、Synology NAS、Vmware 、HyperV),job_detail,15_08.xml,14
+twjobs-178635-14736095,tcp_ip,未標示,TCP/IP,,,1.擅長VLAN、DNS、TCP/IP、Vmware、VPN、Firewall,job_detail,15_08.xml,22
+twjobs-178635-14736095,vmware,未標示,Vmware,,,1.擅長VLAN、DNS、TCP/IP、Vmware、VPN、Firewall,job_detail,15_08.xml,22
+twjobs-178635-14736095,windows_server,未標示,Windows Server,,,"2.熟悉 Windows Server、Active Directory、網路設備及資訊設備維護,具虛擬化平台、備份系統或資訊安全管理經驗者尤佳",job_detail,15_08.xml,22
+twjobs-178635-14736095,active_directory,未標示,Active Directory,,,"2.熟悉 Windows Server、Active Directory、網路設備及資訊設備維護,具虛擬化平台、備份系統或資訊安全管理經驗者尤佳",job_detail,15_08.xml,22
+twjobs-901261-14806781,tcp_ip,未標示,TCP/IP,,,9.  依機台需求進行通信程式(TCP/IP、MODBUS、CC-Link)開發,job_detail,15_08.xml,23
+twjobs-89474-14722809,iso_27001,未標示,ISO27001,,,3. 具備ISO27001實務經驗,job_detail,15_08.xml,28
+twjobs-1200013-14797133,active_directory,未標示,AD Server,,,"1. 內部系統架構規劃與管理維護,維護電腦系統效能,保持系統正常運作 (含VPN、NAS、AD Server、門禁保全監視系統) 並進行除錯、機房",job_detail,32_08.xml,1
+twjobs-108837-14792139,tcp_ip,未標示,TCP/IP,,,4.具基本網路概念(TCP/IP、VLAN),job_detail,32_08.xml,6
+twjobs-814810-14779589,windows_server,未標示,Windows伺服器,,,"<網路管理工程師>,1.Windows伺服器管理",job_detail,32_08.xml,11
+twjobs-814810-14779589,active_directory,未標示,微軟AD網域,,,4.熟微軟AD網域、FileServer伺服器管理,job_detail,32_08.xml,11
+twjobs-814810-14779589,fortigate,加分,FortiGate,,5.熟FortiGate網路防火牆管理佳,,job_detail,32_08.xml,11
+twjobs-814810-14779589,iso_27001,未標示,ISO27001,,,8.ISO27001相關文件表單填寫,job_detail,32_08.xml,11
+twjobs-81034-14782603,iso_27001_auditor,未標示,ISO 27001 LA,,,"3.資格要求:需持有數位發展部認可之資通安全專業證照(如:CISSP, CISM, CISA, ISO 27001 LA 等)或資通安全職能訓練證書至少 1 張以上",job_detail,45_08.xml,2
+twjobs-81034-14782611,iso_27001_auditor,加分,ISO 27001 內部稽核員,,"2.核心資格要求:具有數位發展部認可之資通安全專業證照(如:CEH, CompTIA Security+, CompTIA Cyber Security Analyst (CySA+), ISO 27001 內部稽核員等)或資通安全職能訓練證書至少 1 張以上者佳",,job_detail,45_08.xml,3
+twjobs-1076927-14854925,vulnerability_scanning,未標示,弱點掃描,,,3.技術防護創新與弱點管理: 執行弱點掃描與滲透測試,job_detail,01_08.xml,7
+twjobs-36408-14842971,csharp,未標示,C#,,,C# .NET 程式設計師(財富管理事業群)【謝絕非面試業務/無求職意願者勿洽】,title,01_08.xml,54
+twjobs-36408-14842971,dotnet,未標示,.NET,,,C# .NET 程式設計師(財富管理事業群)【謝絕非面試業務/無求職意願者勿洽】,title,01_08.xml,54
+twjobs-2465065-12911123,proxmox_ve,未標示,Proxmox VE,,,Proxmox VE (PVE) 伺服器虛擬機管理,job_detail,31_08.xml,16
+twjobs-1194290-14854969,cctv,加分,CCTV,,擁有CCTV、網路佈線或相關系統施工經驗,,job_detail,01_08.xml,37
