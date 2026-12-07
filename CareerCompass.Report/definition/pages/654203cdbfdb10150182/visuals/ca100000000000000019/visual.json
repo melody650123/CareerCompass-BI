@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "ca100000000000000019",
   "position": {
-    "x": 36,
-    "y": 536,
+    "x": 832,
+    "y": 526,
     "z": 25000,
-    "height": 276,
-    "width": 760,
+    "height": 286,
+    "width": 432,
     "tabOrder": 25000
   },
   "visual": {
@@ -50,36 +50,6 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim求職條件"
-                    }
-                  },
-                  "Property": "education"
-                }
-              },
-              "queryRef": "dim求職條件.education",
-              "nativeQueryRef": "最低學歷",
-              "displayName": "最低學歷"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "dim求職條件"
-                    }
-                  },
-                  "Property": "experience"
-                }
-              },
-              "queryRef": "dim求職條件.experience",
-              "nativeQueryRef": "最低經驗",
-              "displayName": "最低經驗"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
                       "Entity": "fct職缺明細"
                     }
                   },
@@ -98,21 +68,6 @@
                       "Entity": "fct職缺明細"
                     }
                   },
-                  "Property": "updated_date"
-                }
-              },
-              "queryRef": "fct職缺明細.updated_date",
-              "nativeQueryRef": "更新日",
-              "displayName": "更新日"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fct職缺明細"
-                    }
-                  },
                   "Property": "source_job_url"
                 }
               },
@@ -122,36 +77,6 @@
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "fct職缺明細"
-                  }
-                },
-                "Property": "updated_date"
-              }
-            },
-            "direction": "Descending"
-          },
-          {
-            "field": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "fct職缺明細"
-                  }
-                },
-                "Property": "source_job_url"
-              }
-            },
-            "direction": "Ascending"
-          }
-        ]
       }
     },
     "objects": {
@@ -170,7 +95,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -181,7 +106,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#EEE9F7'"
+                      "Value": "'#ECE4F9'"
                     }
                   }
                 }
@@ -190,14 +115,14 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "11D"
                 }
               }
             },
             "autoSizeColumnWidth": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -226,7 +151,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -235,7 +160,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "11D"
                 }
               }
             },
@@ -255,7 +180,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#F5F4FA'"
+                      "Value": "'#F5F2FB'"
                     }
                   }
                 }
@@ -264,7 +189,7 @@
             "wordWrap": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -310,7 +235,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "196D"
+                  "Value": "166D"
                 }
               }
             }
@@ -324,7 +249,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "63D"
+                  "Value": "61D"
                 }
               }
             }
@@ -338,35 +263,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "60D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "dim求職條件.education"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "87D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "dim求職條件.experience"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "123D"
+                  "Value": "108D"
                 }
               }
             }
@@ -380,21 +277,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "102D"
-                }
-              }
-            }
-          },
-          "selector": {
-            "metadata": "fct職缺明細.updated_date"
-          }
-        },
-        {
-          "properties": {
-            "value": {
-              "expr": {
-                "Literal": {
-                  "Value": "76D"
+                  "Value": "58D"
                 }
               }
             }
@@ -452,7 +335,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E8E3F0'"
+                      "Value": "'#DFD5EE'"
                     }
                   }
                 }
@@ -490,7 +373,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -533,7 +416,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'按更新日排序 · 點選原文連結查看刊登與任職條件'"
+                  "Value": "'點選職務、經驗或學歷長條以縮小範圍'"
                 }
               }
             },
@@ -549,7 +432,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#655E77'"
+                      "Value": "'#534764'"
                     }
                   }
                 }

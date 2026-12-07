@@ -133,12 +133,11 @@ table fct職缺明細
 			        NOT ISBLANK('dim地區資料'[city]) && [@Jobs] > 0
 			    )
 			VAR LeadingCity = TOPN(1, CityCounts, [@Jobs], DESC)
+			VAR CityNames = CONCATENATEX(LeadingCity, 'dim地區資料'[city], "、", 'dim地區資料'[city], ASC)
+			VAR CityJobs = MAXX(LeadingCity, [@Jobs])
 			VAR CitySummary =
-			    IF(
-			        COUNTROWS(LeadingCity) = 1,
-			        "｜刊登最多的縣市為 " & MAXX(LeadingCity, 'dim地區資料'[city])
-			            & "（" & FORMAT(MAXX(LeadingCity, [@Jobs]), "#,0") & " 筆）"
-			    )
+			    IF(CityJobs > 0, "｜縣市最多為 " & CityNames & IF(COUNTROWS(LeadingCity) > 1, "（並列）各 ", " ")
+			        & FORMAT(CityJobs, "#,0") & " 筆")
 			VAR GroupCounts = ADDCOLUMNS(Groups, "@Jobs", CALCULATE([不重複職缺刊登數]))
 			VAR Leaders = TOPN(1, GroupCounts, [@Jobs], DESC)
 			VAR LeaderNames = CONCATENATEX(Leaders, 'dim職務分類'[occupation_group], "、", 'dim職務分類'[occupation_group], ASC)
@@ -151,7 +150,7 @@ table fct職缺明細
 			        NOT ISBLANK(GroupName), GroupName & "有 " & FORMAT(Jobs, "#,0") & " 筆刊登" & CitySummary,
 			        LeaderNames & IF(Tie, "並列最多，各 ", "刊登最多，共 ")
 			            & FORMAT(LeaderJobs, "#,0") & " 筆（占目前範圍 "
-			            & FORMAT(DIVIDE(LeaderJobs, Jobs), "0.0%") & IF(Tie, "／類）", "）")
+			            & FORMAT(DIVIDE(LeaderJobs, Jobs), "0.0%") & IF(Tie, "／類）", "）") & CitySummary
 			    )
 		lineageTag: e6e6357c-2fe6-405d-8360-481d6bf7601d
 
@@ -238,6 +237,24 @@ table fct職缺明細
 			        "下限中位數 NT$" & FORMAT([月薪下限中位數], "#,0", "en-US")
 			            & "｜上限中位數 NT$" & FORMAT([月薪上限中位數], "#,0", "en-US")
 			    )
+
+	measure 未揭露月薪刊登數 = VAR Jobs = [不重複職缺刊登數] RETURN IF(Jobs > 0, Jobs - COALESCE([月薪揭露刊登數], 0))
+		formatString: #,0
+
+	measure 動態矩陣技能提及筆數 =
+			VAR SelectedRoleRank = CALCULATE([技能刊登排名], ALLSELECTED('dim職務分類'[occupation_group]))
+			RETURN IF(SelectedRoleRank > 0 && SelectedRoleRank <= 6 && [不重複職缺刊登數] > 0,
+			    COALESCE([技能提及職缺數], 0))
+		formatString: #,0
+
+	measure 月薪樣本不足分組 =
+			VAR Roles = FILTER(ADDCOLUMNS(VALUES('dim職務分類'[occupation_group]), "@N", [月薪有效樣本 n]), NOT ISBLANK([@N]) && [@N] < 7)
+			VAR Experience = FILTER(ADDCOLUMNS(VALUES('dim求職條件'[經驗區間]), "@N", [月薪有效樣本 n]), NOT ISBLANK([@N]) && [@N] < 7)
+			VAR RoleCount = COALESCE(COUNTROWS(Roles), 0)
+			VAR ExperienceCount = COALESCE(COUNTROWS(Experience), 0)
+			RETURN SWITCH(TRUE(), NOT ([不重複職缺刊登數] > 0), "無符合職缺",
+			    RoleCount + ExperienceCount = 0, "各有刊登的分組均達 7 筆有效樣本",
+			    "有效樣本少於 7 筆：" & RoleCount & " 個職務組、" & ExperienceCount & " 個經驗組")
 
 	column vacancy_id
 		dataType: string

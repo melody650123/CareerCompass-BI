@@ -24,7 +24,7 @@
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
                       "fontSize": "8pt",
-                      "color": "#2D2643"
+                      "color": "#231B35"
                     }
                   }
                 ]
@@ -81,7 +81,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E8E3F0'"
+                      "Value": "'#DFD5EE'"
                     }
                   }
                 }

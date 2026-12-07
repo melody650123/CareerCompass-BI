@@ -3,9 +3,9 @@
   "name": "ca000000000000000016",
   "position": {
     "x": 36,
-    "y": 607,
+    "y": 590,
     "z": 22000,
-    "height": 205,
+    "height": 222,
     "width": 1228,
     "tabOrder": 22000
   },
@@ -20,16 +20,16 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim求職條件"
+                      "Entity": "dim地區資料"
                     }
                   },
-                  "Property": "經驗區間"
+                  "Property": "city"
                 }
               },
-              "queryRef": "dim求職條件.經驗區間",
-              "nativeQueryRef": "最低經驗",
+              "queryRef": "dim地區資料.city",
+              "nativeQueryRef": "縣市",
               "active": true,
-              "displayName": "最低經驗"
+              "displayName": "縣市"
             }
           ]
         },
@@ -40,16 +40,16 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "dim求職條件"
+                      "Entity": "dim職務分類"
                     }
                   },
-                  "Property": "education"
+                  "Property": "occupation_group"
                 }
               },
-              "queryRef": "dim求職條件.education",
-              "nativeQueryRef": "最低學歷",
+              "queryRef": "dim職務分類.occupation_group",
+              "nativeQueryRef": "職務大類",
               "active": true,
-              "displayName": "最低學歷"
+              "displayName": "職務大類"
             }
           ]
         },
@@ -63,12 +63,12 @@
                       "Entity": "fct職缺明細"
                     }
                   },
-                  "Property": "學歷經驗交叉刊登數"
+                  "Property": "不重複職缺刊登數"
                 }
               },
-              "queryRef": "fct職缺明細.學歷經驗交叉刊登數",
-              "nativeQueryRef": "刊登數",
-              "displayName": "刊登數"
+              "queryRef": "fct職缺明細.不重複職缺刊登數",
+              "nativeQueryRef": "刊登筆數",
+              "displayName": "刊登筆數"
             }
           ]
         }
@@ -90,7 +90,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -99,7 +99,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "11D"
                 }
               }
             }
@@ -121,7 +121,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -132,7 +132,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#EEE9F7'"
+                      "Value": "'#ECE4F9'"
                     }
                   }
                 }
@@ -141,7 +141,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "11D"
                 }
               }
             },
@@ -177,7 +177,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -186,7 +186,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "11D"
                 }
               }
             }
@@ -206,7 +206,7 @@
                               "Entity": "fct職缺明細"
                             }
                           },
-                          "Property": "學歷經驗交叉刊登數"
+                          "Property": "不重複職缺刊登數"
                         }
                       },
                       "FillRule": {
@@ -214,7 +214,7 @@
                           "min": {
                             "color": {
                               "Literal": {
-                                "Value": "'#F5F4FA'"
+                                "Value": "'#F5F2FB'"
                               }
                             },
                             "value": {
@@ -231,7 +231,7 @@
                             },
                             "value": {
                               "Literal": {
-                                "Value": "99D"
+                                "Value": "25D"
                               }
                             }
                           }
@@ -251,7 +251,7 @@
                 }
               }
             ],
-            "metadata": "fct職缺明細.學歷經驗交叉刊登數"
+            "metadata": "fct職缺明細.不重複職缺刊登數"
           }
         }
       ],
@@ -336,7 +336,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E8E3F0'"
+                      "Value": "'#DFD5EE'"
                     }
                   }
                 }
@@ -365,7 +365,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'學歷與最低經驗要求'"
+                  "Value": "'職務 × 縣市'"
                 }
               }
             },
@@ -374,7 +374,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -417,7 +417,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'格內為刊登數；0 或空格表示該組合沒有刊登'"
+                  "Value": "'格內為唯一刊登筆數，空格表示無刊登｜左右捲動查看其他縣市'"
                 }
               }
             },
@@ -433,7 +433,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#655E77'"
+                      "Value": "'#534764'"
                     }
                   }
                 }
@@ -442,7 +442,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "11D"
                 }
               }
             }

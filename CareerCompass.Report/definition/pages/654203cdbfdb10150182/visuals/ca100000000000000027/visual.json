@@ -23,12 +23,12 @@
                       "Entity": "fct職缺明細"
                     }
                   },
-                  "Property": "月薪範圍摘要"
+                  "Property": "月薪樣本不足分組"
                 }
               },
-              "queryRef": "fct職缺明細.月薪範圍摘要",
-              "nativeQueryRef": "月薪範圍摘要",
-              "displayName": "月薪範圍摘要"
+              "queryRef": "fct職缺明細.月薪樣本不足分組",
+              "nativeQueryRef": "月薪樣本不足分組",
+              "displayName": "月薪樣本不足分組"
             }
           ]
         }
@@ -43,7 +43,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#6354A5'"
+                      "Value": "'#5E4097'"
                     }
                   }
                 }
@@ -52,7 +52,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "15D"
                 }
               }
             },
@@ -103,7 +103,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#EEE9F7'"
+                      "Value": "'#ECE4F9'"
                     }
                   }
                 }
@@ -134,7 +134,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E8E3F0'"
+                      "Value": "'#DFD5EE'"
                     }
                   }
                 }
@@ -172,7 +172,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }

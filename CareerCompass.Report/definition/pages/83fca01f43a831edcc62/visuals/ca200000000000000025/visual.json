@@ -20,11 +20,11 @@
                 "horizontalTextAlignment": "right",
                 "textRuns": [
                   {
-                    "value": "技能覆蓋率含未辨識的刊登｜辨識依當次刊登文字與字典",
+                    "value": "提及依刊登文字與字典辨識｜覆蓋率包含未辨識技能的刊登",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
                       "fontSize": "10pt",
-                      "color": "#655E77"
+                      "color": "#534764"
                     }
                   }
                 ]

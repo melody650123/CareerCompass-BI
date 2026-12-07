@@ -112,7 +112,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#6354A5'"
+                      "Value": "'#5E4097'"
                     }
                   }
                 }
@@ -136,7 +136,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -167,7 +167,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -275,7 +275,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E8E3F0'"
+                      "Value": "'#DFD5EE'"
                     }
                   }
                 }
@@ -304,7 +304,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'目前選取範圍最常提及的技能'"
+                  "Value": "'技能提及 Top 10'"
                 }
               }
             },
@@ -313,7 +313,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -356,7 +356,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'前 10 名 · 畫面顯示提及筆數，指向長條查看提及率與分母'"
+                  "Value": "'長條為唯一刊登筆數｜點選看提及率，Ctrl 可多選'"
                 }
               }
             },
@@ -372,7 +372,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#655E77'"
+                      "Value": "'#534764'"
                     }
                   }
                 }
@@ -381,7 +381,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "11D"
                 }
               }
             }

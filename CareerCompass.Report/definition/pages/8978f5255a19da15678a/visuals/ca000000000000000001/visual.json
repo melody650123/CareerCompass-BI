@@ -6,7 +6,7 @@
     "y": 0,
     "z": 0,
     "width": 1600,
-    "height": 5,
+    "height": 6,
     "tabOrder": 1000
   },
   "visual": {
@@ -24,7 +24,7 @@
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
                       "fontSize": "8pt",
-                      "color": "#2D2643"
+                      "color": "#231B35"
                     }
                   }
                 ]
@@ -50,7 +50,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#6354A5'"
+                      "Value": "'#5E4097'"
                     }
                   }
                 }

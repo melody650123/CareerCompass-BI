@@ -20,11 +20,11 @@
                 "horizontalTextAlignment": "right",
                 "textRuns": [
                   {
-                    "value": "資料更新日期",
+                    "value": "資料快照",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
                       "fontSize": "10pt",
-                      "color": "#655E77"
+                      "color": "#534764"
                     }
                   }
                 ]

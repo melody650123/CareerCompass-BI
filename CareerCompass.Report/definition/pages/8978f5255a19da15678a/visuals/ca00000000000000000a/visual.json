@@ -20,11 +20,11 @@
                 "horizontalTextAlignment": "left",
                 "textRuns": [
                   {
-                    "value": "先看哪裡有職缺，再看需要哪些入門條件",
+                    "value": "比較目前篩選範圍的職務與地區需求",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
                       "fontSize": "11pt",
-                      "color": "#655E77"
+                      "color": "#534764"
                     }
                   }
                 ]

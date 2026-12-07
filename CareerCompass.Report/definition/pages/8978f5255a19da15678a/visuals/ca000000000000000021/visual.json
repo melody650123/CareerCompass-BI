@@ -20,11 +20,11 @@
                 "horizontalTextAlignment": "left",
                 "textRuns": [
                   {
-                    "value": "先選地區或職務，再縮小條件",
+                    "value": "可依地區、職務與任職條件縮小範圍",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
                       "fontSize": "10pt",
-                      "color": "#655E77"
+                      "color": "#534764"
                     }
                   }
                 ]

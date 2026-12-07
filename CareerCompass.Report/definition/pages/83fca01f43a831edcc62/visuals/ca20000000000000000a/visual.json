@@ -20,11 +20,11 @@
                 "horizontalTextAlignment": "left",
                 "textRuns": [
                   {
-                    "value": "先看哪些技能最常被提及，再比較不同職務",
+                    "value": "探索刊登文字中辨識到的技能",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
                       "fontSize": "11pt",
-                      "color": "#655E77"
+                      "color": "#534764"
                     }
                   }
                 ]

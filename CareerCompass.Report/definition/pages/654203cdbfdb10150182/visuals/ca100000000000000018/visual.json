@@ -5,15 +5,15 @@
     "x": 656,
     "y": 250,
     "z": 24000,
-    "height": 274,
+    "height": 264,
     "width": 608,
     "tabOrder": 24000
   },
   "visual": {
-    "visualType": "tableEx",
+    "visualType": "clusteredColumnChart",
     "query": {
       "queryState": {
-        "Values": {
+        "Category": {
           "projections": [
             {
               "field": {
@@ -28,8 +28,13 @@
               },
               "queryRef": "dim求職條件.經驗區間",
               "nativeQueryRef": "最低經驗",
+              "active": true,
               "displayName": "最低經驗"
-            },
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
             {
               "field": {
                 "Measure": {
@@ -38,13 +43,17 @@
                       "Entity": "fct職缺明細"
                     }
                   },
-                  "Property": "月薪中點閱讀值"
+                  "Property": "月薪中點中位數（比較）"
                 }
               },
-              "queryRef": "fct職缺明細.月薪中點閱讀值",
-              "nativeQueryRef": "區間中點中位數（NT$）",
-              "displayName": "區間中點中位數（NT$）"
-            },
+              "queryRef": "fct職缺明細.月薪中點中位數（比較）",
+              "nativeQueryRef": "月薪中位數（NT$）",
+              "displayName": "月薪中位數（NT$）"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
             {
               "field": {
                 "Measure": {
@@ -57,8 +66,38 @@
                 }
               },
               "queryRef": "fct職缺明細.月薪有效樣本 n",
-              "nativeQueryRef": "有效月薪樣本數",
-              "displayName": "有效月薪樣本數"
+              "nativeQueryRef": "有效樣本 n",
+              "displayName": "有效樣本 n"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fct職缺明細"
+                    }
+                  },
+                  "Property": "月薪下限中位數"
+                }
+              },
+              "queryRef": "fct職缺明細.月薪下限中位數",
+              "nativeQueryRef": "月薪下限中位數",
+              "displayName": "月薪下限中位數"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fct職缺明細"
+                    }
+                  },
+                  "Property": "月薪上限中位數"
+                }
+              },
+              "queryRef": "fct職缺明細.月薪上限中位數",
+              "nativeQueryRef": "月薪上限中位數",
+              "displayName": "月薪上限中位數"
             }
           ]
         }
@@ -82,85 +121,39 @@
       }
     },
     "objects": {
-      "columnHeaders": [
+      "dataPoint": [
         {
           "properties": {
-            "fontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Microsoft JhengHei'"
-                }
-              }
-            },
-            "fontColor": {
+            "defaultColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#5E4097'"
                     }
                   }
                 }
               }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#EEE9F7'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
-                }
-              }
-            },
-            "autoSizeColumnWidth": {
+            }
+          }
+        }
+      ],
+      "labels": [
+        {
+          "properties": {
+            "show": {
               "expr": {
                 "Literal": {
                   "Value": "true"
                 }
               }
             },
-            "wordWrap": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "columnAdjustment": {
-              "expr": {
-                "Literal": {
-                  "Value": "'growToFit'"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "values": [
-        {
-          "properties": {
-            "fontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Microsoft JhengHei'"
-                }
-              }
-            },
-            "fontColorPrimary": {
+            "color": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -173,42 +166,7 @@
                 }
               }
             },
-            "backColorPrimary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#FFFFFF'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColorSecondary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#F5F4FA'"
-                    }
-                  }
-                }
-              }
-            },
-            "wordWrap": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "grid": [
-        {
-          "properties": {
-            "rowPadding": {
+            "labelDisplayUnits": {
               "expr": {
                 "Literal": {
                   "Value": "1D"
@@ -218,10 +176,65 @@
           }
         }
       ],
-      "total": [
+      "categoryAxis": [
         {
           "properties": {
-            "totals": {
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#231B35'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#655E76'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "show": {
               "expr": {
                 "Literal": {
                   "Value": "false"
@@ -279,7 +292,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E8E3F0'"
+                      "Value": "'#DFD5EE'"
                     }
                   }
                 }
@@ -308,7 +321,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'各經驗組的刊登月薪'"
+                  "Value": "'各經驗組刊登月薪'"
                 }
               }
             },
@@ -317,7 +330,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -333,7 +346,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "15D"
                 }
               }
             },
@@ -360,7 +373,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'各經驗組的職務組成不同，薪資差異不代表年資增加所造成的薪資增幅。'"
+                  "Value": "'區間中點中位數（NT$）｜切換職務篩選可縮小比較範圍'"
                 }
               }
             },
@@ -371,21 +384,21 @@
                 }
               }
             },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
-                }
-              }
-            },
             "fontColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#655E77'"
+                      "Value": "'#534764'"
                     }
                   }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
                 }
               }
             }

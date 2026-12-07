@@ -20,11 +20,11 @@
                 "horizontalTextAlignment": "left",
                 "textRuns": [
                   {
-                    "value": "比較各職務揭露的月薪，先看每組有多少有效樣本",
+                    "value": "以完整且可比較的刊登月薪區間估計",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
                       "fontSize": "11pt",
-                      "color": "#655E77"
+                      "color": "#534764"
                     }
                   }
                 ]

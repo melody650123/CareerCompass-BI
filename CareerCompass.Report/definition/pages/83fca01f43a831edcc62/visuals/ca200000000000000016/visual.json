@@ -63,10 +63,10 @@
                       "Entity": "fct職缺明細"
                     }
                   },
-                  "Property": "基準技能提及筆數"
+                  "Property": "動態矩陣技能提及筆數"
                 }
               },
-              "queryRef": "fct職缺明細.基準技能提及筆數",
+              "queryRef": "fct職缺明細.動態矩陣技能提及筆數",
               "nativeQueryRef": "提及筆數",
               "displayName": "提及筆數"
             }
@@ -90,7 +90,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -99,7 +99,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "11D"
                 }
               }
             }
@@ -121,7 +121,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -132,7 +132,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#EEE9F7'"
+                      "Value": "'#ECE4F9'"
                     }
                   }
                 }
@@ -141,7 +141,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "11D"
                 }
               }
             },
@@ -177,7 +177,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -186,7 +186,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "11D"
                 }
               }
             }
@@ -206,7 +206,7 @@
                               "Entity": "fct職缺明細"
                             }
                           },
-                          "Property": "基準技能提及筆數"
+                          "Property": "動態矩陣技能提及筆數"
                         }
                       },
                       "FillRule": {
@@ -214,7 +214,7 @@
                           "min": {
                             "color": {
                               "Literal": {
-                                "Value": "'#F5F4FA'"
+                                "Value": "'#F5F2FB'"
                               }
                             },
                             "value": {
@@ -251,7 +251,7 @@
                 }
               }
             ],
-            "metadata": "fct職缺明細.基準技能提及筆數"
+            "metadata": "fct職缺明細.動態矩陣技能提及筆數"
           }
         }
       ],
@@ -336,7 +336,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E8E3F0'"
+                      "Value": "'#DFD5EE'"
                     }
                   }
                 }
@@ -365,7 +365,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'全市場基準技能 × 職務'"
+                  "Value": "'職務 × 目前範圍前 6 項技能'"
                 }
               }
             },
@@ -374,7 +374,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -417,7 +417,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'2026-12-04 全部刊登的提及筆數前六名 · 格內為目前範圍筆數'"
+                  "Value": "'隨右側篩選更新｜格內為該職務的提及筆數'"
                 }
               }
             },
@@ -431,7 +431,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "11D"
                 }
               }
             },
@@ -440,7 +440,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#655E77'"
+                      "Value": "'#534764'"
                     }
                   }
                 }
@@ -451,97 +451,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "b4083ecb8513f0026a66",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim技能資料"
-              }
-            },
-            "Property": "skill_id"
-          }
-        },
-        "type": "Categorical",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "s",
-              "Entity": "dim技能資料",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "s"
-                          }
-                        },
-                        "Property": "skill_id"
-                      }
-                    }
-                  ],
-                  "Values": [
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'sql'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'csharp'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'api'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'linux'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'python'"
-                        }
-                      }
-                    ],
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'dotnet'"
-                        }
-                      }
-                    ]
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      }
-    ]
   }
 }

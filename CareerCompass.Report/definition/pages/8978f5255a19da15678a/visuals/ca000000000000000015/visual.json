@@ -5,7 +5,7 @@
     "x": 656,
     "y": 309,
     "z": 21000,
-    "height": 286,
+    "height": 269,
     "width": 608,
     "tabOrder": 21000
   },
@@ -78,7 +78,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#6354A5'"
+                      "Value": "'#5E4097'"
                     }
                   }
                 }
@@ -102,7 +102,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -133,7 +133,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -241,7 +241,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E8E3F0'"
+                      "Value": "'#DFD5EE'"
                     }
                   }
                 }
@@ -270,7 +270,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'哪些縣市的刊登最多？'"
+                  "Value": "'縣市需求排行'"
                 }
               }
             },
@@ -279,7 +279,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#2D2643'"
+                      "Value": "'#231B35'"
                     }
                   }
                 }
@@ -322,7 +322,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'按工作地點排序 · 可捲動看其餘地區'"
+                  "Value": "'刊登筆數｜選擇縣市可聚焦其他圖表'"
                 }
               }
             },
@@ -338,7 +338,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#655E77'"
+                      "Value": "'#534764'"
                     }
                   }
                 }
@@ -347,7 +347,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
+                  "Value": "11D"
                 }
               }
             }

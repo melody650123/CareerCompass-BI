@@ -14,7 +14,7 @@
               "color": {
                 "expr": {
                   "Literal": {
-                    "Value": "'#F5F4FA'"
+                    "Value": "'#F5F2FB'"
                   }
                 }
               }
@@ -250,7 +250,7 @@
     {
       "source": "ca200000000000000016",
       "target": "ca200000000000000014",
-      "type": "NoFilter"
+      "type": "DataFilter"
     },
     {
       "source": "ca200000000000000016",

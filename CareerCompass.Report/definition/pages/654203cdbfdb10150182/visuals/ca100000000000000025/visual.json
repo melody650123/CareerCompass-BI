@@ -20,11 +20,11 @@
                 "horizontalTextAlignment": "right",
                 "textRuns": [
                   {
-                    "value": "下限、中點、上限各自統計，並非單一刊登的區間｜有效樣本少於 7 筆時不顯示金額",
+                    "value": "有效樣本少於 7 筆的分組隱藏金額｜經驗組的職務組成可能不同",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
                       "fontSize": "10pt",
-                      "color": "#655E77"
+                      "color": "#534764"
                     }
                   }
                 ]

@@ -20,11 +20,11 @@
                 "horizontalTextAlignment": "right",
                 "textRuns": [
                   {
-                    "value": "單次台灣就業通快照｜經驗不拘比例僅以經驗可判定的刊登計算",
+                    "value": "單次快照｜無最低經驗要求比例以經驗可判定的刊登為分母",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
                       "fontSize": "10pt",
-                      "color": "#655E77"
+                      "color": "#534764"
                     }
                   }
                 ]

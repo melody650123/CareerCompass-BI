@@ -20,11 +20,11 @@
                 "horizontalTextAlignment": "right",
                 "textRuns": [
                   {
-                    "value": "資料來源｜台灣就業通公開職缺",
+                    "value": "V1.1｜台灣就業通公開職缺",
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
                       "fontSize": "10pt",
-                      "color": "#2D2643",
+                      "color": "#231B35",
                       "fontWeight": "bold"
                     }
                   }
