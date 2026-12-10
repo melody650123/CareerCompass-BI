@@ -1,4 +1,4 @@
-# Career Compass 職涯羅盤 — Power BI 星形模型
+# Career Compass V1.1｜Power BI 星形模型
 
 ## 開啟與重新整理
 
@@ -18,12 +18,60 @@
 | dim日期 | 一個連續的日曆日期 | `日期`。DAX 採有效更新日與截止日的聯集上下界。 |
 | dim技能資料 | 一個標準化技能 | `skill_id` |
 | bridge職缺技能 | 一筆刊登與一項技能的組合 | `vacancy_id` + `skill_id`。保留必要、加分及來源證據。 |
+| 任職條件維度 | 一個 Field Parameter 選項 | 獨立計算表，列出最低學歷與工作經驗。16:9 首頁使用最低學歷，畫布無切換控制項。 |
 
 日曆包含年份、季別、月份、星期及年月。星期依星期一至星期日排序，年月依年月序排序。實際資料邊界為 2022-05-10 至 2035-12-31，包含遠期截止日，合計 4,984 天。此區間只代表日期欄位的上下界。擷取快照日期為 2026-12-04。
 
 ## 關聯與篩選
 
-下表的箭頭是單向篩選方向。每條為一對多。
+模型關聯均為一對多。作用中的篩選由一端傳往多端，對應表列在圖下方。日期對截止日的虛線為非作用中關聯。Field Parameter 表獨立存在。 [實際 TMDL 關聯](../CareerCompass.SemanticModel/definition/relationships.tmdl)
+
+```mermaid
+erDiagram
+    ROLE["dim職務分類"] {
+        string occupation_key PK
+    }
+    COMPANY["dim公司資料"] {
+        string company_key PK
+    }
+    REGION["dim地區資料"] {
+        string geography_key PK
+    }
+    QUAL["dim求職條件"] {
+        string qualification_key PK
+    }
+    CAL["dim日期"] {
+        date 日期 PK
+    }
+    FACT["fct職缺明細"] {
+        string vacancy_id PK
+        string occupation_key FK
+        string company_key FK
+        string geography_key FK
+        string qualification_key FK
+        date updated_date FK
+        date deadline_date FK
+    }
+    SKILL["dim技能資料"] {
+        string skill_id PK
+    }
+    BRIDGE["bridge職缺技能"] {
+        string vacancy_id FK "複合唯一鍵之一"
+        string skill_id FK "複合唯一鍵之一"
+        string requirement
+    }
+    PARAM["任職條件維度"] {
+        string 任職條件維度
+    }
+    ROLE ||--o{ FACT : "職務・作用中"
+    COMPANY ||--o{ FACT : "雇主・作用中"
+    REGION ||--o{ FACT : "地區・作用中"
+    QUAL ||--o{ FACT : "條件・作用中"
+    CAL ||--o{ FACT : "更新日・作用中"
+    CAL ||..o{ FACT : "截止日・非作用中"
+    FACT ||--o{ BRIDGE : "刊登・作用中"
+    SKILL ||--o{ BRIDGE : "技能・作用中"
+```
 
 | 一端 | 多端 | 狀態 |
 | --- | --- | --- |
@@ -31,46 +79,12 @@
 | dim公司資料.company_key | fct職缺明細.company_key | 作用中 |
 | dim地區資料.geography_key | fct職缺明細.geography_key | 作用中 |
 | dim求職條件.qualification_key | fct職缺明細.qualification_key | 作用中 |
-| dim日期.日期 | fct職缺明細.updated_date | 作用中，日期切片器預設使用職缺更新日 |
+| dim日期.日期 | fct職缺明細.updated_date | 作用中。16:9 首頁沒有日期切片器 |
 | dim日期.日期 | fct職缺明細.deadline_date | 非作用中，截止日分析的量值可用 `USERELATIONSHIP` 啟用 |
 | fct職缺明細.vacancy_id | bridge職缺技能.vacancy_id | 作用中 |
 | dim技能資料.skill_id | bridge職缺技能.skill_id | 作用中 |
 
 地區、職務、日期等條件先篩選事實表，再傳到技能對應表。V1.1 單頁版的技能選取先篩選橋接表，再透過量值內的 `CROSSFILTER` 將符合技能的刊登篩回至事實表。多選技能採任一命中，同一刊登只計一次。提及率分母用 `REMOVEFILTERS` 還原同一求職範圍的全部刊登。任職條件 Field Parameters 表獨立於模型關聯。
 
-## DAX 量值定義
-
-可執行的完整定義位於 [fct職缺明細.tmdl](../CareerCompass.SemanticModel/definition/tables/fct職缺明細.tmdl)。
-
-| 量值 | DAX 計算口徑 |
-| --- | --- |
-| 不重複職缺刊登數 | `DISTINCTCOUNT` 事實表的 `vacancy_id`。 |
-| 刊登企業數 | `DISTINCTCOUNTNOBLANK` 事實表的 `company_key`。 |
-| 招募需求人數 | `SUM` 事實表的 `openings`，忽略空白。 |
-| 有效月薪樣本數 | 在月薪且 `salary_comparable = 1` 的篩選下，計算唯一職缺數。 |
-| 刊登月薪區間中點中位數 | 對相同有效月薪樣本的 `salary_midpoint_estimate` 取 `MEDIAN`。中點為估計值。 |
-| 無最低經驗要求比例 | 最低月數為 0 且非空白的職缺數，除以最低月數非空白的職缺數。 |
-| 各職務大類職缺占比 | 目前職缺數除以移除職務大類及細分類篩選後的職缺數，保留其他篩選。 |
-| 技能提及職缺數 | `DISTINCTCOUNT` 技能對應表的 `vacancy_id`。沒有技能篩選時是有任一技能記錄的職缺數。 |
-| 技能提及率 | 技能提及職缺數除以同地區、職務、日期及求職條件下的全部職缺數，包含無技能記錄的職缺。 |
-
-| 補充量值 | DAX 計算口徑 |
-| --- | --- |
-| 技能辨識職缺顯示、技能覆蓋率顯示 | 用 `REMOVEFILTERS` 清除技能維度篩選後計算橋接表的唯一刊登；分母保留求職條件。 |
-| 所選技能提及摘要 | 有技能選取時使用橋接表唯一刊登數，分母是同一求職範圍的事實表刊登數。多選採集合聯集。 |
-| 基準技能提及筆數 | 保留矩陣上各技能欄位的篩選。當職務有刊登且該技能未命中時顯示 0。 |
-| 市場主結論 | 依當前範圍計排名及占比。單一職務大類時呈現刊登數，縣市有唯一首位才補充；多個職務並列時列出所有首位。 |
-| 月薪閱讀值、月薪端點摘要 | 採相同有效月薪定義；1 至 6 筆顯示樣本不足，至少 7 筆才呈現金額。 |
-
-## V1.0 快照核對
-
-| 檢查 | V1.0 |
-| --- | --- |
-| 刊登／企業／招募名額 | 364／240／807 |
-| 有效月薪／區間中點中位數 | 158／NT$40,000 |
-| 無最低經驗要求比例 | 191／363（52.62%） |
-| 日曆／技能字典／橋接表 | 4,984 日／128 種／462 組 |
-| 技能辨識覆蓋率 | 164／364（45.1%） |
-| SQL 或 Python | 55 組關聯，48 筆唯一刊登 |
-| 臺北市 × 軟體與應用程式開發 | 依目前職務分類及縣市切片器重新計算 |
+計算公式、分母及全選基準集中在 [DAX 指標](Measures.md)，原始檔位於 [語意模型定義](../CareerCompass.SemanticModel/definition/)。
 

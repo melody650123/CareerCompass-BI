@@ -1,45 +1,81 @@
 # Career Compass 職涯羅盤
 
-Career Compass 是一份 Power BI 求職市場分析報表，供資訊相關求職者、導師和職涯顧問比較公開刊登的職務、地區、薪資與技能提及情況。V1.0 與 V1.1 皆採用 2026-12-04 的單次快照。
+**資訊科技人才需求與就業市場分析｜Power BI、Python、台灣就業通**
 
-## 版本與入口
+Career Compass 將公開職缺轉成可比較的職務、縣市、刊登薪資及任職條件。大學生與新鮮人可用它縮小探索範圍，職涯導師可用它比較不同職務路線，開發者則能從報表回查正式資料與原文證據。
 
-- **V1.1** 開啟 [CareerCompass.pbip](CareerCompass.pbip)。16:9 單頁包含七個交叉篩選視覺及六項 KPI。職缺與技能原文可由書籤開啟。[報表操作指南](docs/dashboard.md) · [修改紀錄](docs/changelog.md) · [V1.1 驗收清單](docs/acceptance-v1.1.md)
-- **V1.0 穩定版**保留於 `report/skills-reviewed` 的 `30d1d69`，可直接開啟單檔。[CareerCompass-V1.0.pbix](CareerCompass-V1.0.pbix) · [V1.0 驗收](docs/acceptance.md)
+## V1.1 單頁報表
 
-## 目前快照的五項觀察
+最新 16:9 分析頁包含職務需求樹圖、縣市排行、需求與月薪散佈圖、月薪分布、薪資揭露環形圖、最低學歷組成及技能 Top 10。六張 KPI 顯示唯一刊登、企業、名額、無最低經驗比例、月薪中點中位數及有效月薪樣本。點選圖表可交叉篩選，書籤可查看同頁職缺與技能證據。
 
-| 觀察 | 數據 |
+最新版 16:9 畫布已在 Desktop 開啟；完整資料重整、互動補驗及最終實際截圖仍待完成。下圖由正式 CSV 產生，展示可獨立閱讀的分析結果。 [操作指南](docs/dashboard.md) · [驗收狀態](docs/acceptance-v1.1.md)
+
+![資訊職務刊登需求，軟體與應用程式開發 122 筆](docs/figures/01-role-demand.png)
+
+| 版本 | 開啟方式 |
 | --- | --- |
-| 軟體與應用程式開發刊登最多 | 122／364 筆，占 33.5%。臺北市有 25 筆，為該職務大類最多的縣市。 |
-| 臺北市的刊登數居首 | 71 筆，占全部刊登 19.5%；次為新竹市 47 筆。 |
-| 完整月薪區間涵蓋不到一半刊登 | 210 筆揭露至少一個月薪端點，158 筆可比較，占全部刊登 43.4%；可比較樣本的區間中點中位數為 NT$40,000。 |
-| SQL 是全選範圍提及最多的技能 | 35 筆提及 SQL（9.6%）；164 筆至少辨識到一項技能（45.1%），皆以 364 筆為分母。 |
-| 資安與網路管理有自己的技能排行 | 77 筆刊登中，ISO 27001 有 8 筆（10.4%），Windows Server 有 7 筆（9.1%）。 |
+| **V1.1 最新版** | 使用 Windows Power BI Desktop 開啟 [CareerCompass.pbip](CareerCompass.pbip)。PBIR 報表與 TMDL 模型分別放在兩個相鄰目錄。 |
+| **V1.0 穩定版** | 可直接開啟 [CareerCompass-V1.0.pbix](CareerCompass-V1.0.pbix)。歷史三頁截圖及驗收見[版本索引](docs/README.md#歷史版本)。 |
 
-## V1.0 穩定版實圖
+## 資料規模
 
-[市場總覽](docs/screenshots/01-market-overview.png) · [薪資與任職條件](docs/screenshots/02-salary-and-qualifications.png) · [人才技能洞察](docs/screenshots/03-skill-intelligence.png)
+| 指標 | 正式快照 |
+| --- | ---: |
+| 資料來源／日期 | 台灣就業通，2026-12-04 |
+| 原始 XML | 110 批、501 列 |
+| 唯一職缺刊登 | 364 筆 |
+| 刊登企業 | 240 家 |
+| 招募名額 | 807 人 |
+| 完整可比較月薪 | 158 筆 |
+| 標準化技能字典 | 128 種 |
+| 唯一職缺 × 技能關聯 | 462 組 |
 
-## 資料與技術架構
+範圍由 22 個縣市代碼與五個官方職類條件構成，依工作內容與職稱篩出資訊科技相關刊登。 [資料來源與授權](docs/DataSource.md)
 
-台灣就業通公開職缺 API 於臺灣時間 2026-12-04 23:54:34 至 23:58:46，以 22 個縣市代碼和 5 組職類條件查詢 110 批，保留 501 列原始 XML 回應。依資訊職務相關性保留 364 筆唯一刊登，合計 240 家企業和 807 個招募名額。[資料來源與查詢範圍](docs/DataSource.md)
+## 技術架構
 
-在專案根目錄使用 Python 3.10 以上執行 `python -B scripts/run_pipeline.py`，預設讀取正式 XML、套用分類及技能複核規則，驗證後重新匯出分析 CSV。
+```mermaid
+flowchart LR
+    A["台灣就業通公開 API"] --> B["原始 XML 與請求紀錄"]
+    B --> C["Python ETL｜解析、清理、分類、證據驗證"]
+    E["職業分類、技能字典及逐筆複核"] --> C
+    C --> D["結構化 CSV｜刊登、字典、技能關聯"]
+    D --> F["Power Query｜型別與組合鍵"]
+    F --> G["TMDL｜星形模型與技能橋接表"]
+    G --> H["DAX｜量值與技能篩選"]
+    H --> I["PBIR｜Power BI 互動報表"]
+    I --> J["求職者、導師與研究讀者"]
+```
 
-Power Query 讀取三份 UTF-8 CSV。星形模型以唯一職缺刊登為事實表，連接日期、地區、雇主、職務與任職條件維度。技能維度與刊登透過橋接表連接，以單向關聯及 DAX 計算覆蓋率、提及率、薪資和摘要。[資料清理](docs/DataCleaning.md) · [星形模型](docs/StarSchema.md)
+## 主要發現
 
-## 開啟與重新整理
+| 發現 | 可用於 |
+| --- | --- |
+| 軟體與應用程式開發 **122／364 筆（33.5%）**，三個最大職務群合計 **262／364 筆（72.0%）**。 | 優先探索本快照刊登較多的職務。刊登量受查詢條件影響。 |
+| 臺北市 **71／364 筆（19.5%）** 居首；新竹市與新竹縣合計 **82／364 筆（22.5%）**。 | 同時比較相鄰工作地區。工作地點欄位依來源申報。 |
+| **158／364 筆（43.4%）** 有完整可比較月薪，區間中點中位數 **NT$40,000**；其中 **125／158 筆（79.1%）** 的中點介於 3 萬至未滿 5 萬。 | 先看樣本數，再比較刊登區間。實際給付未知。 |
+| 最低經驗可判定的 363 筆中，**191 筆（52.6%）** 明示無最低經驗要求；其中軟體開發 **61／191 筆（31.9%）**。 | 建立新鮮人探索清單，再核對學歷、技能及原始刊登。 |
+| SQL 提及 **35／364 筆（9.6%）**；至少辨識到一項技能者為 **164／364 筆（45.1%）**。 | 把技能排行當作追讀原文的線索，需求強度以原文證據判讀。 |
 
-1. 下載完整專案，保留報表、語意模型與資料目錄的相對位置。使用能開啟 PBIP／PBIR 的 Windows 版 Power BI Desktop 開啟 [CareerCompass.pbip](CareerCompass.pbip)。
-2. 進入「轉換資料 → 管理參數」，把 `DataFolder` 指到本機的 `data\processed\20261204-235434-skills-reviewed` 完整目錄。例如 `C:\Projects\CareerCompass\data\processed\20261204-235434-skills-reviewed`。原工作區預設為 `D:\CareerCompass` 下的對應目錄。參數可接受末尾斜線。
-3. 確認目錄內有 `vacancies_market.csv`、`skill_dictionary.csv`、`vacancy_skills.csv`。按「關閉並套用」後重新整理。重新整理只讀既有快照，不需重新呼叫 API。
-4. 點選圖表縮小範圍。在 Desktop 可由「檢視 → 書籤」開啟職缺明細、返回分析或清除篩選。[報表操作指南](docs/dashboard.md)
+完整比較、方法、分母及限制見[分析成果](docs/AnalysisInsights.md)。
 
-[下載四表分析 Excel](CareerCompass_AnalysisData.xlsx) · [下載 V1.0 穩定單檔 PBIX](CareerCompass-V1.0.pbix) · [繁體中文資料字典](docs/DataDictionary.md)
+## 快速開始
 
-## 資料限制與後續規劃
+1. 從 GitHub 下載整個專案，或複製倉庫並保留目錄結構。在 Windows Power BI Desktop 開啟 [CareerCompass.pbip](CareerCompass.pbip)。
+2. 在「轉換資料 → 管理參數」將 `DataFolder` 設為本機的 `data/processed/20261204-235434-skills-reviewed` 完整路徑。該目錄要有 `vacancies_market.csv`、`skill_dictionary.csv` 和 `vacancy_skills.csv`。
+3. 按「關閉並套用」後重新整理。這一步使用既有快照。需從 XML 重建時，使用 Python 3.10 以上執行 `python -B scripts/run_pipeline.py`。
+4. 點選圖表縮小範圍。在「檢視 → 書籤」選「查看職缺明細」，用刊登編號對照技能證據。可用「返回分析」及「清除篩選」回到分析畫面。
 
-單期、單平台快照只代表本次查詢與分類範圍。刊登薪資來自雇主公開的區間，實際給付未知；有效樣本少於 7 筆時，報表保留樣本數與狀態。經驗組的職務組成可能不同。技能辨識取決於刊登文字、字典與原文證據，多數提及未明確標為必要或加分。
+## 文件索引
 
-交付後可擴充多期快照及去重規則，再進行市場趨勢分析；職涯探索與履歷比對可在建立可驗證的技能標準後加入。AI 技能擷取需先以已複核原文評估準確度。大規模資料擴充和自動部署列入後續規劃。
+| 我想了解 | 入口 |
+| --- | --- |
+| 研究結果與可重現圖表 | [分析成果](docs/AnalysisInsights.md) |
+| 操作及驗收進度 | [報表指南](docs/dashboard.md) · [V1.1 驗收](docs/acceptance-v1.1.md) |
+| 資料來源、ETL 與資料結構 | [資料來源](docs/DataSource.md) · [資料清理](docs/DataCleaning.md) · [資料字典](docs/DataDictionary.md) |
+| 星形模型與計算口徑 | [TMDL 架構](docs/StarSchema.md) · [DAX 指標](docs/Measures.md) |
+| 文件閱讀順序及歷史版本 | [文件導覽](docs/README.md) · [修改紀錄](docs/changelog.md) |
+
+## 限制與展望
+
+快照來自單一平台與單次擷取，適合做橫斷面比較。本專案沒有足夠時間資料估計趨勢，也未觀測錄取、實際薪資及離職等結果。技能辨識受文字與字典範圍限制，樣本稀少的薪資和技能比例應保留分母。後續可重複擷取並定義跨期去重規則，再評估職務需求及技能提及的變化。

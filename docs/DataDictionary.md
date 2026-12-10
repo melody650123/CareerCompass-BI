@@ -1,6 +1,6 @@
-# 正式分析資料字典
+# Career Compass V1.1｜正式資料字典
 
-文字 ID 保留前導零。空白表示未知、未提供或不適用，依各欄說明判讀。
+Power Query 從 [正式 CSV 目錄](../data/processed/20261204-235434-skills-reviewed/) 匯入下列三張表。文字 ID 保留前導零。空白表示未知、未提供或不適用，依各欄說明判讀。模型另透過 Power Query 建立四個維度組合鍵。 [模型欄位與鍵](StarSchema.md)
 
 ## vacancies_market.csv
 
@@ -40,6 +40,14 @@
 | source_job_url | 官方刊登原文網址 |
 | source_file | 正式快照中的來源 XML 檔名 |
 | source_row | 該 XML 中從 1 起算的刊登列號 |
+
+## 品質稽核輸出
+
+| 檔案 | 粒度與用途 |
+| --- | --- |
+| `classification_audit.csv` | 每筆納入刊登一列，保存職稱、職類代碼、重新分類的證據與 XML 來源位置。 |
+| `skill_coverage_by_role.csv` | 每個職務大類一列，包含全部刊登 `postings`、有命中的刊登 `recognized` 與覆蓋率 `coverage`。 |
+| `skill_review_summary.json` | 正式快照整體總量及需求標記摘要，用於資料核對。 |
 
 ## skill_dictionary.csv
 
