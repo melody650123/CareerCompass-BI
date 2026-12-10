@@ -20,4 +20,5 @@ ref table dim求職條件
 ref table dim日期
 ref table dim技能資料
 ref table bridge職缺技能
+ref table 任職條件維度
 

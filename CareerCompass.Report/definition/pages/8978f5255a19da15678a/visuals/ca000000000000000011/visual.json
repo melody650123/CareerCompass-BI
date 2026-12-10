@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca000000000000000011",
   "position": {
-    "x": 346,
-    "y": 130,
-    "z": 17000,
-    "width": 298,
-    "height": 104,
-    "tabOrder": 17000
+    "x": 284,
+    "y": 60,
+    "z": 15000,
+    "width": 252,
+    "height": 91,
+    "tabOrder": 15000
   },
   "visual": {
     "visualType": "card",
@@ -27,8 +27,8 @@
                 }
               },
               "queryRef": "fct職缺明細.企業數顯示為零",
-              "nativeQueryRef": "企業數",
-              "displayName": "企業數"
+              "nativeQueryRef": "企業數顯示為零",
+              "displayName": "企業數顯示為零"
             }
           ]
         }
@@ -163,7 +163,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'招募企業數'"
+                  "Value": "'刊登企業（家）'"
                 }
               }
             },

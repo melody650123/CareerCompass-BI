@@ -1,19 +1,19 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca000000000000000014",
   "position": {
-    "x": 36,
-    "y": 309,
-    "z": 20000,
-    "height": 269,
-    "width": 608,
-    "tabOrder": 20000
+    "x": 24,
+    "y": 162,
+    "z": 21000,
+    "width": 428,
+    "height": 315,
+    "tabOrder": 21000
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "treemap",
     "query": {
       "queryState": {
-        "Category": {
+        "Group": {
           "projections": [
             {
               "field": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "dim職務分類.occupation_group",
-              "nativeQueryRef": "職務大類",
+              "nativeQueryRef": "occupation_group",
+              "displayName": "職務大類",
               "active": true
             },
             {
@@ -42,30 +43,13 @@
                 }
               },
               "queryRef": "dim職務分類.細分類顯示",
-              "nativeQueryRef": "職務細分類",
+              "nativeQueryRef": "細分類顯示",
+              "displayName": "職務細分類",
               "active": false
             }
           ]
         },
-        "Tooltips": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fct職缺明細"
-                    }
-                  },
-                  "Property": "各職務大類職缺占比"
-                }
-              },
-              "queryRef": "fct職缺明細.各職務大類職缺占比",
-              "nativeQueryRef": "各職務大類職缺占比"
-            }
-          ]
-        },
-        "Y": {
+        "Values": {
           "projections": [
             {
               "field": {
@@ -79,47 +63,33 @@
                 }
               },
               "queryRef": "fct職缺明細.不重複職缺刊登數",
-              "nativeQueryRef": "刊登數"
+              "nativeQueryRef": "不重複職缺刊登數",
+              "displayName": "唯一刊登（筆）"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fct職缺明細"
+                    }
+                  },
+                  "Property": "職務需求占比"
+                }
+              },
+              "queryRef": "fct職缺明細.職務需求占比",
+              "nativeQueryRef": "職務需求占比",
+              "displayName": "占當前刊登範圍"
             }
           ]
         }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "fct職缺明細"
-                  }
-                },
-                "Property": "不重複職缺刊登數"
-              }
-            },
-            "direction": "Descending"
-          }
-        ]
       }
     },
     "objects": {
-      "dataPoint": [
-        {
-          "properties": {
-            "defaultColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#5E4097'"
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
       "labels": [
         {
           "properties": {
@@ -127,6 +97,20 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Microsoft JhengHei'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
                 }
               }
             },
@@ -141,13 +125,6 @@
                 }
               }
             },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "10D"
-                }
-              }
-            },
             "labelDisplayUnits": {
               "expr": {
                 "Literal": {
@@ -158,41 +135,20 @@
           }
         }
       ],
-      "categoryAxis": [
+      "categoryLabels": [
         {
           "properties": {
-            "labelColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#231B35'"
-                    }
-                  }
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             },
-            "fontSize": {
+            "fontFamily": {
               "expr": {
                 "Literal": {
-                  "Value": "10D"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "valueAxis": [
-        {
-          "properties": {
-            "labelColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#655E76'"
-                    }
-                  }
+                  "Value": "'Microsoft JhengHei'"
                 }
               }
             },
@@ -203,10 +159,14 @@
                 }
               }
             },
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#231B35'"
+                    }
+                  }
                 }
               }
             }
@@ -283,7 +243,7 @@
             "radius": {
               "expr": {
                 "Literal": {
-                  "Value": "12D"
+                  "Value": "9D"
                 }
               }
             }
@@ -303,7 +263,14 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'職務需求排行'"
+                  "Value": "'職務需求'"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Microsoft JhengHei'"
                 }
               }
             },
@@ -315,13 +282,6 @@
                       "Value": "'#231B35'"
                     }
                   }
-                }
-              }
-            },
-            "fontFamily": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Microsoft JhengHei'"
                 }
               }
             },
@@ -355,7 +315,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'刊登筆數｜可向下鑽研職務細分類'"
+                  "Value": "'面積為刊登數｜可向下查看職務細分類'"
                 }
               }
             },
@@ -371,7 +331,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#534764'"
+                      "Value": "'#5E4097'"
                     }
                   }
                 }
@@ -380,7 +340,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "10D"
                 }
               }
             }

@@ -33,13 +33,13 @@ table dim求職條件
 		summarizeBy: none
 		sourceColumn: work_type
 
-	column 經驗區間 = SWITCH([經驗區間序], 1, "無最低經驗", 2, "1 年內", 3, "逾 1 至 3 年", 4, "逾 3 年", "未判定")
+	column 經驗區間 = SWITCH([經驗區間序], 1, "無最低經驗", 2, "1 年內", 3, "逾 1 至 3 年", 4, "逾 3 年", 5, "未判定", "未知")
 		dataType: string
 		lineageTag: 7545afa3-d80b-421c-8c2f-96dc41782805
 		summarizeBy: none
 		sortByColumn: 經驗區間序
 
-	column 經驗區間序 = VAR Months = [experience_min_months] RETURN SWITCH(TRUE(), ISBLANK(Months), 5, Months = 0, 1, Months <= 12, 2, Months <= 36, 3, 4)
+	column 經驗區間序 = VAR Months = [experience_min_months] RETURN SWITCH(TRUE(), ISBLANK(Months), IF(ISBLANK([experience]), 6, 5), Months = 0, 1, Months <= 12, 2, Months <= 36, 3, 4)
 		dataType: int64
 		isHidden
 		lineageTag: 08426fd3-2432-4370-9d5d-dbb5ab6cd0b7
@@ -51,6 +51,12 @@ table dim求職條件
 		lineageTag: b88e170b-6a79-4dc2-9faf-0f8e21300e78
 		summarizeBy: none
 		sourceColumn: 學歷序
+
+	column 最低學歷 = COALESCE([education], "未知")
+		dataType: string
+		lineageTag: 1fe60719-a5a9-4785-ab81-8acfe32b676f
+		summarizeBy: none
+		sortByColumn: 學歷序
 
 	partition dim求職條件 = m
 		mode: import

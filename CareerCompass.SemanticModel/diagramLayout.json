@@ -1,0 +1,139 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 37.202781
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 376.01162338662931,
+            "y": 30.194986186221058
+          },
+          "nodeIndex": "bridge職缺技能",
+          "nodeLineageTag": "11021cab-c27b-41a6-8be4-5a80e8484311",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 650.79286275517734,
+            "y": 360.72940844478921
+          },
+          "nodeIndex": "dim公司資料",
+          "nodeLineageTag": "f6d16967-1382-4442-a8cf-c9080b2e3c5b",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 376.16366381018395,
+            "y": 734.6568584226402
+          },
+          "nodeIndex": "dim日期",
+          "nodeLineageTag": "978c863a-443d-496c-981c-2be54a349a0e",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 668.6234182636349,
+            "y": 664.12402100894633
+          },
+          "nodeIndex": "dim地區資料",
+          "nodeLineageTag": "275e2b30-9d0e-49e7-8211-b6b6c3b96423",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 76.393573583656917,
+            "y": -50
+          },
+          "nodeIndex": "dim技能資料",
+          "nodeLineageTag": "5cb98521-de15-4108-8cfa-b4a214068794",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 598.09612049328894
+          },
+          "nodeIndex": "dim求職條件",
+          "nodeLineageTag": "f3ff80b4-3eb2-4231-8830-97589632d60e",
+          "size": {
+            "height": 272,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 74.474311685789019,
+            "y": 290.90831240316129
+          },
+          "nodeIndex": "dim職務分類",
+          "nodeLineageTag": "2f3afe48-71f7-4d9e-bd58-ea961444f702",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 361.22752555579461,
+            "y": 374.27909962810816
+          },
+          "nodeIndex": "fct職缺明細",
+          "nodeLineageTag": "6f65818d-9db0-4de6-90c7-a5c477b0997b",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 902.6234182636349,
+            "y": 452.3284292113201
+          },
+          "nodeIndex": "任職條件維度",
+          "nodeLineageTag": "d77dd9fc-404e-4948-86c3-7593c1d75947",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "所有資料表",
+      "zoomValue": 56.447393005377741,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "所有資料表",
+  "defaultDiagram": "所有資料表"
+}

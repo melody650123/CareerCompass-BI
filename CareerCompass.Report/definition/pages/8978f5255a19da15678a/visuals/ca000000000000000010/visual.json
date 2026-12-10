@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca000000000000000010",
   "position": {
-    "x": 36,
-    "y": 130,
-    "z": 16000,
-    "width": 298,
-    "height": 104,
-    "tabOrder": 16000
+    "x": 24,
+    "y": 60,
+    "z": 14000,
+    "width": 252,
+    "height": 91,
+    "tabOrder": 14000
   },
   "visual": {
     "visualType": "card",
@@ -27,8 +27,8 @@
                 }
               },
               "queryRef": "fct職缺明細.刊登數顯示為零",
-              "nativeQueryRef": "刊登數",
-              "displayName": "刊登數"
+              "nativeQueryRef": "刊登數顯示為零",
+              "displayName": "刊登數顯示為零"
             }
           ]
         }
@@ -163,7 +163,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'職缺刊登數'"
+                  "Value": "'職缺刊登（筆）'"
                 }
               }
             },

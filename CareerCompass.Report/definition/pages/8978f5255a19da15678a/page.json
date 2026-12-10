@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "8978f5255a19da15678a",
-  "displayName": "就業市場總覽",
+  "displayName": "職涯市場探索",
   "displayOption": "FitToPage",
   "height": 900,
   "width": 1600,
@@ -33,359 +33,634 @@
   },
   "visualInteractions": [
     {
-      "source": "ca00000000000000000c",
-      "target": "ca000000000000000010",
+      "source": "ca000000000000000014",
+      "target": "ca000000000000000033",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000c",
-      "target": "ca000000000000000011",
-      "type": "DataFilter"
-    },
-    {
-      "source": "ca00000000000000000c",
-      "target": "ca00000000000000001c",
-      "type": "DataFilter"
-    },
-    {
-      "source": "ca00000000000000000c",
-      "target": "ca000000000000000013",
-      "type": "DataFilter"
-    },
-    {
-      "source": "ca00000000000000000c",
-      "target": "ca000000000000000014",
-      "type": "DataFilter"
-    },
-    {
-      "source": "ca00000000000000000c",
+      "source": "ca000000000000000014",
       "target": "ca000000000000000015",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000c",
-      "target": "ca000000000000000016",
+      "source": "ca000000000000000014",
+      "target": "ca000000000000000035",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000b",
+      "source": "ca000000000000000014",
+      "target": "ca000000000000000036",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000014",
+      "target": "ca000000000000000012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000014",
+      "target": "ca000000000000000038",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000014",
       "target": "ca000000000000000010",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000b",
+      "source": "ca000000000000000014",
       "target": "ca000000000000000011",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000b",
+      "source": "ca000000000000000014",
       "target": "ca00000000000000001c",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000b",
+      "source": "ca000000000000000014",
       "target": "ca000000000000000013",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000b",
+      "source": "ca000000000000000014",
+      "target": "ca000000000000000031",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000014",
+      "target": "ca000000000000000032",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000014",
+      "target": "ca000000000000000042",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000014",
+      "target": "ca000000000000000043",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000033",
       "target": "ca000000000000000014",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000b",
+      "source": "ca000000000000000033",
       "target": "ca000000000000000015",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000b",
-      "target": "ca000000000000000016",
+      "source": "ca000000000000000033",
+      "target": "ca000000000000000035",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001a",
+      "source": "ca000000000000000033",
+      "target": "ca000000000000000036",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000033",
+      "target": "ca000000000000000012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000033",
+      "target": "ca000000000000000038",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000033",
       "target": "ca000000000000000010",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001a",
+      "source": "ca000000000000000033",
       "target": "ca000000000000000011",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001a",
+      "source": "ca000000000000000033",
       "target": "ca00000000000000001c",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001a",
+      "source": "ca000000000000000033",
       "target": "ca000000000000000013",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001a",
+      "source": "ca000000000000000033",
+      "target": "ca000000000000000031",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000033",
+      "target": "ca000000000000000032",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000033",
+      "target": "ca000000000000000042",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000033",
+      "target": "ca000000000000000043",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000015",
       "target": "ca000000000000000014",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001a",
-      "target": "ca000000000000000015",
+      "source": "ca000000000000000015",
+      "target": "ca000000000000000033",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001a",
-      "target": "ca000000000000000016",
+      "source": "ca000000000000000015",
+      "target": "ca000000000000000035",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000d",
+      "source": "ca000000000000000015",
+      "target": "ca000000000000000036",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000015",
+      "target": "ca000000000000000012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000015",
+      "target": "ca000000000000000038",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000015",
       "target": "ca000000000000000010",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000d",
+      "source": "ca000000000000000015",
       "target": "ca000000000000000011",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000d",
+      "source": "ca000000000000000015",
       "target": "ca00000000000000001c",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000d",
+      "source": "ca000000000000000015",
       "target": "ca000000000000000013",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000d",
+      "source": "ca000000000000000015",
+      "target": "ca000000000000000031",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000015",
+      "target": "ca000000000000000032",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000015",
+      "target": "ca000000000000000042",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000015",
+      "target": "ca000000000000000043",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000035",
       "target": "ca000000000000000014",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000d",
+      "source": "ca000000000000000035",
+      "target": "ca000000000000000033",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000035",
       "target": "ca000000000000000015",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000d",
-      "target": "ca000000000000000016",
+      "source": "ca000000000000000035",
+      "target": "ca000000000000000036",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000e",
+      "source": "ca000000000000000035",
+      "target": "ca000000000000000012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000035",
+      "target": "ca000000000000000038",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000035",
       "target": "ca000000000000000010",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000e",
+      "source": "ca000000000000000035",
       "target": "ca000000000000000011",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000e",
+      "source": "ca000000000000000035",
       "target": "ca00000000000000001c",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000e",
+      "source": "ca000000000000000035",
       "target": "ca000000000000000013",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000e",
+      "source": "ca000000000000000035",
+      "target": "ca000000000000000031",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000035",
+      "target": "ca000000000000000032",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000035",
+      "target": "ca000000000000000042",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000035",
+      "target": "ca000000000000000043",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000036",
       "target": "ca000000000000000014",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000e",
+      "source": "ca000000000000000036",
+      "target": "ca000000000000000033",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000036",
       "target": "ca000000000000000015",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000e",
-      "target": "ca000000000000000016",
+      "source": "ca000000000000000036",
+      "target": "ca000000000000000035",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001b",
+      "source": "ca000000000000000036",
+      "target": "ca000000000000000012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000036",
+      "target": "ca000000000000000038",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000036",
       "target": "ca000000000000000010",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001b",
+      "source": "ca000000000000000036",
       "target": "ca000000000000000011",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001b",
+      "source": "ca000000000000000036",
       "target": "ca00000000000000001c",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001b",
+      "source": "ca000000000000000036",
       "target": "ca000000000000000013",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001b",
+      "source": "ca000000000000000036",
+      "target": "ca000000000000000031",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000036",
+      "target": "ca000000000000000032",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000036",
+      "target": "ca000000000000000042",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000036",
+      "target": "ca000000000000000043",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000012",
       "target": "ca000000000000000014",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001b",
+      "source": "ca000000000000000012",
+      "target": "ca000000000000000033",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000012",
       "target": "ca000000000000000015",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001b",
-      "target": "ca000000000000000016",
+      "source": "ca000000000000000012",
+      "target": "ca000000000000000035",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000000b",
-      "target": "ca00000000000000001a",
+      "source": "ca000000000000000012",
+      "target": "ca000000000000000036",
       "type": "DataFilter"
     },
     {
-      "source": "ca00000000000000001a",
-      "target": "ca00000000000000000b",
+      "source": "ca000000000000000012",
+      "target": "ca000000000000000038",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000012",
+      "target": "ca000000000000000010",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000012",
+      "target": "ca000000000000000011",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000012",
+      "target": "ca00000000000000001c",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000012",
+      "target": "ca000000000000000013",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000012",
+      "target": "ca000000000000000031",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000012",
+      "target": "ca000000000000000032",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000012",
+      "target": "ca000000000000000042",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000012",
+      "target": "ca000000000000000043",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000038",
+      "target": "ca000000000000000014",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000038",
+      "target": "ca000000000000000033",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000038",
+      "target": "ca000000000000000015",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000038",
+      "target": "ca000000000000000035",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000038",
+      "target": "ca000000000000000036",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000038",
+      "target": "ca000000000000000012",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000038",
+      "target": "ca000000000000000010",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000038",
+      "target": "ca000000000000000011",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000038",
+      "target": "ca00000000000000001c",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000038",
+      "target": "ca000000000000000013",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000038",
+      "target": "ca000000000000000031",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000038",
+      "target": "ca000000000000000032",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000038",
+      "target": "ca000000000000000042",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000038",
+      "target": "ca000000000000000043",
+      "type": "DataFilter"
+    },
+    {
+      "source": "ca000000000000000042",
+      "target": "ca000000000000000014",
       "type": "NoFilter"
     },
     {
-      "source": "ca000000000000000014",
-      "target": "ca000000000000000010",
-      "type": "DataFilter"
+      "source": "ca000000000000000042",
+      "target": "ca000000000000000033",
+      "type": "NoFilter"
     },
     {
-      "source": "ca000000000000000014",
-      "target": "ca000000000000000011",
-      "type": "DataFilter"
-    },
-    {
-      "source": "ca000000000000000014",
-      "target": "ca00000000000000001c",
-      "type": "DataFilter"
-    },
-    {
-      "source": "ca000000000000000014",
-      "target": "ca000000000000000013",
-      "type": "DataFilter"
-    },
-    {
-      "source": "ca000000000000000014",
+      "source": "ca000000000000000042",
       "target": "ca000000000000000015",
-      "type": "DataFilter"
+      "type": "NoFilter"
     },
     {
-      "source": "ca000000000000000014",
-      "target": "ca000000000000000016",
-      "type": "DataFilter"
+      "source": "ca000000000000000042",
+      "target": "ca000000000000000035",
+      "type": "NoFilter"
     },
     {
-      "source": "ca000000000000000015",
+      "source": "ca000000000000000042",
+      "target": "ca000000000000000036",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ca000000000000000042",
+      "target": "ca000000000000000012",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ca000000000000000042",
+      "target": "ca000000000000000038",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ca000000000000000042",
       "target": "ca000000000000000010",
-      "type": "DataFilter"
+      "type": "NoFilter"
     },
     {
-      "source": "ca000000000000000015",
+      "source": "ca000000000000000042",
       "target": "ca000000000000000011",
-      "type": "DataFilter"
+      "type": "NoFilter"
     },
     {
-      "source": "ca000000000000000015",
+      "source": "ca000000000000000042",
       "target": "ca00000000000000001c",
-      "type": "DataFilter"
+      "type": "NoFilter"
     },
     {
-      "source": "ca000000000000000015",
+      "source": "ca000000000000000042",
       "target": "ca000000000000000013",
-      "type": "DataFilter"
+      "type": "NoFilter"
     },
     {
-      "source": "ca000000000000000015",
+      "source": "ca000000000000000042",
+      "target": "ca000000000000000031",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ca000000000000000042",
+      "target": "ca000000000000000032",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ca000000000000000042",
+      "target": "ca000000000000000043",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ca000000000000000043",
       "target": "ca000000000000000014",
-      "type": "DataFilter"
+      "type": "NoFilter"
     },
     {
-      "source": "ca000000000000000015",
-      "target": "ca000000000000000016",
-      "type": "DataFilter"
+      "source": "ca000000000000000043",
+      "target": "ca000000000000000033",
+      "type": "NoFilter"
     },
     {
-      "source": "ca000000000000000016",
-      "target": "ca000000000000000010",
-      "type": "DataFilter"
-    },
-    {
-      "source": "ca000000000000000016",
-      "target": "ca000000000000000011",
-      "type": "DataFilter"
-    },
-    {
-      "source": "ca000000000000000016",
-      "target": "ca00000000000000001c",
-      "type": "DataFilter"
-    },
-    {
-      "source": "ca000000000000000016",
-      "target": "ca000000000000000013",
-      "type": "DataFilter"
-    },
-    {
-      "source": "ca000000000000000016",
-      "target": "ca000000000000000014",
-      "type": "DataFilter"
-    },
-    {
-      "source": "ca000000000000000016",
+      "source": "ca000000000000000043",
       "target": "ca000000000000000015",
-      "type": "DataFilter"
+      "type": "NoFilter"
     },
     {
-      "source": "ca00000000000000000b",
-      "target": "ca000000000000000027",
-      "type": "DataFilter"
+      "source": "ca000000000000000043",
+      "target": "ca000000000000000035",
+      "type": "NoFilter"
     },
     {
-      "source": "ca00000000000000000c",
-      "target": "ca000000000000000027",
-      "type": "DataFilter"
+      "source": "ca000000000000000043",
+      "target": "ca000000000000000036",
+      "type": "NoFilter"
     },
     {
-      "source": "ca00000000000000000d",
-      "target": "ca000000000000000027",
-      "type": "DataFilter"
+      "source": "ca000000000000000043",
+      "target": "ca000000000000000012",
+      "type": "NoFilter"
     },
     {
-      "source": "ca00000000000000000e",
-      "target": "ca000000000000000027",
-      "type": "DataFilter"
+      "source": "ca000000000000000043",
+      "target": "ca000000000000000038",
+      "type": "NoFilter"
     },
     {
-      "source": "ca00000000000000001a",
-      "target": "ca000000000000000027",
-      "type": "DataFilter"
+      "source": "ca000000000000000043",
+      "target": "ca000000000000000010",
+      "type": "NoFilter"
     },
     {
-      "source": "ca00000000000000001b",
-      "target": "ca000000000000000027",
-      "type": "DataFilter"
+      "source": "ca000000000000000043",
+      "target": "ca000000000000000011",
+      "type": "NoFilter"
     },
     {
-      "source": "ca000000000000000014",
-      "target": "ca000000000000000027",
-      "type": "DataFilter"
+      "source": "ca000000000000000043",
+      "target": "ca00000000000000001c",
+      "type": "NoFilter"
     },
     {
-      "source": "ca000000000000000015",
-      "target": "ca000000000000000027",
-      "type": "DataFilter"
+      "source": "ca000000000000000043",
+      "target": "ca000000000000000013",
+      "type": "NoFilter"
     },
     {
-      "source": "ca000000000000000016",
-      "target": "ca000000000000000027",
-      "type": "DataFilter"
+      "source": "ca000000000000000043",
+      "target": "ca000000000000000031",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ca000000000000000043",
+      "target": "ca000000000000000032",
+      "type": "NoFilter"
+    },
+    {
+      "source": "ca000000000000000043",
+      "target": "ca000000000000000042",
+      "type": "NoFilter"
     }
   ]
 }

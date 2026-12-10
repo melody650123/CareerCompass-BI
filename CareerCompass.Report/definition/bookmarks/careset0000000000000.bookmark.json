@@ -1,0 +1,500 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.2.0/schema.json",
+  "displayName": "清除篩選",
+  "name": "careset0000000000000",
+  "options": {
+    "targetVisualNames": [
+      "ca000000000000000001",
+      "ca000000000000000002",
+      "ca000000000000000010",
+      "ca000000000000000011",
+      "ca00000000000000001c",
+      "ca000000000000000013",
+      "ca000000000000000031",
+      "ca000000000000000032",
+      "ca000000000000000014",
+      "ca000000000000000033",
+      "ca000000000000000015",
+      "ca000000000000000035",
+      "ca000000000000000036",
+      "ca000000000000000012",
+      "ca000000000000000038",
+      "ca000000000000000040",
+      "ca000000000000000041",
+      "ca000000000000000042",
+      "ca000000000000000043"
+    ],
+    "suppressActiveSection": true,
+    "suppressDisplay": true
+  },
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "8978f5255a19da15678a",
+    "sections": {
+      "8978f5255a19da15678a": {
+        "visualContainers": {
+          "ca000000000000000001": {
+            "singleVisual": {}
+          },
+          "ca000000000000000002": {
+            "singleVisual": {}
+          },
+          "ca000000000000000010": {
+            "singleVisual": {}
+          },
+          "ca000000000000000011": {
+            "singleVisual": {}
+          },
+          "ca00000000000000001c": {
+            "singleVisual": {}
+          },
+          "ca000000000000000013": {
+            "singleVisual": {}
+          },
+          "ca000000000000000031": {
+            "singleVisual": {}
+          },
+          "ca000000000000000032": {
+            "singleVisual": {}
+          },
+          "ca000000000000000014": {
+            "singleVisual": {}
+          },
+          "ca000000000000000033": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "Filterca000000000000000033",
+                  "type": "Advanced",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "f",
+                        "Entity": "fct職缺明細",
+                        "Type": 0
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "Comparison": {
+                                "ComparisonKind": 0,
+                                "Left": {
+                                  "Measure": {
+                                    "Expression": {
+                                      "SourceRef": {
+                                        "Source": "f"
+                                      }
+                                    },
+                                    "Property": "月薪中點中位數（比較）"
+                                  }
+                                },
+                                "Right": {
+                                  "Literal": {
+                                    "Value": "null"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fct職缺明細"
+                        }
+                      },
+                      "Property": "月薪中點中位數（比較）"
+                    }
+                  },
+                  "howCreated": 1
+                }
+              ]
+            },
+            "singleVisual": {}
+          },
+          "ca000000000000000015": {
+            "singleVisual": {
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fct職缺明細"
+                        }
+                      },
+                      "Property": "不重複職缺刊登數"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "ca000000000000000035": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "Filterca000000000000000035",
+                  "type": "Advanced",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "f",
+                        "Entity": "fct職缺明細",
+                        "Type": 0
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "Comparison": {
+                                "ComparisonKind": 0,
+                                "Left": {
+                                  "Column": {
+                                    "Expression": {
+                                      "SourceRef": {
+                                        "Source": "f"
+                                      }
+                                    },
+                                    "Property": "月薪中點分組"
+                                  }
+                                },
+                                "Right": {
+                                  "Literal": {
+                                    "Value": "null"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fct職缺明細"
+                        }
+                      },
+                      "Property": "月薪中點分組"
+                    }
+                  },
+                  "howCreated": 1
+                }
+              ]
+            },
+            "singleVisual": {
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fct職缺明細"
+                        }
+                      },
+                      "Property": "月薪中點分組"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "ca000000000000000036": {
+            "singleVisual": {
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fct職缺明細"
+                        }
+                      },
+                      "Property": "不重複職缺刊登數"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "ca000000000000000012": {
+            "singleVisual": {
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fct職缺明細"
+                        }
+                      },
+                      "Property": "不重複職缺刊登數"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "ca000000000000000038": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "Filterca000000000000000038",
+                  "type": "Advanced",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "f",
+                        "Entity": "fct職缺明細",
+                        "Type": 0
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Not": {
+                            "Expression": {
+                              "Comparison": {
+                                "ComparisonKind": 0,
+                                "Left": {
+                                  "Measure": {
+                                    "Expression": {
+                                      "SourceRef": {
+                                        "Source": "f"
+                                      }
+                                    },
+                                    "Property": "技能 TOP 10"
+                                  }
+                                },
+                                "Right": {
+                                  "Literal": {
+                                    "Value": "null"
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fct職缺明細"
+                        }
+                      },
+                      "Property": "技能 TOP 10"
+                    }
+                  },
+                  "howCreated": 1
+                }
+              ]
+            },
+            "singleVisual": {
+              "orderBy": [
+                {
+                  "Direction": 2,
+                  "Expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fct職缺明細"
+                        }
+                      },
+                      "Property": "技能 TOP 10"
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "ca000000000000000040": {
+            "singleVisual": {
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "ca000000000000000041": {
+            "singleVisual": {
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "ca000000000000000042": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "Filterca000000000000000042",
+                  "type": "Advanced",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "f",
+                        "Entity": "fct職缺明細",
+                        "Type": 0
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Measure": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Source": "f"
+                                  }
+                                },
+                                "Property": "職缺明細相符"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "1L"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fct職缺明細"
+                        }
+                      },
+                      "Property": "職缺明細相符"
+                    }
+                  },
+                  "howCreated": 1
+                }
+              ]
+            },
+            "singleVisual": {
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fct職缺明細"
+                        }
+                      },
+                      "Property": "vacancy_id"
+                    }
+                  }
+                }
+              ],
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          },
+          "ca000000000000000043": {
+            "filters": {
+              "byExpr": [
+                {
+                  "name": "Filterca000000000000000043",
+                  "type": "Advanced",
+                  "filter": {
+                    "Version": 2,
+                    "From": [
+                      {
+                        "Name": "f",
+                        "Entity": "fct職缺明細",
+                        "Type": 0
+                      }
+                    ],
+                    "Where": [
+                      {
+                        "Condition": {
+                          "Comparison": {
+                            "ComparisonKind": 0,
+                            "Left": {
+                              "Measure": {
+                                "Expression": {
+                                  "SourceRef": {
+                                    "Source": "f"
+                                  }
+                                },
+                                "Property": "技能證據相符"
+                              }
+                            },
+                            "Right": {
+                              "Literal": {
+                                "Value": "1L"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "expression": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "fct職缺明細"
+                        }
+                      },
+                      "Property": "技能證據相符"
+                    }
+                  },
+                  "howCreated": 1
+                }
+              ]
+            },
+            "singleVisual": {
+              "orderBy": [
+                {
+                  "Direction": 1,
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "bridge職缺技能"
+                        }
+                      },
+                      "Property": "vacancy_id"
+                    }
+                  }
+                }
+              ],
+              "display": {
+                "mode": "hidden"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

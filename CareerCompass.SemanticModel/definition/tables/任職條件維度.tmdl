@@ -1,0 +1,42 @@
+table 任職條件維度
+	lineageTag: d77dd9fc-404e-4948-86c3-7593c1d75947
+
+	column 任職條件維度
+		dataType: string
+		lineageTag: 0600c07f-681b-464b-9ed5-8f16904fe0e4
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 選項順序
+
+		relatedColumnDetails
+			groupByColumn: 條件欄位
+
+	column 條件欄位
+		dataType: string
+		isHidden
+		lineageTag: 9095f5a9-1d10-4908-b938-00bbba1877d3
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 選項順序
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+	column 選項順序
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 6dde134d-5659-466a-a31f-a5bfb5f208ba
+		summarizeBy: none
+		sourceColumn: [Value3]
+
+	partition 任職條件維度 = calculated
+		mode: import
+		source =
+				{
+				    ("最低學歷", NAMEOF('dim求職條件'[最低學歷]), 0),
+				    ("工作經驗", NAMEOF('dim求職條件'[經驗區間]), 1)
+				}

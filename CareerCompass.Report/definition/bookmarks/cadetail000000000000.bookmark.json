@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/bookmark/2.2.0/schema.json",
+  "displayName": "查看職缺明細",
+  "name": "cadetail000000000000",
+  "options": {
+    "targetVisualNames": [
+      "ca000000000000000040",
+      "ca000000000000000041",
+      "ca000000000000000042",
+      "ca000000000000000043"
+    ],
+    "suppressActiveSection": true,
+    "suppressData": true
+  },
+  "explorationState": {
+    "version": "1.0",
+    "activeSection": "8978f5255a19da15678a",
+    "sections": {
+      "8978f5255a19da15678a": {
+        "visualContainers": {
+          "ca000000000000000040": {
+            "singleVisual": {}
+          },
+          "ca000000000000000041": {
+            "singleVisual": {}
+          },
+          "ca000000000000000042": {
+            "singleVisual": {}
+          },
+          "ca000000000000000043": {
+            "singleVisual": {}
+          }
+        }
+      }
+    }
+  }
+}

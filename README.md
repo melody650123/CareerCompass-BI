@@ -4,7 +4,7 @@ Career Compass 是一份 Power BI 求職市場分析報表，供資訊相關求�
 
 ## 版本與入口
 
-- **V1.1 開發版**在 `codex/career-compass-v1.1` 分支開啟 [CareerCompass.pbip](CareerCompass.pbip)。三頁採用淡紫主題，新增職務 × 縣市矩陣、月薪揭露環形圖與依選取職務更新的技能矩陣。[報表操作指南](docs/dashboard.md) · [修改紀錄](docs/changelog.md) · [V1.1 驗收清單](docs/acceptance-v1.1.md)
+- **V1.1** 開啟 [CareerCompass.pbip](CareerCompass.pbip)。16:9 單頁包含七個交叉篩選視覺及六項 KPI。職缺與技能原文可由書籤開啟。[報表操作指南](docs/dashboard.md) · [修改紀錄](docs/changelog.md) · [V1.1 驗收清單](docs/acceptance-v1.1.md)
 - **V1.0 穩定版**保留於 `report/skills-reviewed` 的 `30d1d69`，可直接開啟單檔。[CareerCompass-V1.0.pbix](CareerCompass-V1.0.pbix) · [V1.0 驗收](docs/acceptance.md)
 
 ## 目前快照的五項觀察
@@ -17,21 +17,9 @@ Career Compass 是一份 Power BI 求職市場分析報表，供資訊相關求�
 | SQL 是全選範圍提及最多的技能 | 35 筆提及 SQL（9.6%）；164 筆至少辨識到一項技能（45.1%），皆以 364 筆為分母。 |
 | 資安與網路管理有自己的技能排行 | 77 筆刊登中，ISO 27001 有 8 筆（10.4%），Windows Server 有 7 筆（9.1%）。 |
 
-## V1.1 三頁 Power BI Desktop 實圖
+## V1.0 穩定版實圖
 
-### 01 就業市場總覽
-
-![就業市場總覽的 Power BI Desktop 畫面](docs/screenshots/v1.1/01-market-overview.png)
-
-### 02 薪資與任職條件
-
-![薪資與任職條件的 Power BI Desktop 畫面](docs/screenshots/v1.1/02-salary-and-qualifications.png)
-
-### 03 人才技能洞察
-
-![人才技能洞察的 Power BI Desktop 畫面](docs/screenshots/v1.1/03-skill-intelligence.png)
-
-V1.0 實圖保留在原目錄。[市場總覽](docs/screenshots/01-market-overview.png) · [薪資與任職條件](docs/screenshots/02-salary-and-qualifications.png) · [人才技能洞察](docs/screenshots/03-skill-intelligence.png)
+[市場總覽](docs/screenshots/01-market-overview.png) · [薪資與任職條件](docs/screenshots/02-salary-and-qualifications.png) · [人才技能洞察](docs/screenshots/03-skill-intelligence.png)
 
 ## 資料與技術架構
 
@@ -46,7 +34,7 @@ Power Query 讀取三份 UTF-8 CSV。星形模型以唯一職缺刊登為事實�
 1. 下載完整專案，保留報表、語意模型與資料目錄的相對位置。使用能開啟 PBIP／PBIR 的 Windows 版 Power BI Desktop 開啟 [CareerCompass.pbip](CareerCompass.pbip)。
 2. 進入「轉換資料 → 管理參數」，把 `DataFolder` 指到本機的 `data\processed\20261204-235434-skills-reviewed` 完整目錄。例如 `C:\Projects\CareerCompass\data\processed\20261204-235434-skills-reviewed`。原工作區預設為 `D:\CareerCompass` 下的對應目錄。參數可接受末尾斜線。
 3. 確認目錄內有 `vacancies_market.csv`、`skill_dictionary.csv`、`vacancy_skills.csv`。按「關閉並套用」後重新整理。重新整理只讀既有快照，不需重新呼叫 API。
-4. 在右側選工作地區、職務分類或任職條件，三頁切片器同步。Desktop 編輯模式可用 Ctrl＋點擊觸發畫布導覽與清除篩選。[報表操作指南](docs/dashboard.md) · [V1.0 驗收](docs/acceptance.md)
+4. 點選圖表縮小範圍。在 Desktop 可由「檢視 → 書籤」開啟職缺明細、返回分析或清除篩選。[報表操作指南](docs/dashboard.md)
 
 [下載四表分析 Excel](CareerCompass_AnalysisData.xlsx) · [下載 V1.0 穩定單檔 PBIX](CareerCompass-V1.0.pbix) · [繁體中文資料字典](docs/DataDictionary.md)
 

@@ -4,9 +4,9 @@
   "position": {
     "x": 0,
     "y": 0,
-    "z": 0,
+    "z": 1000,
     "width": 1600,
-    "height": 6,
+    "height": 5,
     "tabOrder": 1000
   },
   "visual": {
@@ -24,7 +24,8 @@
                     "textStyle": {
                       "fontFamily": "Microsoft JhengHei",
                       "fontSize": "8pt",
-                      "color": "#231B35"
+                      "color": "#231B35",
+                      "fontWeight": "normal"
                     }
                   }
                 ]

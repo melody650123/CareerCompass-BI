@@ -1,15 +1,24 @@
 table fct職缺明細
 	lineageTag: 6f65818d-9db0-4de6-90c7-a5c477b0997b
 
-	measure 不重複職缺刊登數 = DISTINCTCOUNT('fct職缺明細'[vacancy_id])
+	measure 不重複職缺刊登數 =
+			IF(ISFILTERED('dim技能資料'),
+			    CALCULATE(DISTINCTCOUNT('fct職缺明細'[vacancy_id]), CROSSFILTER('bridge職缺技能'[vacancy_id], 'fct職缺明細'[vacancy_id], BOTH)),
+			    DISTINCTCOUNT('fct職缺明細'[vacancy_id]))
 		formatString: 0
 		lineageTag: f053bed8-75cc-4c49-a724-89b35177a6b0
 
-	measure 刊登企業數 = DISTINCTCOUNTNOBLANK('fct職缺明細'[company_key])
+	measure 刊登企業數 =
+			IF(ISFILTERED('dim技能資料'),
+			    CALCULATE(DISTINCTCOUNTNOBLANK('fct職缺明細'[company_key]), CROSSFILTER('bridge職缺技能'[vacancy_id], 'fct職缺明細'[vacancy_id], BOTH)),
+			    DISTINCTCOUNTNOBLANK('fct職缺明細'[company_key]))
 		formatString: 0
 		lineageTag: b81ed531-7009-4ec4-a04c-c694b7e466b9
 
-	measure 招募需求人數 = SUM('fct職缺明細'[openings])
+	measure 招募需求人數 =
+			IF(ISFILTERED('dim技能資料'),
+			    CALCULATE(SUM('fct職缺明細'[openings]), CROSSFILTER('bridge職缺技能'[vacancy_id], 'fct職缺明細'[vacancy_id], BOTH)),
+			    SUM('fct職缺明細'[openings]))
 		formatString: #,0
 		lineageTag: db441726-7d0c-44fd-859c-9c56a3e67321
 
@@ -17,7 +26,7 @@ table fct職缺明細
 		formatString: 0
 		lineageTag: 2f3a6382-3439-4a63-a6a8-cabedde10683
 
-	measure 刊登月薪區間中點中位數 = CALCULATE(MEDIAN('fct職缺明細'[salary_midpoint_estimate]), KEEPFILTERS('fct職缺明細'[salary_unit] = "月薪"), KEEPFILTERS('fct職缺明細'[salary_comparable] = 1))
+	measure 刊登月薪區間中點中位數 = CALCULATE([薪資中點中位數], KEEPFILTERS('fct職缺明細'[salary_unit] = "月薪"), KEEPFILTERS('fct職缺明細'[salary_comparable] = 1))
 		formatString: #,0.##
 		lineageTag: a7af3404-81cb-40cc-8f4b-282a61157846
 
@@ -33,7 +42,7 @@ table fct職缺明細
 		formatString: 0
 		lineageTag: 96739682-d6ea-4124-8b3e-d42d2ff21f24
 
-	measure 技能提及率 = DIVIDE([技能提及職缺數], [不重複職缺刊登數])
+	measure 技能提及率 = DIVIDE([技能提及職缺數], CALCULATE([不重複職缺刊登數], REMOVEFILTERS('dim技能資料')))
 		formatString: 0.0%
 		lineageTag: 9535ae12-ac56-45d5-b0f9-89957f48ff99
 
@@ -61,11 +70,19 @@ table fct職缺明細
 		formatString: #,0
 		lineageTag: 166a86d9-d9ea-4dec-a6d8-0b9022cc03b5
 
-	measure 月薪下限中位數 = IF([有效月薪樣本數] >= 7, CALCULATE(MEDIAN('fct職缺明細'[salary_min]), KEEPFILTERS('fct職缺明細'[salary_unit] = "月薪"), KEEPFILTERS('fct職缺明細'[salary_comparable] = 1)))
+	measure 月薪下限中位數 =
+			IF([有效月薪樣本數] >= 7,
+			    IF(ISFILTERED('dim技能資料'),
+			        CALCULATE([可比較月薪下限中位數], CROSSFILTER('bridge職缺技能'[vacancy_id], 'fct職缺明細'[vacancy_id], BOTH)),
+			        [可比較月薪下限中位數]))
 		formatString: #,0
 		lineageTag: 02e574f0-9fb0-42ad-b487-7aa0e0633dfd
 
-	measure 月薪上限中位數 = IF([有效月薪樣本數] >= 7, CALCULATE(MEDIAN('fct職缺明細'[salary_max]), KEEPFILTERS('fct職缺明細'[salary_unit] = "月薪"), KEEPFILTERS('fct職缺明細'[salary_comparable] = 1)))
+	measure 月薪上限中位數 =
+			IF([有效月薪樣本數] >= 7,
+			    IF(ISFILTERED('dim技能資料'),
+			        CALCULATE([可比較月薪上限中位數], CROSSFILTER('bridge職缺技能'[vacancy_id], 'fct職缺明細'[vacancy_id], BOTH)),
+			        [可比較月薪上限中位數]))
 		formatString: #,0
 		lineageTag: f206a89d-0381-4066-99bd-39714017da1e
 
@@ -111,12 +128,12 @@ table fct職缺明細
 		lineageTag: 16619578-fbcd-4fae-9600-0f129cce3a7d
 
 	measure 技能辨識職缺顯示 =
-			VAR Jobs = [不重複職缺刊登數]
+			VAR Jobs = CALCULATE([不重複職缺刊登數], REMOVEFILTERS('dim技能資料'))
 			VAR Matched = CALCULATE([技能提及職缺數], REMOVEFILTERS('dim技能資料'))
 			RETURN IF(Jobs > 0, COALESCE(Matched, 0))
 		lineageTag: 431cda5c-e688-4f3a-869d-3cd32d056aab
 
-	measure 技能覆蓋率顯示 = DIVIDE([技能辨識職缺顯示], [不重複職缺刊登數])
+	measure 技能覆蓋率顯示 = DIVIDE([技能辨識職缺顯示], CALCULATE([不重複職缺刊登數], REMOVEFILTERS('dim技能資料')))
 		formatString: 0.0%
 		lineageTag: 80a8425f-113a-4375-9713-4a1755c4542c
 
@@ -195,9 +212,8 @@ table fct職缺明細
 		formatString: #,0
 		lineageTag: 41dbc9c2-a8f6-4ae6-a43f-1c26444e82ec
 
-
 	measure 所選技能提及摘要 =
-			VAR Jobs = [不重複職缺刊登數]
+			VAR Jobs = CALCULATE([不重複職缺刊登數], REMOVEFILTERS('dim技能資料'))
 			VAR SelectedSkills = VALUES('dim技能資料'[skill_name])
 			VAR IsSkillSelected = ISFILTERED('dim技能資料'[skill_name]) || ISFILTERED('dim技能資料'[skill_id])
 			VAR Mentions = COALESCE([技能提及職缺數], 0)
@@ -215,15 +231,19 @@ table fct職缺明細
 			        Label & "：" & FORMAT(Mentions, "#,0") & "／" & FORMAT(Jobs, "#,0")
 			            & " 筆刊登提及（" & FORMAT(DIVIDE(Mentions, Jobs), "0.0%") & "）"
 			    )
+		lineageTag: e513f27b-5790-40c8-bc83-e3e7435be351
 
 	measure 基準技能提及筆數 = IF([不重複職缺刊登數] > 0, COALESCE([技能提及職缺數], 0))
 		formatString: #,0
+		lineageTag: f7fc738f-6f95-4104-b225-ebcfe6f0faca
 
 	measure 排行技能提及率 = IF(NOT ISBLANK([技能 TOP 10]), [技能提及率])
 		formatString: 0.0%
+		lineageTag: 516eb50f-6be2-43e7-8f7e-4e9b5e4b0b5f
 
-	measure 排行提及率分母 = IF(NOT ISBLANK([技能 TOP 10]), [不重複職缺刊登數])
+	measure 排行提及率分母 = IF(NOT ISBLANK([技能 TOP 10]), CALCULATE([不重複職缺刊登數], REMOVEFILTERS('dim技能資料')))
 		formatString: #,0
+		lineageTag: 4b275ca5-3215-4623-aeb6-3b83a38d12f3
 
 	measure 月薪端點摘要 =
 			VAR Jobs = [不重複職缺刊登數]
@@ -237,15 +257,18 @@ table fct職缺明細
 			        "下限中位數 NT$" & FORMAT([月薪下限中位數], "#,0", "en-US")
 			            & "｜上限中位數 NT$" & FORMAT([月薪上限中位數], "#,0", "en-US")
 			    )
+		lineageTag: 4eece54f-9a6d-409d-a832-f6360f1f5149
 
 	measure 未揭露月薪刊登數 = VAR Jobs = [不重複職缺刊登數] RETURN IF(Jobs > 0, Jobs - COALESCE([月薪揭露刊登數], 0))
 		formatString: #,0
+		lineageTag: 2d6a6fcf-7bf6-4161-8eee-32b367122fb6
 
 	measure 動態矩陣技能提及筆數 =
 			VAR SelectedRoleRank = CALCULATE([技能刊登排名], ALLSELECTED('dim職務分類'[occupation_group]))
 			RETURN IF(SelectedRoleRank > 0 && SelectedRoleRank <= 6 && [不重複職缺刊登數] > 0,
 			    COALESCE([技能提及職缺數], 0))
 		formatString: #,0
+		lineageTag: 35505c4d-444a-4a18-bf5f-e762b42ded8b
 
 	measure 月薪樣本不足分組 =
 			VAR Roles = FILTER(ADDCOLUMNS(VALUES('dim職務分類'[occupation_group]), "@N", [月薪有效樣本 n]), NOT ISBLANK([@N]) && [@N] < 7)
@@ -255,6 +278,65 @@ table fct職缺明細
 			RETURN SWITCH(TRUE(), NOT ([不重複職缺刊登數] > 0), "無符合職缺",
 			    RoleCount + ExperienceCount = 0, "各有刊登的分組均達 7 筆有效樣本",
 			    "有效樣本少於 7 筆：" & RoleCount & " 個職務組、" & ExperienceCount & " 個經驗組")
+		lineageTag: 16b0b6ef-c930-483c-bf15-cb7131dcbbaa
+
+	measure 薪資中點中位數 =
+			IF(ISFILTERED('dim技能資料'),
+			    CALCULATE(MEDIAN('fct職缺明細'[salary_midpoint_estimate]), CROSSFILTER('bridge職缺技能'[vacancy_id], 'fct職缺明細'[vacancy_id], BOTH)),
+			    MEDIAN('fct職缺明細'[salary_midpoint_estimate]))
+		isHidden
+		lineageTag: 0db36c28-0aec-46ce-899d-5c7833e9e218
+
+	measure 可比較月薪下限中位數 = CALCULATE(MEDIAN('fct職缺明細'[salary_min]), KEEPFILTERS('fct職缺明細'[salary_unit] = "月薪"), KEEPFILTERS('fct職缺明細'[salary_comparable] = 1))
+		isHidden
+		lineageTag: 6c607e73-d6ff-4fe5-994b-5d456835347a
+
+	measure 可比較月薪上限中位數 = CALCULATE(MEDIAN('fct職缺明細'[salary_max]), KEEPFILTERS('fct職缺明細'[salary_unit] = "月薪"), KEEPFILTERS('fct職缺明細'[salary_comparable] = 1))
+		isHidden
+		lineageTag: b4f1f6c8-8329-47a8-b238-afe7cf5f91fc
+
+	measure 職務需求占比 =
+			DIVIDE([不重複職缺刊登數],
+			    CALCULATE([不重複職缺刊登數], ALLSELECTED('dim職務分類'[occupation_group], 'dim職務分類'[細分類顯示])))
+		formatString: 0.0%
+		lineageTag: 2b63b051-fe6f-4231-8589-1fb9d4a7ebb2
+
+	measure 薪資狀態占比 =
+			DIVIDE([不重複職缺刊登數],
+			    CALCULATE([不重複職缺刊登數], ALLSELECTED('fct職缺明細'[薪資揭露狀態])))
+		formatString: 0.0%
+		lineageTag: a2a9cdfa-4c9f-48bc-9ab5-497f662a30e3
+
+	measure 任職條件占比 =
+			DIVIDE([不重複職缺刊登數],
+			    CALCULATE([不重複職缺刊登數],
+			        ALLSELECTED('dim求職條件'[最低學歷], 'dim求職條件'[學歷序], 'dim求職條件'[經驗區間], 'dim求職條件'[經驗區間序])))
+		formatString: 0.0%
+		lineageTag: 4aad7426-cc1e-473a-8085-83fa95a3e4e8
+
+	measure 散佈圖職務名稱 = SELECTEDVALUE('dim職務分類'[occupation_group])
+		lineageTag: ad6643b0-a66e-4864-8ff8-4932982df720
+
+	measure 散佈圖未顯示職務 =
+			VAR Roles =
+			    FILTER(
+			        ADDCOLUMNS(VALUES('dim職務分類'[occupation_group]), "@Jobs", [不重複職缺刊登數], "@N", COALESCE([有效月薪樣本數], 0)),
+			        [@Jobs] > 0 && [@N] < 7
+			    )
+			RETURN SWITCH(TRUE(),
+			    NOT ([不重複職缺刊登數] > 0), "目前無符合職缺",
+			    ISEMPTY(Roles), "各職務均達 7 筆有效月薪",
+			    "有效月薪未滿 7 筆：" &
+			        CONCATENATEX(Roles, 'dim職務分類'[occupation_group] & "（" & [@N] & "）", "、", [@N], DESC))
+		lineageTag: d1fb313c-18fe-486b-b00c-a60e91b2d4d1
+
+	measure 職缺明細相符 = IF([不重複職缺刊登數] > 0, 1)
+		isHidden
+		lineageTag: bf1101a4-4a64-46d4-96a6-d5381b4d9c87
+
+	measure 技能證據相符 = IF([技能提及職缺數] > 0, 1)
+		isHidden
+		lineageTag: cb8157c6-0271-44b0-924c-12944e572d37
 
 	column vacancy_id
 		dataType: string
@@ -305,8 +387,8 @@ table fct職缺明細
 
 	column source_job_url
 		dataType: string
-		dataCategory: WebUrl
 		lineageTag: 6210c82a-03d1-4804-891a-2d56156c4d06
+		dataCategory: WebUrl
 		summarizeBy: none
 		sourceColumn: source_job_url
 
@@ -407,6 +489,34 @@ table fct職缺明細
 		dataType: string
 		lineageTag: 53a11825-6504-4b59-9fa8-1446b3c8129c
 		summarizeBy: none
+
+	column 薪資揭露狀態 =
+			SWITCH(TRUE(),
+			    [salary_unit] = "月薪" && [salary_comparable] = 1, "完整可比較月薪",
+			    [salary_unit] = "月薪" && [salary_min] > 0 && NOT ([salary_max] > 0), "僅揭露月薪下限",
+			    [salary_type] = "依條件核薪", "條件核薪",
+			    [salary_unit] = "時薪", "時薪",
+			    ISBLANK([salary_unit]) && ISBLANK([salary_type]) && ISBLANK([salary_terms]), "未揭露",
+			    "其他狀態")
+		dataType: string
+		lineageTag: ae339619-6c58-4228-9da5-7bd8c5ac0193
+		summarizeBy: none
+
+	column 月薪分組下界 =
+			IF([salary_unit] = "月薪" && [salary_comparable] = 1 && [salary_midpoint_estimate] > 0,
+			    INT(DIVIDE([salary_midpoint_estimate], 10000)) * 10000)
+		dataType: int64
+		isHidden
+		lineageTag: c245e40e-fac9-42b7-9b18-18d8989c7672
+		summarizeBy: none
+
+	column 月薪中點分組 =
+			VAR LowerBound = [月薪分組下界]
+			RETURN IF(NOT ISBLANK(LowerBound), FORMAT(LowerBound / 10000, "0") & "–<" & FORMAT(LowerBound / 10000 + 1, "0"))
+		dataType: string
+		lineageTag: 4e61ea43-c169-4e23-a232-41c4142dffe9
+		summarizeBy: none
+		sortByColumn: 月薪分組下界
 
 	partition fct職缺明細 = m
 		mode: import

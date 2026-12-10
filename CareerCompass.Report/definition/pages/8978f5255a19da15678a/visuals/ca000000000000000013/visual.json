@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "ca000000000000000013",
   "position": {
-    "x": 966,
-    "y": 130,
-    "z": 19000,
-    "width": 298,
-    "height": 104,
-    "tabOrder": 19000
+    "x": 804,
+    "y": 60,
+    "z": 17000,
+    "width": 252,
+    "height": 91,
+    "tabOrder": 17000
   },
   "visual": {
     "visualType": "card",
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "fct職缺明細.無最低經驗要求比例",
-              "nativeQueryRef": "經驗不拘比例"
+              "nativeQueryRef": "無最低經驗要求比例",
+              "displayName": "無最低經驗要求比例"
             }
           ]
         }
@@ -162,7 +163,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'無最低經驗要求比例'"
+                  "Value": "'無最低經驗比例'"
                 }
               }
             },
